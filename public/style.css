@@ -70,6 +70,8 @@ button.danger { border-color: #6b2b3a; }
 .mode.dv input:checked + span { border-color: var(--dv); box-shadow: 0 0 24px #e0a0c833 inset; color: #ffd6ee; }
 .mode.fg input:checked + span { border-color: var(--gold); box-shadow: 0 0 24px #d8b46a33 inset; color: #ffe9b8; }
 body.task-furigana .only-obfuscate { display: none !important; }
+.controls label.yomase { display: none; }
+body.task-furigana .controls label.yomase, body.mode-diva:not(.task-furigana) .controls label.yomase { display: flex; }
 body:not(.task-furigana) .only-furigana { display: none !important; }
 .mode input:focus-visible + span { outline: 2px solid var(--gold); }
 .seed { display: flex; flex-direction: column; gap: 6px; }

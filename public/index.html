@@ -38,13 +38,21 @@
         <legend>世界観</legend>
         <label class="mode sp"><input type="radio" name="mode" id="modeSpiritual" checked><span>神話・天体<em>穹・寰・靈・曦</em></span></label>
         <label class="mode dk"><input type="radio" name="mode" id="modeDark"><span>冥界・呪術<em>魑・蠱・詛・燐</em></span></label>
-        <label class="mode dv"><input type="radio" name="mode" id="modeDiva"><span>歌姫（カタカナ読ませ）<em>運命・サダメ、旋律・メロディー</em></span></label>
+        <label class="mode dv"><input type="radio" name="mode" id="modeDiva"><span>読ませ歌詞<em>運命・さだめ、旋律・メロディー</em></span></label>
       </fieldset>
       <label>出力形式
         <select id="format">
           <option value="html">HTML（&lt;ruby&gt;）</option>
           <option value="markdown">Markdown（{漢字|ふりがな}）</option>
           <option value="plain">テキスト（漢字(ふりがな)）</option>
+        </select>
+      </label>
+      <label class="yomase">読ませ読みの種類
+        <select id="yomase">
+          <option value="all">どちらも（カタカナ読み・ひらがなの当て読み）</option>
+          <option value="kata">カタカナ読みだけ（運命・サダメ）</option>
+          <option value="hira">ひらがなの当て読みだけ（運命・さだめ）</option>
+          <option value="off" class="only-furigana">使わない（ふつうの読みだけ）</option>
         </select>
       </label>
       <label class="only-furigana">ルビを振る範囲

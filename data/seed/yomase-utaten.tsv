@@ -1,0 +1,982 @@
+# 読ませ歌詞の単語帳（語・読み・曲名・出典だけ。歌詞本文は含まない）
+# 出典: UtaTen（https://utaten.com/）の各曲ページに載っているふりがな表記から、語と読みの組だけを抜き出した。
+#   一覧: Sound Horizon https://utaten.com/artist/lyric/3568/ / ALI PROJECT https://utaten.com/artist/lyric/2196/ / angela https://utaten.com/artist/lyric/8875/ / 彩音 https://utaten.com/artist/lyric/2732/ / fripSide https://utaten.com/artist/lyric/6881/ / GARNiDELiA https://utaten.com/artist/lyric/9671/ / Kalafina https://utaten.com/artist/lyric/5086/ / 妖精帝國 https://utaten.com/artist/lyric/6029/
+# 選び方: 形態素解析（kuromoji）が自然に読む語と違う読みだけを残し、送り仮名の途中で切れた読みと普通の漢字の読みは外した。
+# 列: 語	読み	曲名	出典の曲ページ	出典アーティスト（データ出典メモ。画面には出さない）	調べた曲のうち載っていた曲数
+世界	うつつ	Lolicate	https://utaten.com/lyric/xa15022353/	ALI PROJECT	1
+人間	ひと	地下牢から愛を込めて	https://utaten.com/lyric/mi25100809/	ALI PROJECT	1
+他人	ひと	欲望	https://utaten.com/lyric/jb50809089/	ALI PROJECT	1
+何処	いずこ	わが臈たし悪の華	https://utaten.com/lyric/jb20901070/	ALI PROJECT	1
+全員	みんな	地下牢から愛を込めて	https://utaten.com/lyric/mi25100809/	ALI PROJECT	1
+其方	そなた	刀と鞘	https://utaten.com/lyric/jb71008171/	ALI PROJECT	1
+凶鳥	まがどり	北京LOVERS	https://utaten.com/lyric/jb20802077/	ALI PROJECT	1
+包帯	ガーゼ	禁じられた遊び	https://utaten.com/lyric/jb20802078/	ALI PROJECT	1
+匕首	あいくち	雪ノ女	https://utaten.com/lyric/jb51170092/	ALI PROJECT	1
+化学	ケミストリー	恋愛分子ガストロノミー	https://utaten.com/lyric/nm20072910/	ALI PROJECT	1
+北京	ぺいしん	北京LOVERS	https://utaten.com/lyric/jb20802077/	ALI PROJECT	1
+午睡	ひるね	日曜日のシエスタ	https://utaten.com/lyric/ya15022330/	ALI PROJECT	1
+半神	デミゴッド	暗黒天国	https://utaten.com/lyric/jb10705159/	ALI PROJECT	1
+同胞	とも	天気晴朗ナレドモ波高シ	https://utaten.com/lyric/mi23022224/	ALI PROJECT	1
+同胞	はらから	わが臈たし悪の華	https://utaten.com/lyric/jb20901070/	ALI PROJECT	1
+地上	ここ	Anniversary of Angel	https://utaten.com/lyric/jb30809080/	ALI PROJECT	1
+夕星	ゆうずつ	コトダマ	https://utaten.com/lyric/jb10801227/	ALI PROJECT	1
+夢魔	あくむ	異端者たちの悦楽	https://utaten.com/lyric/sa15082739/	ALI PROJECT	1
+天上	てん	Troubadour	https://utaten.com/lyric/jb51170089/	ALI PROJECT	1
+天空	そら	Wish	https://utaten.com/lyric/jb30809076/	ALI PROJECT	1
+天鵞絨	びろーど	La Fee Verte～アブサニストによる音楽的試み	https://utaten.com/lyric/nm20072911/	ALI PROJECT	2
+天鵞絨	びろーど	令嬢薔薇図鑑	https://utaten.com/lyric/xa15022341/	ALI PROJECT	2
+天鵞絨	ビロード	Nocturnal	https://utaten.com/lyric/jb50809098/	ALI PROJECT	3
+天鵞絨	ビロード	暴夜layla幻談	https://utaten.com/lyric/jb50809090/	ALI PROJECT	3
+天鵞絨	ビロード	逢魔ヶ恋	https://utaten.com/lyric/jb51003239/	ALI PROJECT	3
+女性	ひと	大正撫子モダンガール	https://utaten.com/lyric/ac21122101/	ALI PROJECT	1
+娼妓	おどりこ	北京LOVERS	https://utaten.com/lyric/jb20802077/	ALI PROJECT	1
+子宮	はら	北京LOVERS	https://utaten.com/lyric/jb20802077/	ALI PROJECT	1
+季節	とき	私の薔薇を喰みなさい	https://utaten.com/lyric/jb71307107/	ALI PROJECT	1
+孤独恐怖症	モノフォビア	お毒味LADY	https://utaten.com/lyric/jb50911156/	ALI PROJECT	1
+寝台	ベッド	聖少女領域	https://utaten.com/lyric/jb10604031/	ALI PROJECT	1
+小鳥	とり	Chu Chu	https://utaten.com/lyric/xa15022321/	ALI PROJECT	1
+屋敷	いえ	Adieu	https://utaten.com/lyric/jb51005461/	ALI PROJECT	1
+屍体	しかばね	お毒味LADY	https://utaten.com/lyric/jb50911156/	ALI PROJECT	1
+希望	ゆめ	凶夢伝染	https://utaten.com/lyric/jb51203091/	ALI PROJECT	2
+希望	ゆめ	裸々イヴ新世紀	https://utaten.com/lyric/jb10901533/	ALI PROJECT	2
+幻影城	シャトー・ノワール	MALICE	https://utaten.com/lyric/jb50902069/	ALI PROJECT	1
+幽体	からだ	誰ソ彼パピヨン回廊	https://utaten.com/lyric/ym22121427/	ALI PROJECT	1
+底方	そこい	水月鏡花	https://utaten.com/lyric/jb10605094/	ALI PROJECT	1
+廃虚	まち	戦争と平和	https://utaten.com/lyric/jb50809097/	ALI PROJECT	1
+御足	おみあし	鹿鳴館ブギウギ	https://utaten.com/lyric/jb51012220/	ALI PROJECT	1
+微笑	ほほえみ	あたしがアリスだった頃	https://utaten.com/lyric/xa15022301/	ALI PROJECT	2
+微笑	ほほえみ	水月鏡花	https://utaten.com/lyric/jb10605094/	ALI PROJECT	2
+微笑	わら	Cheri Cheri	https://utaten.com/lyric/ya15022329/	ALI PROJECT	4
+微笑	わら	刀と鞘	https://utaten.com/lyric/jb71008171/	ALI PROJECT	4
+微笑	わら	雪のひとひら	https://utaten.com/lyric/xa15022316/	ALI PROJECT	4
+心臓	しんのぞう	阿芙蓉寝台	https://utaten.com/lyric/jb50911157/	ALI PROJECT	1
+心臓	ハート	恋愛分子ガストロノミー	https://utaten.com/lyric/nm20072910/	ALI PROJECT	1
+快楽	けいらく	亡國覚醒カタルシス	https://utaten.com/lyric/jb10605093/	ALI PROJECT	2
+快楽	けいらく	暴夜layla幻談	https://utaten.com/lyric/jb50809090/	ALI PROJECT	2
+恍惚	うっとり	暗黒天国	https://utaten.com/lyric/jb10705159/	ALI PROJECT	1
+悪魔	むま	北京LOVERS	https://utaten.com/lyric/jb20802077/	ALI PROJECT	1
+愛	アムール	暗黒天国	https://utaten.com/lyric/jb10705159/	ALI PROJECT	1
+愛人	ラマン	百合の日々は追憶の中に潜み薫る	https://utaten.com/lyric/jb51005459/	ALI PROJECT	1
+戦争	いくさ	天気晴朗ナレドモ波高シ	https://utaten.com/lyric/mi23022224/	ALI PROJECT	1
+房間	へや	北京LOVERS	https://utaten.com/lyric/jb20802077/	ALI PROJECT	1
+扉	ドア	Fraulein Rose	https://utaten.com/lyric/jb71307114/	ALI PROJECT	1
+手套	てぶくろ	Poisoner	https://utaten.com/lyric/jb50911154/	ALI PROJECT	2
+手套	てぶくろ	RED WALTZ	https://utaten.com/lyric/xa15022334/	ALI PROJECT	2
+抗	アラガ	絶叫哲学	https://utaten.com/lyric/ka16081504/	ALI PROJECT	1
+明日	あす	KING KNIGHT	https://utaten.com/lyric/jb20901072/	ALI PROJECT	10
+明日	あす	聖少女領域	https://utaten.com/lyric/jb10604031/	ALI PROJECT	10
+明日	あす	逢魔ヶ恋	https://utaten.com/lyric/jb51003239/	ALI PROJECT	10
+春告鳥	うぐいす	堕ちて候	https://utaten.com/lyric/ya15022331/	ALI PROJECT	1
+時代	とき	Troubadour	https://utaten.com/lyric/jb51170089/	ALI PROJECT	5
+時代	とき	亡國覚醒カタルシス	https://utaten.com/lyric/jb10605093/	ALI PROJECT	5
+時代	とき	勇侠青春謳	https://utaten.com/lyric/jb10610134/	ALI PROJECT	5
+時間	とき	ドリアンヌ嬢の肖像	https://utaten.com/lyric/ac21122104/	ALI PROJECT	1
+暗闇嗜好症	スコトフィリア	お毒味LADY	https://utaten.com/lyric/jb50911156/	ALI PROJECT	1
+暗黒	のわーる	Lolicate	https://utaten.com/lyric/xa15022353/	ALI PROJECT	1
+暴力行使	テロリズム	CYBER DEVILS	https://utaten.com/lyric/jb50809086/	ALI PROJECT	1
+最期	とき	Troubadour	https://utaten.com/lyric/jb51170089/	ALI PROJECT	1
+月光	ツキアカリ	聖少女領域	https://utaten.com/lyric/jb10604031/	ALI PROJECT	1
+未来	あした	亡國覚醒カタルシス	https://utaten.com/lyric/jb10605093/	ALI PROJECT	1
+未来	あす	Wish	https://utaten.com/lyric/jb30809076/	ALI PROJECT	2
+未来	あす	地獄の季節	https://utaten.com/lyric/jb30809086/	ALI PROJECT	2
+未来	さき	美シ国ノ四季ハ夢ム	https://utaten.com/lyric/mi23022223/	ALI PROJECT	1
+未来	ゆくえ	緋ノ月	https://utaten.com/lyric/qk21098034/	ALI PROJECT	1
+本物	ほんとう	贋作師	https://utaten.com/lyric/xa15022325/	ALI PROJECT	1
+杯	グラス	La Fee Verte～アブサニストによる音楽的試み	https://utaten.com/lyric/nm20072911/	ALI PROJECT	1
+棲処	すみか	恋闇路	https://utaten.com/lyric/ac21122103/	ALI PROJECT	1
+棺	キャスケット	暗黒IDOL	https://utaten.com/lyric/mi25100807/	ALI PROJECT	1
+死	タナトス	月蝕グランギニョル	https://utaten.com/lyric/jb50809093/	ALI PROJECT	1
+死体愛好症	ネクロフィリア	お毒味LADY	https://utaten.com/lyric/jb50911156/	ALI PROJECT	1
+死恐怖症	タナトフォビア	お毒味LADY	https://utaten.com/lyric/jb50911156/	ALI PROJECT	1
+母	アナタ	CYBER DEVILS	https://utaten.com/lyric/jb50809086/	ALI PROJECT	1
+母様	かあさま	跪いて足をお嘗め	https://utaten.com/lyric/jb10706054/	ALI PROJECT	1
+毒薬	ポワゾン	暗黒天国	https://utaten.com/lyric/jb10705159/	ALI PROJECT	1
+水面	みなも	名なしの森	https://utaten.com/lyric/jb20802082/	ALI PROJECT	3
+水面	みなも	水月鏡花	https://utaten.com/lyric/jb10605094/	ALI PROJECT	3
+水面	みなも	緋ノ月	https://utaten.com/lyric/qk21098034/	ALI PROJECT	3
+永久	とわ	愛と誠	https://utaten.com/lyric/jb20802070/	ALI PROJECT	4
+永久	とわ	最愛なる魔王さま	https://utaten.com/lyric/jb10706055/	ALI PROJECT	4
+永久	とわ	跪いて足をお嘗め	https://utaten.com/lyric/jb10706054/	ALI PROJECT	4
+永遠	とわ	KING KNIGHT	https://utaten.com/lyric/jb20901072/	ALI PROJECT	5
+永遠	とわ	Troubadour	https://utaten.com/lyric/jb51170089/	ALI PROJECT	5
+永遠	とわ	胡蝶夢心中	https://utaten.com/lyric/jb50809087/	ALI PROJECT	5
+泡沫	うたかた	暗黒天国	https://utaten.com/lyric/jb10705159/	ALI PROJECT	2
+泡沫	うたかた	阿修羅姫	https://utaten.com/lyric/jb20802079/	ALI PROJECT	2
+泥濘	ぬかるみ	異端者たちの悦楽	https://utaten.com/lyric/sa15082739/	ALI PROJECT	1
+洋墨	インク	禁書	https://utaten.com/lyric/jb50906047/	ALI PROJECT	1
+父	アナタ	CYBER DEVILS	https://utaten.com/lyric/jb50809086/	ALI PROJECT	1
+牡鹿	おしが	アラ皮	https://utaten.com/lyric/jb20901071/	ALI PROJECT	1
+狩人	かりうど	聖少女領域	https://utaten.com/lyric/jb10604031/	ALI PROJECT	1
+猛者	つわもの	六道輪廻サバイバル	https://utaten.com/lyric/jb50809091/	ALI PROJECT	1
+玻璃	がらす	アタシ狂乱ノ時代ヲ歌ウ	https://utaten.com/lyric/ac21122008/	ALI PROJECT	1
+現世	いま	神風	https://utaten.com/lyric/jb50906042/	ALI PROJECT	1
+現代	いま	緋ノ月	https://utaten.com/lyric/qk21098034/	ALI PROJECT	1
+現在	いま	あたしがアリスだった頃	https://utaten.com/lyric/xa15022301/	ALI PROJECT	2
+現在	いま	六道輪廻サバイバル	https://utaten.com/lyric/jb50809091/	ALI PROJECT	2
+現実	いま	聖少女領域	https://utaten.com/lyric/jb10604031/	ALI PROJECT	1
+現実	リアル	暗黒IDOL	https://utaten.com/lyric/mi25100807/	ALI PROJECT	1
+生	エロス	月蝕グランギニョル	https://utaten.com/lyric/jb50809093/	ALI PROJECT	1
+男	ヒト	絶叫哲学	https://utaten.com/lyric/ka16081504/	ALI PROJECT	1
+疾風	はやて	青嵐血風録	https://utaten.com/lyric/jb50809084/	ALI PROJECT	1
+目合	まぐわ	Lolicate	https://utaten.com/lyric/xa15022353/	ALI PROJECT	1
+真実	ほんと	少女貴族	https://utaten.com/lyric/jb50902067/	ALI PROJECT	1
+真実	ほんとう	ドリアンヌ嬢の肖像	https://utaten.com/lyric/ac21122104/	ALI PROJECT	1
+真実	まこと	誰ソ彼パピヨン回廊	https://utaten.com/lyric/ym22121427/	ALI PROJECT	1
+瞬間	とき	Anniversary of Angel	https://utaten.com/lyric/jb30809080/	ALI PROJECT	1
+硝子匣	ガラスケエス	聖少女領域	https://utaten.com/lyric/jb10604031/	ALI PROJECT	1
+禁忌	タブー	未來のイヴ	https://utaten.com/lyric/jb30809085/	ALI PROJECT	1
+笑劇	ファルス	鹿鳴館ブギウギ	https://utaten.com/lyric/jb51012220/	ALI PROJECT	1
+紅玉	ルビー	未來のイヴ	https://utaten.com/lyric/jb30809085/	ALI PROJECT	1
+紫煙	けむり	アタシ狂乱ノ時代ヲ歌ウ	https://utaten.com/lyric/ac21122008/	ALI PROJECT	1
+絹布	しるく	アタシ狂乱ノ時代ヲ歌ウ	https://utaten.com/lyric/ac21122008/	ALI PROJECT	1
+罌粟	どく	阿芙蓉寝台	https://utaten.com/lyric/jb50911157/	ALI PROJECT	1
+美食学	ガストロノミー	人生美味礼讃	https://utaten.com/lyric/jb20802071/	ALI PROJECT	2
+美食学	ガストロノミー	恋愛分子ガストロノミー	https://utaten.com/lyric/nm20072910/	ALI PROJECT	2
+美食家達	グルマンディーズ	人生美味礼讃	https://utaten.com/lyric/jb20802071/	ALI PROJECT	1
+群衆恐怖症	デモフォビア	お毒味LADY	https://utaten.com/lyric/jb50911156/	ALI PROJECT	1
+翅根	つばさ	Lolicate	https://utaten.com/lyric/xa15022353/	ALI PROJECT	1
+翅根	はね	私の薔薇を喰みなさい	https://utaten.com/lyric/jb71307107/	ALI PROJECT	1
+肉体	からだ	アタシ狂乱ノ時代ヲ歌ウ	https://utaten.com/lyric/ac21122008/	ALI PROJECT	3
+肉体	からだ	密林ヨリ応答セヨ	https://utaten.com/lyric/mi23022219/	ALI PROJECT	3
+肉体	からだ	薔薇架刑	https://utaten.com/lyric/jb20802080/	ALI PROJECT	3
+肉体	にく	Sacrifice	https://utaten.com/lyric/jb50902075/	ALI PROJECT	1
+胸中	こころ	暴夜layla幻談	https://utaten.com/lyric/jb50809090/	ALI PROJECT	1
+自己	じぶん	禁じられた遊び	https://utaten.com/lyric/jb20802078/	ALI PROJECT	1
+芸術的	アーティスティック	恋愛分子ガストロノミー	https://utaten.com/lyric/nm20072910/	ALI PROJECT	1
+英雄	ヒーロー	CYBER DEVILS	https://utaten.com/lyric/jb50809086/	ALI PROJECT	2
+英雄	ヒーロー	絶叫哲学	https://utaten.com/lyric/ka16081504/	ALI PROJECT	2
+英霊	みたま	鎮魂頌	https://utaten.com/lyric/jb10610135/	ALI PROJECT	1
+苺	ストロベリィ	Fraulein Rose	https://utaten.com/lyric/jb71307114/	ALI PROJECT	1
+茉莉花	ジャスミン	薔薇美と百合寧の不思議なホテル	https://utaten.com/lyric/ka16081503/	ALI PROJECT	1
+茉莉花茶	ジャスミンティー	Café d'ALIで逢いましょう	https://utaten.com/lyric/ac21122102/	ALI PROJECT	1
+茶	ティー	薔薇美と百合寧の不思議なホテル	https://utaten.com/lyric/ka16081503/	ALI PROJECT	1
+蒼穹	そら	戦争と平和	https://utaten.com/lyric/jb50809097/	ALI PROJECT	1
+薔薇茶	ローズティ	Fraulein Rose	https://utaten.com/lyric/jb71307114/	ALI PROJECT	1
+虚像	うそ	恋せよ乙女	https://utaten.com/lyric/jb50809094/	ALI PROJECT	1
+虞美人草	こくりこ	アタシ狂乱ノ時代ヲ歌ウ	https://utaten.com/lyric/ac21122008/	ALI PROJECT	1
+蛾	バグ	CYBER DEVILS	https://utaten.com/lyric/jb50809086/	ALI PROJECT	1
+螺旋	ねじ	コッペリアの柩	https://utaten.com/lyric/jb30809082/	ALI PROJECT	1
+血液嗜好症	ヘマトフィリア	お毒味LADY	https://utaten.com/lyric/jb50911156/	ALI PROJECT	1
+行為	こと	快楽のススメ	https://utaten.com/lyric/sa15082740/	ALI PROJECT	1
+行為	もの	快楽のススメ	https://utaten.com/lyric/sa15082740/	ALI PROJECT	1
+解剖学的	アナトミック	未來のイヴ	https://utaten.com/lyric/jb30809085/	ALI PROJECT	1
+貴女	あなた	青嵐血風録	https://utaten.com/lyric/jb50809084/	ALI PROJECT	1
+身体	からだ	Troubadour	https://utaten.com/lyric/jb51170089/	ALI PROJECT	5
+身体	からだ	刀と鞘	https://utaten.com/lyric/jb71008171/	ALI PROJECT	5
+身体	からだ	水月鏡花	https://utaten.com/lyric/jb10605094/	ALI PROJECT	5
+輪舞	ロンド	暗黒IDOL	https://utaten.com/lyric/mi25100807/	ALI PROJECT	1
+遊戯	あそび	MALICE	https://utaten.com/lyric/jb50902069/	ALI PROJECT	1
+運命	さだめ	愛と誠	https://utaten.com/lyric/jb20802070/	ALI PROJECT	5
+運命	さだめ	未來のイヴ	https://utaten.com/lyric/jb30809085/	ALI PROJECT	5
+運命	さだめ	阿修羅姫	https://utaten.com/lyric/jb20802079/	ALI PROJECT	5
+道標	みちしるべ	誰ソ彼パピヨン回廊	https://utaten.com/lyric/ym22121427/	ALI PROJECT	1
+都会	まち	Sacrifice	https://utaten.com/lyric/jb50902075/	ALI PROJECT	1
+酒杯	さかずき	愛と誠	https://utaten.com/lyric/jb20802070/	ALI PROJECT	1
+鉤爪	つめ	Poisoner	https://utaten.com/lyric/jb50911154/	ALI PROJECT	1
+門	ゲート	禁じられた遊び	https://utaten.com/lyric/jb20802078/	ALI PROJECT	1
+陽光	ひかり	Grand Bouquet	https://utaten.com/lyric/mi25100812/	ALI PROJECT	1
+雛罌粟	コクリコ	阿修羅姫	https://utaten.com/lyric/jb20802079/	ALI PROJECT	1
+雪花石膏	アラバスター	百合の日々は追憶の中に潜み薫る	https://utaten.com/lyric/jb51005459/	ALI PROJECT	1
+霊魂	たましい	六道輪廻サバイバル	https://utaten.com/lyric/jb50809091/	ALI PROJECT	1
+魂	ハート	裸々イヴ新世紀	https://utaten.com/lyric/jb10901533/	ALI PROJECT	1
+鱗粉	ひかり	誰ソ彼パピヨン回廊	https://utaten.com/lyric/ym22121427/	ALI PROJECT	1
+鳩血紅色	ビジョンブラッド	百合の日々は追憶の中に潜み薫る	https://utaten.com/lyric/jb51005459/	ALI PROJECT	1
+黎明	よあけ	鹿鳴館ブギウギ	https://utaten.com/lyric/jb51012220/	ALI PROJECT	1
+黒影	かげ	亡國覚醒カタルシス	https://utaten.com/lyric/jb10605093/	ALI PROJECT	1
+一瞬	とき	Gravity	https://utaten.com/lyric/jb51404011/	GARNiDELiA	1
+他人	ひと	True High	https://utaten.com/lyric/mx15012212/	GARNiDELiA	1
+你	ニー	桃源恋歌	https://utaten.com/lyric/mi18031533/	GARNiDELiA	1
+傀儡	くぐつ	廻廻奇譚	https://utaten.com/lyric/mi22061037/	GARNiDELiA	1
+口塞	くちふさぎ	幻愛遊戯	https://utaten.com/lyric/ky22091203/	GARNiDELiA	1
+宇宙	ソラ	Arrow of Love	https://utaten.com/lyric/ya16091204/	GARNiDELiA	1
+幻想	あした	Desir	https://utaten.com/lyric/ha17072509/	GARNiDELiA	1
+惑星	ほし	Moon Landing	https://utaten.com/lyric/mx15012216/	GARNiDELiA	1
+我愛	ウォー・アイ	桃源恋歌	https://utaten.com/lyric/mi18031533/	GARNiDELiA	1
+明日	あす	春よ、来い	https://utaten.com/lyric/mi22031013/	GARNiDELiA	4
+明日	あす	蒼天	https://utaten.com/lyric/mi23011310/	GARNiDELiA	4
+明日	あす	起死回生	https://utaten.com/lyric/mi25021253/	GARNiDELiA	4
+星	キミ	SPiCa -ReACT-	https://utaten.com/lyric/ya16091206/	GARNiDELiA	1
+時代	とき	謳歌爛漫	https://utaten.com/lyric/mi22091467/	GARNiDELiA	1
+未来	あした	LiNKAGE	https://utaten.com/lyric/mx15012223/	GARNiDELiA	1
+水面	みなも	Uncertainty	https://utaten.com/lyric/mi21101105/	GARNiDELiA	3
+水面	みなも	暁桜	https://utaten.com/lyric/mi23122726/	GARNiDELiA	3
+水面	みなも	約束 -Promise code-	https://utaten.com/lyric/ya16091201/	GARNiDELiA	3
+永遠	とわ	桃源恋歌	https://utaten.com/lyric/mi18031533/	GARNiDELiA	2
+永遠	とわ	桃源恋歌 [PROGRESS]	https://utaten.com/lyric/mi24111314/	GARNiDELiA	2
+泡沫	うたかた	Gravity	https://utaten.com/lyric/jb51404011/	GARNiDELiA	2
+泡沫	うたかた	ホシノウタ	https://utaten.com/lyric/ya16091208/	GARNiDELiA	2
+現実	あした	Desir	https://utaten.com/lyric/ha17072509/	GARNiDELiA	1
+理想	ユメ	REBEL FLAG	https://utaten.com/lyric/qk19027337/	GARNiDELiA	1
+真実	せいかい	True High	https://utaten.com/lyric/mx15012212/	GARNiDELiA	1
+真実	ホント	幻愛遊戯	https://utaten.com/lyric/ky22091203/	GARNiDELiA	1
+瞬間	とき	SPiCa -ReACT-	https://utaten.com/lyric/ya16091206/	GARNiDELiA	2
+瞬間	とき	幻愛遊戯	https://utaten.com/lyric/ky22091203/	GARNiDELiA	2
+瞬間	よる	NEON NIGHT	https://utaten.com/lyric/qc16120608/	GARNiDELiA	1
+美学	フレイバー	ambiguous	https://utaten.com/lyric/jb51404010/	GARNiDELiA	1
+螺旋	めろでぃー	LiNKAGE	https://utaten.com/lyric/mx15012223/	GARNiDELiA	1
+身体	からだ	オオカミ少女	https://utaten.com/lyric/mx15012220/	GARNiDELiA	2
+身体	からだ	約束 -Promise code-	https://utaten.com/lyric/ya16091201/	GARNiDELiA	2
+迷路	メイズ	QUEEN(S)GAME	https://utaten.com/lyric/mi23122728/	GARNiDELiA	1
+運命	さだめ	暁桜	https://utaten.com/lyric/mi23122726/	GARNiDELiA	1
+過去	きず	Burning Soul	https://utaten.com/lyric/qc16120603/	GARNiDELiA	1
+道標	みちしるべ	蒼天	https://utaten.com/lyric/mi23011310/	GARNiDELiA	1
+音色	みらい	LiNKAGE	https://utaten.com/lyric/mx15012223/	GARNiDELiA	1
+願い	フレーズ	フタリ座流星群	https://utaten.com/lyric/mx15012215/	GARNiDELiA	1
+和音	コード	光の旋律	https://utaten.com/lyric/jb51003082/	Kalafina	1
+幸福	しあわせ	アレルヤ	https://utaten.com/lyric/ye15081007/	Kalafina	2
+幸福	しあわせ	光の旋律	https://utaten.com/lyric/jb51003082/	Kalafina	2
+幻想	ゆめ	oblivious	https://utaten.com/lyric/jb81012032/	Kalafina	1
+旋律	しらべ	輝く空の静寂には	https://utaten.com/lyric/jb71009111/	Kalafina	1
+明日	あす	One Light	https://utaten.com/lyric/ye15081003/	Kalafina	4
+明日	あす	fairytale	https://utaten.com/lyric/jb81012042/	Kalafina	4
+明日	あす	interlude 01	https://utaten.com/lyric/ye15081010/	Kalafina	4
+曲線	カーブ	追憶	https://utaten.com/lyric/jb71311025/	Kalafina	1
+木霊	エコー	misterioso	https://utaten.com/lyric/jb71311024/	Kalafina	1
+水底	みなそこ	また風が強くなった	https://utaten.com/lyric/jb81012040/	Kalafina	1
+水面	みなも	真昼	https://utaten.com/lyric/ye15081001/	Kalafina	1
+氷久	とこしえ	光の旋律	https://utaten.com/lyric/jb51003082/	Kalafina	1
+永久	とこしえ	storia	https://utaten.com/lyric/jb70907006/	Kalafina	2
+永久	とこしえ	春は黄金の夢の中	https://utaten.com/lyric/jb51005465/	Kalafina	2
+理想	おもい	believe	https://utaten.com/lyric/ye15081004/	Kalafina	1
+理由	わけ	テトテトメトメ	https://utaten.com/lyric/jb51005463/	Kalafina	1
+真実	ほんとう	sprinter	https://utaten.com/lyric/jb81012035/	Kalafina	1
+螺旋	せかい	sprinter	https://utaten.com/lyric/jb81012035/	Kalafina	1
+身体	からだ	カンタンカタン	https://utaten.com/lyric/ya17080911/	Kalafina	1
+運命	さだめ	believe	https://utaten.com/lyric/ye15081004/	Kalafina	2
+運命	さだめ	百火撩乱	https://utaten.com/lyric/ha17071211/	Kalafina	2
+運命	カルマ	red moon	https://utaten.com/lyric/jb51005462/	Kalafina	1
+静寂	しじま	輝く空の静寂には	https://utaten.com/lyric/jb71009111/	Kalafina	1
+音色	おと	in every nothing	https://utaten.com/lyric/ye15081005/	Kalafina	1
+お人形	ドール	StarDust	https://utaten.com/lyric/jb20810013/	Sound Horizon	1
+お別れだ	アディオス	争いの系譜	https://utaten.com/lyric/jb20810001/	Sound Horizon	1
+お嬢さん	フロイライン	宵闇の唄	https://utaten.com/lyric/jb51101238/	Sound Horizon	1
+お嬢さん	ミーシャ	聖なる詩人の島	https://utaten.com/lyric/jb50810093/	Sound Horizon	1
+お楽しみ	パーティ	朝までハロウィン	https://utaten.com/lyric/jb71310042/	Sound Horizon	1
+お母さん	ママ	おやすみレニー	https://utaten.com/lyric/jb71310043/	Sound Horizon	1
+お母さん	マム	Yield	https://utaten.com/lyric/jb20810009/	Sound Horizon	1
+お母さん	マメール	星屑の革紐	https://utaten.com/lyric/jb20802194/	Sound Horizon	1
+お父さん	ダド	Yield	https://utaten.com/lyric/jb20810009/	Sound Horizon	1
+お父さん	パパ	おやすみレニー	https://utaten.com/lyric/jb71310043/	Sound Horizon	1
+お父さん	ファーティ	生と死を別つ境界の古井戸	https://utaten.com/lyric/jb51101242/	Sound Horizon	1
+お父様	パパ	エルの楽園[→ side:E→]	https://utaten.com/lyric/jb20810004/	Sound Horizon	1
+お祭り	ハロウィン	朝までハロウィン	https://utaten.com/lyric/jb71310042/	Sound Horizon	1
+この両眼	スウィユ	星屑の革紐	https://utaten.com/lyric/jb20802194/	Sound Horizon	1
+この名前	スノン	星屑の革紐	https://utaten.com/lyric/jb20802194/	Sound Horizon	1
+一人の女	エリーザベート	磔刑の聖女	https://utaten.com/lyric/jb51101245/	Sound Horizon	1
+一粒	アングラン	歓びと哀しみの葡萄酒	https://utaten.com/lyric/jb20802198/	Sound Horizon	1
+一行	パーティ	朝までハロウィン	https://utaten.com/lyric/jb71310042/	Sound Horizon	1
+七の罪科	ズィープトシュールト	薔薇の塔で眠る姫君	https://utaten.com/lyric/jb51101243/	Sound Horizon	1
+七の苦痛	ズィーベンパイン	宵闇の唄	https://utaten.com/lyric/jb51101238/	Sound Horizon	1
+下僕	しもべ	澪音の世界	https://utaten.com/lyric/jb50812048/	Sound Horizon	1
+不貞	いろ	青き伯爵の城	https://utaten.com/lyric/jb51101244/	Sound Horizon	1
+不運	マルチャンス	呪われし宝石	https://utaten.com/lyric/jb20802193/	Sound Horizon	1
+不響和音	ハーモニー	エルの絵本【魔女とラフレンツェ】	https://utaten.com/lyric/jb20810006/	Sound Horizon	1
+世界	ばしょ	焔	https://utaten.com/lyric/jb20802191/	Sound Horizon	1
+世界	もの	歓びと哀しみの葡萄酒	https://utaten.com/lyric/jb20802198/	Sound Horizon	1
+世界	モザイク	宵闇の唄	https://utaten.com/lyric/jb51101238/	Sound Horizon	1
+乙女	エウリュディケ	エルの絵本【魔女とラフレンツェ】	https://utaten.com/lyric/jb20810006/	Sound Horizon	1
+乙女	パルテノス	死せる乙女その手には水月	https://utaten.com/lyric/jb50810097/	Sound Horizon	1
+乙女	ローレライ	生と死を別つ境界の古井戸	https://utaten.com/lyric/jb51101242/	Sound Horizon	1
+乙女宮	パルテノス	星女神の巫女	https://utaten.com/lyric/jb50810096/	Sound Horizon	1
+亡母	なきはは	硝子の棺で眠る姫君	https://utaten.com/lyric/jb51101241/	Sound Horizon	1
+交響曲	シンフォニア	終端の王と異世界の騎士	https://utaten.com/lyric/jb50812051/	Sound Horizon	1
+人々	たみ	神々が愛した楽園	https://utaten.com/lyric/jb50812052/	Sound Horizon	1
+人形	ドール	西洋骨董屋根裏堂	https://utaten.com/lyric/iz18120625/	Sound Horizon	1
+人生	いのち	エルの天秤	https://utaten.com/lyric/jb20810010/	Sound Horizon	2
+人生	いのち	檻の中の箱庭	https://utaten.com/lyric/mi22092217/	Sound Horizon	2
+人生	せい	星屑の革紐	https://utaten.com/lyric/jb20802194/	Sound Horizon	2
+人生	せい	西洋骨董屋根裏堂	https://utaten.com/lyric/iz18120625/	Sound Horizon	2
+人生	セイ	黄昏の賢者	https://utaten.com/lyric/jb20802199/	Sound Horizon	1
+人生	ラビ	見えざる腕	https://utaten.com/lyric/jb20802192/	Sound Horizon	1
+人間	ひと	エルの天秤	https://utaten.com/lyric/jb20810010/	Sound Horizon	8
+人間	ひと	死せる者達の物語	https://utaten.com/lyric/jb50810095/	Sound Horizon	8
+人間	ひと	死せる英雄達の戦い	https://utaten.com/lyric/jb50810099/	Sound Horizon	8
+他人	ひと	Sacrifice	https://utaten.com/lyric/jb20810011/	Sound Horizon	3
+他人	ひと	エルの天秤	https://utaten.com/lyric/jb20810010/	Sound Horizon	3
+他人	ひと	辿りつく詩	https://utaten.com/lyric/jb50812045/	Sound Horizon	3
+他者	ひと	人生は入れ子人形	https://utaten.com/lyric/jb50810087/	Sound Horizon	1
+代償	リスク	澪音の世界	https://utaten.com/lyric/jb50812048/	Sound Horizon	1
+令嬢	マドモワゼル	檻の中の花	https://utaten.com/lyric/jb50812050/	Sound Horizon	1
+伍	サンク	黄昏の賢者	https://utaten.com/lyric/jb20802199/	Sound Horizon	1
+伝言	メッサージュ	朝と夜の物語	https://utaten.com/lyric/jb20802190/	Sound Horizon	1
+伝説	いいつたえ	薔薇の塔で眠る姫君	https://utaten.com/lyric/jb51101243/	Sound Horizon	1
+伯爵家	レコンテ	歓びと哀しみの葡萄酒	https://utaten.com/lyric/jb20802198/	Sound Horizon	1
+何処	いずこ	死せる者達の物語	https://utaten.com/lyric/jb50810095/	Sound Horizon	1
+何刻	いつ	彼女が魔女になった理由	https://utaten.com/lyric/jb71006114/	Sound Horizon	2
+何刻	いつ	神々が愛した楽園	https://utaten.com/lyric/jb50812052/	Sound Horizon	2
+使用人	おとこ	エルの天秤	https://utaten.com/lyric/jb20810010/	Sound Horizon	1
+使用人	アンプロワイエ	歓びと哀しみの葡萄酒	https://utaten.com/lyric/jb20802198/	Sound Horizon	1
+修道院	モナステル	天使の彫像	https://utaten.com/lyric/jb20802196/	Sound Horizon	1
+兄	アゼルフォス	死せる者達の物語	https://utaten.com/lyric/jb50810095/	Sound Horizon	1
+兄	フラーテル	Ark	https://utaten.com/lyric/jb20810005/	Sound Horizon	1
+兄さん	エレフ	星女神の巫女	https://utaten.com/lyric/jb50810096/	Sound Horizon	1
+兄妹	イミス	死せる者達の物語	https://utaten.com/lyric/jb50810095/	Sound Horizon	1
+兄弟	アークフ	侵略する者される者	https://utaten.com/lyric/jb20810003/	Sound Horizon	1
+入れ子人形	マトリョーシカ	人生は入れ子人形	https://utaten.com/lyric/jb50810087/	Sound Horizon	1
+全速力	スピード	ヴァニシング・スターライト(よだかの星)	https://utaten.com/lyric/iz15121994/	Sound Horizon	1
+其れは	セイ	美しきもの	https://utaten.com/lyric/jb20802197/	Sound Horizon	1
+円舞曲	ワルツ	終端の王と異世界の騎士	https://utaten.com/lyric/jb50812051/	Sound Horizon	1
+再征服	レコンキスタ	争いの系譜	https://utaten.com/lyric/jb20810001/	Sound Horizon	1
+再征服せよ	レコンキスタ	争いの系譜	https://utaten.com/lyric/jb20810001/	Sound Horizon	1
+処女	おとめ	薔薇の塔で眠る姫君	https://utaten.com/lyric/jb51101243/	Sound Horizon	1
+処女	アンジュ	西洋骨董屋根裏堂	https://utaten.com/lyric/iz18120625/	Sound Horizon	1
+刃物	ナイフ	澪音の世界	https://utaten.com/lyric/jb50812048/	Sound Horizon	1
+切り札	カルト	歓びと哀しみの葡萄酒	https://utaten.com/lyric/jb20802198/	Sound Horizon	1
+刑罰	ピエレ	呪われし宝石	https://utaten.com/lyric/jb20802193/	Sound Horizon	1
+別人格	アナザー	StarDust	https://utaten.com/lyric/jb20810013/	Sound Horizon	1
+刺青	タトゥー	エルの絵本【笛吹き男とパレード】	https://utaten.com/lyric/jb20810012/	Sound Horizon	1
+北狄	アマゾン	死せる英雄達の戦い	https://utaten.com/lyric/jb50810099/	Sound Horizon	1
+博打人生	ゲーム	星の綺麗な夜	https://utaten.com/lyric/jb71310038/	Sound Horizon	1
+即ち創造	プレナシオン	天使の彫像	https://utaten.com/lyric/jb20802196/	Sound Horizon	1
+原罪	つみ	エルの肖像	https://utaten.com/lyric/jb20810008/	Sound Horizon	1
+参	トロワ	黄昏の賢者	https://utaten.com/lyric/jb20802199/	Sound Horizon	1
+友達	ジョニー	おやすみレニー	https://utaten.com/lyric/jb71310043/	Sound Horizon	1
+双子宮	ディデュモイ	星女神の巫女	https://utaten.com/lyric/jb50810096/	Sound Horizon	1
+双星	ほし	死せる者達の物語	https://utaten.com/lyric/jb50810095/	Sound Horizon	1
+口紅	ルージュ	StarDust	https://utaten.com/lyric/jb20810013/	Sound Horizon	1
+口風琴	ハーモニカ	美しきもの	https://utaten.com/lyric/jb20802197/	Sound Horizon	1
+可能性	ポテンシャル	西洋骨董屋根裏堂	https://utaten.com/lyric/iz18120625/	Sound Horizon	1
+同胞	とも	死せる者達の物語	https://utaten.com/lyric/jb50810095/	Sound Horizon	1
+名	ノーム	見えざる腕	https://utaten.com/lyric/jb20802192/	Sound Horizon	1
+名声	めえせえ	人生は入れ子人形	https://utaten.com/lyric/jb50810087/	Sound Horizon	1
+君	トワ	黄昏の賢者	https://utaten.com/lyric/jb20802199/	Sound Horizon	1
+君の輝き	ダインシャイン	宵闇の唄	https://utaten.com/lyric/jb51101238/	Sound Horizon	1
+君は独り	ドゥビストアライン	宵闇の唄	https://utaten.com/lyric/jb51101238/	Sound Horizon	1
+哀しみ	シャングラン	歓びと哀しみの葡萄酒	https://utaten.com/lyric/jb20802198/	Sound Horizon	1
+品質	カリテ	歓びと哀しみの葡萄酒	https://utaten.com/lyric/jb20802198/	Sound Horizon	1
+嗜虐的	サディスティック	エルの天秤	https://utaten.com/lyric/jb20810010/	Sound Horizon	1
+回転盤	ルーレット	呪われし宝石	https://utaten.com/lyric/jb20802193/	Sound Horizon	1
+地平線	せかい	11文字の伝言	https://utaten.com/lyric/jb20802200/	Sound Horizon	2
+地平線	せかい	檻の中の箱庭	https://utaten.com/lyric/mi22092217/	Sound Horizon	2
+地平線	ホリゾン	黄昏の賢者	https://utaten.com/lyric/jb20802199/	Sound Horizon	1
+坊や	メル	彼女が魔女になった理由	https://utaten.com/lyric/jb71006114/	Sound Horizon	1
+城壁	しろ	死と嘆きの風の都-Ιλιον-	https://utaten.com/lyric/ya15030217/	Sound Horizon	1
+報告	ニュース	星の綺麗な夜	https://utaten.com/lyric/jb71310038/	Sound Horizon	1
+場処	ところ	聖なる詩人の島	https://utaten.com/lyric/jb50810093/	Sound Horizon	1
+墓碑銘	エピタフ	暁光の唄	https://utaten.com/lyric/jb51101246/	Sound Horizon	1
+壁石	いし	死と嘆きと風の都	https://utaten.com/lyric/jb50810092/	Sound Horizon	2
+壁石	いし	死と嘆きの風の都-Ιλιον-	https://utaten.com/lyric/ya15030217/	Sound Horizon	2
+壱	アン	黄昏の賢者	https://utaten.com/lyric/jb20802199/	Sound Horizon	1
+売女	ぽるね	死と嘆きの風の都-Ιλιον-	https://utaten.com/lyric/ya15030217/	Sound Horizon	1
+売女	ボルネ	死と嘆きと風の都	https://utaten.com/lyric/jb50810092/	Sound Horizon	1
+夕闇	よいやみ	死と嘆きと風の都	https://utaten.com/lyric/jb50810092/	Sound Horizon	2
+夕闇	よいやみ	死と嘆きの風の都-Ιλιον-	https://utaten.com/lyric/ya15030217/	Sound Horizon	2
+多層菓子	ミルフィーユ	光と闇の童話	https://utaten.com/lyric/jb71006112/	Sound Horizon	1
+夜	ニュイ	檻の中の花	https://utaten.com/lyric/jb50812050/	Sound Horizon	1
+夢幻	むそう	エルの楽園[→ side:E→]	https://utaten.com/lyric/jb20810004/	Sound Horizon	1
+夢想的	ロマンティック	エルの天秤	https://utaten.com/lyric/jb20810010/	Sound Horizon	1
+大地の恵み	テロワール	歓びと哀しみの葡萄酒	https://utaten.com/lyric/jb20802198/	Sound Horizon	1
+大抵の場合	ユークスファ	見えざる腕	https://utaten.com/lyric/jb20802192/	Sound Horizon	1
+大河	ボルガ	人生は入れ子人形	https://utaten.com/lyric/jb50810087/	Sound Horizon	1
+大蛇	セレペンス	エルの絵本【魔女とラフレンツェ】	https://utaten.com/lyric/jb20810006/	Sound Horizon	1
+大飢饉	グレートファミン	おやすみレニー	https://utaten.com/lyric/jb71310043/	Sound Horizon	1
+天使	アンジュ	11文字の伝言	https://utaten.com/lyric/jb20802200/	Sound Horizon	2
+天使	アンジュ	天使の彫像	https://utaten.com/lyric/jb20802196/	Sound Horizon	2
+天球	そら	星女神の巫女	https://utaten.com/lyric/jb50810096/	Sound Horizon	1
+太陽	ヘリオス	雷神域の英雄	https://utaten.com/lyric/jb50810091/	Sound Horizon	1
+太陽神	イリオス	聖なる詩人の島	https://utaten.com/lyric/jb50810093/	Sound Horizon	1
+夫	ショーン	おやすみレニー	https://utaten.com/lyric/jb71310043/	Sound Horizon	1
+失敗	へま	呪われし宝石	https://utaten.com/lyric/jb20802193/	Sound Horizon	1
+契約	ちかい	石畳の緋き悪魔	https://utaten.com/lyric/jb20810002/	Sound Horizon	1
+女	ミシェル	檻の中の花	https://utaten.com/lyric/jb50812050/	Sound Horizon	1
+女の子	アイン・メートヒェン	光と闇の童話	https://utaten.com/lyric/jb71006112/	Sound Horizon	1
+女優	アクトリス	檻の中の花	https://utaten.com/lyric/jb50812050/	Sound Horizon	1
+女優達よ	シャオシュピーレリンネン	宵闇の唄	https://utaten.com/lyric/jb51101238/	Sound Horizon	1
+女性	ひと	Baroque	https://utaten.com/lyric/jb20810007/	Sound Horizon	2
+女性	ひと	硝子の棺で眠る姫君	https://utaten.com/lyric/jb51101241/	Sound Horizon	2
+女性	レディ	星の綺麗な夜	https://utaten.com/lyric/jb71310038/	Sound Horizon	1
+女王	アーレ	呪われし宝石	https://utaten.com/lyric/jb20802193/	Sound Horizon	1
+女神	ミラ	人生は入れ子人形	https://utaten.com/lyric/jb50810087/	Sound Horizon	2
+女神	ミラ	死せる英雄達の戦い	https://utaten.com/lyric/jb50810099/	Sound Horizon	2
+女蛮族	アマゾン	死と嘆きと風の都	https://utaten.com/lyric/jb50810092/	Sound Horizon	1
+妹	アゼルフィー	死せる者達の物語	https://utaten.com/lyric/jb50810095/	Sound Horizon	1
+妹	ソロル	Ark	https://utaten.com/lyric/jb20810005/	Sound Horizon	1
+妹	ノエル	呪われし宝石	https://utaten.com/lyric/jb20802193/	Sound Horizon	1
+妹	プルー	星屑の革紐	https://utaten.com/lyric/jb20802194/	Sound Horizon	1
+娼婦	カシサンマ	呪われし宝石	https://utaten.com/lyric/jb20802193/	Sound Horizon	1
+季節	とき	Yield	https://utaten.com/lyric/jb20810009/	Sound Horizon	3
+季節	とき	死せる乙女その手には水月	https://utaten.com/lyric/jb50810097/	Sound Horizon	3
+季節	とき	緋色の風車	https://utaten.com/lyric/jb20802195/	Sound Horizon	3
+季節	セゾン	歓びと哀しみの葡萄酒	https://utaten.com/lyric/jb20802198/	Sound Horizon	2
+季節	セゾン	美しきもの	https://utaten.com/lyric/jb20802197/	Sound Horizon	2
+孤独	ひとり	星屑の革紐	https://utaten.com/lyric/jb20802194/	Sound Horizon	1
+学者	ひと	人生は入れ子人形	https://utaten.com/lyric/jb50810087/	Sound Horizon	1
+宝物	もの	緋色の風車	https://utaten.com/lyric/jb20802195/	Sound Horizon	1
+宝石	いし	天使の彫像	https://utaten.com/lyric/jb20802196/	Sound Horizon	1
+宝石	ピエレ	呪われし宝石	https://utaten.com/lyric/jb20802193/	Sound Horizon	1
+宝石	ピエール	朝と夜の物語	https://utaten.com/lyric/jb20802190/	Sound Horizon	1
+宝石商	ホーネンソン	呪われし宝石	https://utaten.com/lyric/jb20802193/	Sound Horizon	1
+宿命	さだめ	神々が愛した楽園	https://utaten.com/lyric/jb50812052/	Sound Horizon	1
+寝具	ベッド	おやすみレニー	https://utaten.com/lyric/jb71310043/	Sound Horizon	2
+寝具	ベッド	星屑の革紐	https://utaten.com/lyric/jb20802194/	Sound Horizon	2
+寡婦	はは	生と死を別つ境界の古井戸	https://utaten.com/lyric/jb51101242/	Sound Horizon	1
+対価	それ	西洋骨董屋根裏堂	https://utaten.com/lyric/iz18120625/	Sound Horizon	1
+小さな口	ムンテライン	宵闇の唄	https://utaten.com/lyric/jb51101238/	Sound Horizon	1
+小さな川	バシュライン	宵闇の唄	https://utaten.com/lyric/jb51101238/	Sound Horizon	1
+小銃	マスケット	星の綺麗な夜	https://utaten.com/lyric/jb71310038/	Sound Horizon	1
+少女	ひと	Baroque	https://utaten.com/lyric/jb20810007/	Sound Horizon	1
+少女	エル	エルの肖像	https://utaten.com/lyric/jb20810008/	Sound Horizon	1
+少女	フィール	呪われし宝石	https://utaten.com/lyric/jb20802193/	Sound Horizon	1
+少女	メートヒェン	宵闇の唄	https://utaten.com/lyric/jb51101238/	Sound Horizon	1
+少女	モニカ	美しきもの	https://utaten.com/lyric/jb20802197/	Sound Horizon	1
+少年	かれ	終端の王と異世界の騎士	https://utaten.com/lyric/jb50812051/	Sound Horizon	1
+少年	ギャルソン	檻の中の花	https://utaten.com/lyric/jb50812050/	Sound Horizon	2
+少年	ギャルソン	西洋骨董屋根裏堂	https://utaten.com/lyric/iz18120625/	Sound Horizon	2
+居城	シャトー	見えざる腕	https://utaten.com/lyric/jb20802192/	Sound Horizon	1
+屋外	そと	星屑の革紐	https://utaten.com/lyric/jb20802194/	Sound Horizon	1
+屍肉	にく	緋色の風車	https://utaten.com/lyric/jb20802195/	Sound Horizon	1
+嵐女神	シエラ	奴隷達の英雄	https://utaten.com/lyric/jb50810098/	Sound Horizon	1
+工房	アトリエ	天使の彫像	https://utaten.com/lyric/jb20802196/	Sound Horizon	1
+希望	みらい	死せる英雄達の戦い	https://utaten.com/lyric/jb50810099/	Sound Horizon	1
+希望	ゆめ	星の綺麗な夜	https://utaten.com/lyric/jb71310038/	Sound Horizon	1
+希望	エルピーザ	奴隷市場	https://utaten.com/lyric/jb50810090/	Sound Horizon	1
+平行世界	パラレルワールド	西洋骨董屋根裏堂	https://utaten.com/lyric/iz18120625/	Sound Horizon	1
+年月	とき	神々が愛した楽園	https://utaten.com/lyric/jb50812052/	Sound Horizon	1
+幸福	しあわせ	この狭い鳥籠の中で	https://utaten.com/lyric/jb71006113/	Sound Horizon	6
+幸福	しあわせ	エルの天秤	https://utaten.com/lyric/jb20810010/	Sound Horizon	6
+幸福	しあわせ	黄昏の賢者	https://utaten.com/lyric/jb20802199/	Sound Horizon	6
+幸福	ひかり	暁光の唄	https://utaten.com/lyric/jb51101246/	Sound Horizon	1
+幸福	ボヌール	11文字の伝言	https://utaten.com/lyric/jb20802200/	Sound Horizon	1
+幻喪	ドエル	呪われし宝石	https://utaten.com/lyric/jb20802193/	Sound Horizon	1
+幻想	やみ	朝と夜の物語	https://utaten.com/lyric/jb20802190/	Sound Horizon	1
+幻想	ゆめ	エルの楽園 [→ sideA →]	https://utaten.com/lyric/ya15030218/	Sound Horizon	3
+幻想	ゆめ	星の綺麗な夜	https://utaten.com/lyric/jb71310038/	Sound Horizon	3
+幻想	ゆめ	星屑の革紐	https://utaten.com/lyric/jb20802194/	Sound Horizon	3
+幻橙	ひかり	この狭い鳥籠の中で	https://utaten.com/lyric/jb71006113/	Sound Horizon	1
+弐	ドゥ	黄昏の賢者	https://utaten.com/lyric/jb20802199/	Sound Horizon	1
+弓矢	アロー	恋人を射ち堕とした日	https://utaten.com/lyric/jb50812046/	Sound Horizon	1
+影	オンブル	呪われし宝石	https://utaten.com/lyric/jb20802193/	Sound Horizon	1
+役者	ドール	終端の王と異世界の騎士	https://utaten.com/lyric/jb50812051/	Sound Horizon	1
+彼	オルフェウス	エルの絵本【魔女とラフレンツェ】	https://utaten.com/lyric/jb20810006/	Sound Horizon	1
+彼の人生	サビ	見えざる腕	https://utaten.com/lyric/jb20802192/	Sound Horizon	1
+後悔	ルグレ	天使の彫像	https://utaten.com/lyric/jb20802196/	Sound Horizon	1
+御主人様	マスター	魔法使いサラバント	https://utaten.com/lyric/jb50812047/	Sound Horizon	1
+微笑	えみ	歓びと哀しみの葡萄酒	https://utaten.com/lyric/jb20802198/	Sound Horizon	1
+微笑	ほほえみ	Sacrifice	https://utaten.com/lyric/jb20810011/	Sound Horizon	1
+徹底的	ドラスティック	エルの天秤	https://utaten.com/lyric/jb20810010/	Sound Horizon	1
+心算	つもり	Ark	https://utaten.com/lyric/jb20810005/	Sound Horizon	3
+心算	つもり	澪音の世界	https://utaten.com/lyric/jb50812048/	Sound Horizon	3
+心算	つもり	火刑の魔女	https://utaten.com/lyric/jb51101239/	Sound Horizon	3
+性格	タイプ	西洋骨董屋根裏堂	https://utaten.com/lyric/iz18120625/	Sound Horizon	1
+恋人	あなた	恋人を射ち堕とした日	https://utaten.com/lyric/jb50812046/	Sound Horizon	2
+恋人	あなた	辿りつく詩	https://utaten.com/lyric/jb50812045/	Sound Horizon	2
+恋人	ひと	死せる英雄達の戦い	https://utaten.com/lyric/jb50810099/	Sound Horizon	1
+恋心	スイーツ	Yield	https://utaten.com/lyric/jb20810009/	Sound Horizon	1
+恋物語	ロマンス	エルの肖像	https://utaten.com/lyric/jb20810008/	Sound Horizon	1
+恩寵	ひかり	暁光の唄	https://utaten.com/lyric/jb51101246/	Sound Horizon	1
+息仔	ねくろす	死と嘆きの風の都-Ιλιον-	https://utaten.com/lyric/ya15030217/	Sound Horizon	1
+息子	レナード	おやすみレニー	https://utaten.com/lyric/jb71310043/	Sound Horizon	1
+悪夢	ゆめ	見えざる腕	https://utaten.com/lyric/jb20802192/	Sound Horizon	1
+悪魔	トイフェル	硝子の棺で眠る姫君	https://utaten.com/lyric/jb51101241/	Sound Horizon	1
+情事	ゆめ	Yield	https://utaten.com/lyric/jb20810009/	Sound Horizon	1
+情景	シーン	呪われし宝石	https://utaten.com/lyric/jb20802193/	Sound Horizon	1
+情欲	イド	この狭い鳥籠の中で	https://utaten.com/lyric/jb71006113/	Sound Horizon	1
+想像力	イマジナシオン	天使の彫像	https://utaten.com/lyric/jb20802196/	Sound Horizon	1
+愛	アムール	檻の中の花	https://utaten.com/lyric/jb50812050/	Sound Horizon	1
+愛しい人よ	ディアナ	星の綺麗な夜	https://utaten.com/lyric/jb71310038/	Sound Horizon	1
+愛情	ひかり	暁光の唄	https://utaten.com/lyric/jb51101246/	Sound Horizon	1
+愛情	アフェクシオン	天使の彫像	https://utaten.com/lyric/jb20802196/	Sound Horizon	1
+愛犬	プルー	星屑の革紐	https://utaten.com/lyric/jb20802194/	Sound Horizon	1
+憧憬	ロマン	朝と夜の物語	https://utaten.com/lyric/jb20802190/	Sound Horizon	1
+我らが神よ	ディオス	争いの系譜	https://utaten.com/lyric/jb20810001/	Sound Horizon	1
+戯曲	ドラマ	終端の王と異世界の騎士	https://utaten.com/lyric/jb50812051/	Sound Horizon	1
+戯曲的	ドラマティック	エルの天秤	https://utaten.com/lyric/jb20810010/	Sound Horizon	1
+所為	せい	エルの楽園 [→ sideA →]	https://utaten.com/lyric/ya15030218/	Sound Horizon	1
+接吻	くちづけ	この狭い鳥籠の中で	https://utaten.com/lyric/jb71006113/	Sound Horizon	5
+接吻	くちづけ	石畳の緋き悪魔	https://utaten.com/lyric/jb20810002/	Sound Horizon	5
+接吻	くちづけ	磔刑の聖女	https://utaten.com/lyric/jb51101245/	Sound Horizon	5
+接吻	やくそく	辿りつく詩	https://utaten.com/lyric/jb50812045/	Sound Horizon	1
+接吻	ベゼ	檻の中の花	https://utaten.com/lyric/jb50812050/	Sound Horizon	1
+接吻	ルーズ	呪われし宝石	https://utaten.com/lyric/jb20802193/	Sound Horizon	1
+摂理	かみ	光と闇の童話	https://utaten.com/lyric/jb71006112/	Sound Horizon	4
+摂理	かみ	磔刑の聖女	https://utaten.com/lyric/jb51101245/	Sound Horizon	4
+摂理	かみ	西洋骨董屋根裏堂	https://utaten.com/lyric/iz18120625/	Sound Horizon	4
+操り人形	マリオネット	西洋骨董屋根裏堂	https://utaten.com/lyric/iz18120625/	Sound Horizon	1
+故郷	くに	星の綺麗な夜	https://utaten.com/lyric/jb71310038/	Sound Horizon	1
+故郷よ	アルカディア	遥か地平線の彼方へ	https://utaten.com/lyric/jb50810094/	Sound Horizon	1
+数式	しき	黄昏の賢者	https://utaten.com/lyric/jb20802199/	Sound Horizon	1
+旋律	メロス	死せる者達の物語	https://utaten.com/lyric/jb50810095/	Sound Horizon	1
+旋律	メロディー	美しきもの	https://utaten.com/lyric/jb20802197/	Sound Horizon	1
+明日	あす	星女神の巫女	https://utaten.com/lyric/jb50810096/	Sound Horizon	2
+明日	あす	生と死を別つ境界の古井戸	https://utaten.com/lyric/jb51101242/	Sound Horizon	2
+星	エトワール	星屑の革紐	https://utaten.com/lyric/jb20802194/	Sound Horizon	1
+星	ステラ	StarDust	https://utaten.com/lyric/jb20810013/	Sound Horizon	1
+星空	そら	死せる者達の物語	https://utaten.com/lyric/jb50810095/	Sound Horizon	1
+時代	とき	争いの系譜	https://utaten.com/lyric/jb20810001/	Sound Horizon	3
+時代	とき	暁光の唄	https://utaten.com/lyric/jb51101246/	Sound Horizon	3
+時代	とき	死せる英雄達の戦い	https://utaten.com/lyric/jb50810099/	Sound Horizon	3
+時間	とき	星屑の革紐	https://utaten.com/lyric/jb20802194/	Sound Horizon	2
+時間	とき	石畳の緋き悪魔	https://utaten.com/lyric/jb20810002/	Sound Horizon	2
+暖炉	ペチカ	人生は入れ子人形	https://utaten.com/lyric/jb50810087/	Sound Horizon	1
+暗闇	やみ	焔	https://utaten.com/lyric/jb20802191/	Sound Horizon	1
+書物	かみ	焔	https://utaten.com/lyric/jb20802191/	Sound Horizon	1
+曼珠沙華	リコリス	エルの絵本【魔女とラフレンツェ】	https://utaten.com/lyric/jb20810006/	Sound Horizon	1
+最高	グー	黒き女将の宿	https://utaten.com/lyric/jb51101240/	Sound Horizon	1
+月	フェンガリ	死せる乙女その手には水月	https://utaten.com/lyric/jb50810097/	Sound Horizon	1
+月	ルナ	StarDust	https://utaten.com/lyric/jb20810013/	Sound Horizon	1
+未来	とき	澪音の世界	https://utaten.com/lyric/jb50812048/	Sound Horizon	2
+未来	とき	雷神の系譜	https://utaten.com/lyric/jb50812049/	Sound Horizon	2
+未来	ひかり	暁光の唄	https://utaten.com/lyric/jb51101246/	Sound Horizon	1
+末妹よ	カチューシャ	人生は入れ子人形	https://utaten.com/lyric/jb50810087/	Sound Horizon	1
+東夷	バルバロイ	死せる英雄達の戦い	https://utaten.com/lyric/jb50810099/	Sound Horizon	1
+東方	アナトリア	雷神域の英雄	https://utaten.com/lyric/jb50810091/	Sound Horizon	1
+林檎	アップフェル	硝子の棺で眠る姫君	https://utaten.com/lyric/jb51101241/	Sound Horizon	1
+果実	ピノ	歓びと哀しみの葡萄酒	https://utaten.com/lyric/jb20802198/	Sound Horizon	1
+果実	フルーツ	Yield	https://utaten.com/lyric/jb20810009/	Sound Horizon	1
+果皮	タンニン	歓びと哀しみの葡萄酒	https://utaten.com/lyric/jb20802198/	Sound Horizon	1
+桑港	サンフランシスコ	おやすみレニー	https://utaten.com/lyric/jb71310043/	Sound Horizon	1
+楽劇	ショー	檻の中の箱庭	https://utaten.com/lyric/mi22092217/	Sound Horizon	1
+楽園	エデン	宵闇の唄	https://utaten.com/lyric/jb51101238/	Sound Horizon	1
+楽園	エル	エルの肖像	https://utaten.com/lyric/jb20810008/	Sound Horizon	1
+楽園	エルシオン	エルの絵本【魔女とラフレンツェ】	https://utaten.com/lyric/jb20810006/	Sound Horizon	1
+模型	モデル	Ark	https://utaten.com/lyric/jb20810005/	Sound Horizon	1
+権力	ちから	澪音の世界	https://utaten.com/lyric/jb50812048/	Sound Horizon	1
+樫	シェーヌ	歓びと哀しみの葡萄酒	https://utaten.com/lyric/jb20802198/	Sound Horizon	1
+橙色	オレンジ	11文字の伝言	https://utaten.com/lyric/jb20802200/	Sound Horizon	1
+檻	カージュ	檻の中の花	https://utaten.com/lyric/jb50812050/	Sound Horizon	1
+歓び	ジョワ	歓びと哀しみの葡萄酒	https://utaten.com/lyric/jb20802198/	Sound Horizon	1
+死神	かみ	澪音の世界	https://utaten.com/lyric/jb50812048/	Sound Horizon	1
+死神	リデュー	呪われし宝石	https://utaten.com/lyric/jb20802193/	Sound Horizon	1
+死者	われら	冥王	https://utaten.com/lyric/jb50810086/	Sound Horizon	1
+残照	ひかり	宵闇の唄	https://utaten.com/lyric/jb51101238/	Sound Horizon	1
+殺戮の女王	レーンドゥミシェル	呪われし宝石	https://utaten.com/lyric/jb20802193/	Sound Horizon	1
+母さん	ムッティ	火刑の魔女	https://utaten.com/lyric/jb51101239/	Sound Horizon	1
+母上	モイラ	冥王	https://utaten.com/lyric/jb50810086/	Sound Horizon	1
+母親	ママ	人生は入れ子人形	https://utaten.com/lyric/jb50810087/	Sound Horizon	1
+水底	みなそこ	エルの楽園[→ side:E→]	https://utaten.com/lyric/jb20810004/	Sound Horizon	1
+水底	みなぞこ	エルの天秤	https://utaten.com/lyric/jb20810010/	Sound Horizon	1
+水色の花	オルタンシア	焔	https://utaten.com/lyric/jb20802191/	Sound Horizon	1
+水面	みなも	この狭い鳥籠の中で	https://utaten.com/lyric/jb71006113/	Sound Horizon	3
+水面	みなも	死せる乙女その手には水月	https://utaten.com/lyric/jb50810097/	Sound Horizon	3
+水面	みなも	神々が愛した楽園	https://utaten.com/lyric/jb50812052/	Sound Horizon	3
+永遠	とわ	Ark	https://utaten.com/lyric/jb20810005/	Sound Horizon	7
+永遠	とわ	StarDust	https://utaten.com/lyric/jb20810013/	Sound Horizon	7
+永遠	とわ	死せる英雄達の戦い	https://utaten.com/lyric/jb50810099/	Sound Horizon	7
+法衣	ローブ	雷神の系譜	https://utaten.com/lyric/jb50812049/	Sound Horizon	1
+洋靴	ヒール	StarDust	https://utaten.com/lyric/jb20810013/	Sound Horizon	1
+海原	うみ	聖なる詩人の島	https://utaten.com/lyric/jb50810093/	Sound Horizon	1
+海原女神	サラサ	聖なる詩人の島	https://utaten.com/lyric/jb50810093/	Sound Horizon	1
+海馬	きかん	Ark	https://utaten.com/lyric/jb20810005/	Sound Horizon	1
+液体	サン	檻の中の花	https://utaten.com/lyric/jb50812050/	Sound Horizon	2
+液体	サン	見えざる腕	https://utaten.com/lyric/jb20802192/	Sound Horizon	2
+深紅	スカーレット	StarDust	https://utaten.com/lyric/jb20810013/	Sound Horizon	1
+渇き	ソアフ	歓びと哀しみの葡萄酒	https://utaten.com/lyric/jb20802198/	Sound Horizon	1
+渋み	アストラジャン	歓びと哀しみの葡萄酒	https://utaten.com/lyric/jb20802198/	Sound Horizon	1
+漆黒	くろ	宵闇の唄	https://utaten.com/lyric/jb51101238/	Sound Horizon	1
+焼き菓子	レープクーヘン	火刑の魔女	https://utaten.com/lyric/jb51101239/	Sound Horizon	1
+父さん	モンペール	星屑の革紐	https://utaten.com/lyric/jb20802194/	Sound Horizon	1
+父様	ととさま	沈んだ歌姫	https://utaten.com/lyric/sa15120214/	Sound Horizon	1
+父親	カージュ	西洋骨董屋根裏堂	https://utaten.com/lyric/iz18120625/	Sound Horizon	1
+父親	パパ	人生は入れ子人形	https://utaten.com/lyric/jb50810087/	Sound Horizon	1
+父親	ペール	歓びと哀しみの葡萄酒	https://utaten.com/lyric/jb20802198/	Sound Horizon	2
+父親	ペール	見えざる腕	https://utaten.com/lyric/jb20802192/	Sound Horizon	2
+父達	とうたち	黒き女将の宿	https://utaten.com/lyric/jb51101240/	Sound Horizon	1
+牝猫	シャット	見えざる腕	https://utaten.com/lyric/jb20802192/	Sound Horizon	1
+物語	ロマン	宵闇の唄	https://utaten.com/lyric/jb51101238/	Sound Horizon	8
+物語	ロマン	朝と夜の物語	https://utaten.com/lyric/jb20802190/	Sound Horizon	8
+物語	ロマン	焔	https://utaten.com/lyric/jb20802191/	Sound Horizon	8
+物語の意味	ロマン	11文字の伝言	https://utaten.com/lyric/jb20802200/	Sound Horizon	1
+物語の証	ロマン	11文字の伝言	https://utaten.com/lyric/jb20802200/	Sound Horizon	1
+狂乱の和音	リュヌノアクモニー	緋色の風車	https://utaten.com/lyric/jb20802195/	Sound Horizon	1
+狂夢	ゆめ	澪音の世界	https://utaten.com/lyric/jb50812048/	Sound Horizon	1
+狂詩曲	ラプソディア	終端の王と異世界の騎士	https://utaten.com/lyric/jb50812051/	Sound Horizon	1
+狩人	かりうど	硝子の棺で眠る姫君	https://utaten.com/lyric/jb51101241/	Sound Horizon	1
+獅子宮	レオン	星女神の巫女	https://utaten.com/lyric/jb50810096/	Sound Horizon	1
+獲物	もの	呪われし宝石	https://utaten.com/lyric/jb20802193/	Sound Horizon	1
+玄関	エントランス	西洋骨董屋根裏堂	https://utaten.com/lyric/iz18120625/	Sound Horizon	1
+王	ロワ	黄昏の賢者	https://utaten.com/lyric/jb20802199/	Sound Horizon	1
+王妃	ファイル	呪われし宝石	https://utaten.com/lyric/jb20802193/	Sound Horizon	1
+王妃様	ディーケーニギン	硝子の棺で眠る姫君	https://utaten.com/lyric/jb51101241/	Sound Horizon	1
+王子	プランス	呪われし宝石	https://utaten.com/lyric/jb20802193/	Sound Horizon	1
+王者	おう	冥王	https://utaten.com/lyric/jb50810086/	Sound Horizon	1
+王都	ロマーナ	沈んだ歌姫	https://utaten.com/lyric/sa15120214/	Sound Horizon	1
+現在	いま	この狭い鳥籠の中で	https://utaten.com/lyric/jb71006113/	Sound Horizon	4
+現在	いま	朝と夜の物語	https://utaten.com/lyric/jb20802190/	Sound Horizon	4
+現在	いま	死せる者達の物語	https://utaten.com/lyric/jb50810095/	Sound Horizon	4
+現実	かなしみ	ヴァニシング・スターライト(よだかの星)	https://utaten.com/lyric/iz15121994/	Sound Horizon	1
+理想	そら	ヴァニシング・スターライト(よだかの星)	https://utaten.com/lyric/iz15121994/	Sound Horizon	1
+理想	エル	エルの肖像	https://utaten.com/lyric/jb20810008/	Sound Horizon	1
+理由	わけ	薔薇の塔で眠る姫君	https://utaten.com/lyric/jb51101243/	Sound Horizon	1
+甘い果実	ララスイーツ	Yield	https://utaten.com/lyric/jb20810009/	Sound Horizon	1
+甘み	ドゥスール	歓びと哀しみの葡萄酒	https://utaten.com/lyric/jb20802198/	Sound Horizon	1
+生命	いのち	檻の中の箱庭	https://utaten.com/lyric/mi22092217/	Sound Horizon	5
+生命	いのち	神々が愛した楽園	https://utaten.com/lyric/jb50812052/	Sound Horizon	5
+生命	いのち	終端の王と異世界の騎士	https://utaten.com/lyric/jb50812051/	Sound Horizon	5
+生命	ひと	焔	https://utaten.com/lyric/jb20802191/	Sound Horizon	2
+生命	ひと	美しきもの	https://utaten.com/lyric/jb20802197/	Sound Horizon	2
+生存	せい	美しきもの	https://utaten.com/lyric/jb20802197/	Sound Horizon	1
+生者	あなた	冥王	https://utaten.com/lyric/jb50810086/	Sound Horizon	1
+男	ローラン	見えざる腕	https://utaten.com/lyric/jb20802192/	Sound Horizon	1
+画布	トワレ	美しきもの	https://utaten.com/lyric/jb20802197/	Sound Horizon	1
+異民族	バルバロイ	雷神域の英雄	https://utaten.com/lyric/jb50810091/	Sound Horizon	1
+疑惑	ツバイフェル	硝子の棺で眠る姫君	https://utaten.com/lyric/jb51101241/	Sound Horizon	1
+監視卿	ウォッチャー	Ark	https://utaten.com/lyric/jb20810005/	Sound Horizon	1
+監視鏡	モニター	Ark	https://utaten.com/lyric/jb20810005/	Sound Horizon	1
+瞬間	とき	Ark	https://utaten.com/lyric/jb20810005/	Sound Horizon	3
+瞬間	とき	緋色の風車	https://utaten.com/lyric/jb20802195/	Sound Horizon	3
+瞬間	とき	雷神の系譜	https://utaten.com/lyric/jb50812049/	Sound Horizon	3
+瞳	ウインク	この狭い鳥籠の中で	https://utaten.com/lyric/jb71006113/	Sound Horizon	1
+矜持	オグホイユ	呪われし宝石	https://utaten.com/lyric/jb20802193/	Sound Horizon	1
+知人	ひと	辿りつく詩	https://utaten.com/lyric/jb50812045/	Sound Horizon	1
+破落戸	ならずもの	星の綺麗な夜	https://utaten.com/lyric/jb71310038/	Sound Horizon	1
+硝子	ベレ	呪われし宝石	https://utaten.com/lyric/jb20802193/	Sound Horizon	1
+祖父	グランパ	歓びと哀しみの葡萄酒	https://utaten.com/lyric/jb20802198/	Sound Horizon	1
+神よ	ディオス	争いの系譜	https://utaten.com/lyric/jb20810001/	Sound Horizon	1
+私	モア	黄昏の賢者	https://utaten.com/lyric/jb20802199/	Sound Horizon	1
+私	モワ	檻の中の花	https://utaten.com/lyric/jb50812050/	Sound Horizon	1
+私の槍で	ロンギヌス	青き伯爵の城	https://utaten.com/lyric/jb51101244/	Sound Horizon	1
+秘石	いし	争いの系譜	https://utaten.com/lyric/jb20810001/	Sound Horizon	1
+穴	ロット	青き伯爵の城	https://utaten.com/lyric/jb51101244/	Sound Horizon	1
+竜騎兵	ドラグーン	星の綺麗な夜	https://utaten.com/lyric/jb71310038/	Sound Horizon	1
+童話	メアヒェン	宵闇の唄	https://utaten.com/lyric/jb51101238/	Sound Horizon	1
+童話	メルヒェン	光と闇の童話	https://utaten.com/lyric/jb71006112/	Sound Horizon	1
+笑顔	かお	天使の彫像	https://utaten.com/lyric/jb20802196/	Sound Horizon	1
+第七の物語	ズィーベン・メルヒェン	光と闇の童話	https://utaten.com/lyric/jb71006112/	Sound Horizon	1
+第五の物語	ロマン	星の綺麗な夜	https://utaten.com/lyric/jb71310038/	Sound Horizon	1
+管理者	コンチャオフシャー	呪われし宝石	https://utaten.com/lyric/jb20802193/	Sound Horizon	1
+箱舟	アーク	Ark	https://utaten.com/lyric/jb20810005/	Sound Horizon	1
+精神	こころ	Ark	https://utaten.com/lyric/jb20810005/	Sound Horizon	2
+精神	こころ	澪音の世界	https://utaten.com/lyric/jb50812048/	Sound Horizon	2
+紅の歌姫	ロベリア	沈んだ歌姫	https://utaten.com/lyric/sa15120214/	Sound Horizon	1
+紋章	しるし	雷神の系譜	https://utaten.com/lyric/jb50812049/	Sound Horizon	1
+純愛	あい	西洋骨董屋根裏堂	https://utaten.com/lyric/iz18120625/	Sound Horizon	1
+素描力	デッサン	天使の彫像	https://utaten.com/lyric/jb20802196/	Sound Horizon	1
+素数	かず	黄昏の賢者	https://utaten.com/lyric/jb20802199/	Sound Horizon	1
+紡錘	つむ	薔薇の塔で眠る姫君	https://utaten.com/lyric/jb51101243/	Sound Horizon	2
+紡錘	つむ	西洋骨董屋根裏堂	https://utaten.com/lyric/iz18120625/	Sound Horizon	2
+紫色の花	ヴィオレッド	焔	https://utaten.com/lyric/jb20802191/	Sound Horizon	1
+細工職人	アフチィエイザー	呪われし宝石	https://utaten.com/lyric/jb20802193/	Sound Horizon	1
+終端の王	エンディア	終端の王と異世界の騎士	https://utaten.com/lyric/jb50812051/	Sound Horizon	1
+継母	おんな	歓びと哀しみの葡萄酒	https://utaten.com/lyric/jb20802198/	Sound Horizon	1
+継母	はは	生と死を別つ境界の古井戸	https://utaten.com/lyric/jb51101242/	Sound Horizon	2
+継母	はは	硝子の棺で眠る姫君	https://utaten.com/lyric/jb51101241/	Sound Horizon	2
+継母	メア	歓びと哀しみの葡萄酒	https://utaten.com/lyric/jb20802198/	Sound Horizon	1
+緋い葡萄酒	ロットバイン	宵闇の唄	https://utaten.com/lyric/jb51101238/	Sound Horizon	1
+緋色の風車	ムーランルージュ	緋色の風車	https://utaten.com/lyric/jb20802195/	Sound Horizon	1
+署名	サイン	エルの肖像	https://utaten.com/lyric/jb20810008/	Sound Horizon	1
+美女神	カーラ	聖なる詩人の島	https://utaten.com/lyric/jb50810093/	Sound Horizon	1
+美姫	ひめ	西洋骨董屋根裏堂	https://utaten.com/lyric/iz18120625/	Sound Horizon	1
+美花	フルール	朝と夜の物語	https://utaten.com/lyric/jb20802190/	Sound Horizon	1
+義妹	いもうと	生と死を別つ境界の古井戸	https://utaten.com/lyric/jb51101242/	Sound Horizon	1
+羽毛	はね	生と死を別つ境界の古井戸	https://utaten.com/lyric/jb51101242/	Sound Horizon	1
+翼	ウイング	この狭い鳥籠の中で	https://utaten.com/lyric/jb71006113/	Sound Horizon	1
+老婆	ばばぁ	奴隷市場	https://utaten.com/lyric/jb50810090/	Sound Horizon	1
+老婆	ビエユ	呪われし宝石	https://utaten.com/lyric/jb20802193/	Sound Horizon	1
+老爺	じじぃ	奴隷市場	https://utaten.com/lyric/jb50810090/	Sound Horizon	1
+聖戦	あらそい	石畳の緋き悪魔	https://utaten.com/lyric/jb20810002/	Sound Horizon	1
+聖書	バイブル	星の綺麗な夜	https://utaten.com/lyric/jb71310038/	Sound Horizon	1
+聖都	イリオン	死せる英雄達の戦い	https://utaten.com/lyric/jb50810099/	Sound Horizon	1
+肉体	からだ	澪音の世界	https://utaten.com/lyric/jb50812048/	Sound Horizon	1
+肝臓料理	レバーカッヒェン	黒き女将の宿	https://utaten.com/lyric/jb51101240/	Sound Horizon	1
+肢体	からだ	緋色の風車	https://utaten.com/lyric/jb20802195/	Sound Horizon	2
+肢体	からだ	青き伯爵の城	https://utaten.com/lyric/jb51101244/	Sound Horizon	2
+胎内	なか	エルの絵本【魔女とラフレンツェ】	https://utaten.com/lyric/jb20810006/	Sound Horizon	1
+脚本	シナリオ	エルの天秤	https://utaten.com/lyric/jb20810010/	Sound Horizon	1
+腕白	かりなしろ	聖なる詩人の島	https://utaten.com/lyric/jb50810093/	Sound Horizon	1
+自我	おまえ	ヴァニシング・スターライト(よだかの星)	https://utaten.com/lyric/iz15121994/	Sound Horizon	1
+自我	エゴ	この狭い鳥籠の中で	https://utaten.com/lyric/jb71006113/	Sound Horizon	3
+自我	エゴ	澪音の世界	https://utaten.com/lyric/jb50812048/	Sound Horizon	3
+自我	エゴ	見えざる腕	https://utaten.com/lyric/jb20802192/	Sound Horizon	3
+花	フルール	檻の中の花	https://utaten.com/lyric/jb50812050/	Sound Horizon	1
+花代	どらくま	死と嘆きの風の都-Ιλιον-	https://utaten.com/lyric/ya15030217/	Sound Horizon	1
+花代	ドラクマ	死と嘆きと風の都	https://utaten.com/lyric/jb50810092/	Sound Horizon	1
+花弁	レペタル	檻の中の花	https://utaten.com/lyric/jb50812050/	Sound Horizon	1
+若い肢体	ジュネスコープ	檻の中の花	https://utaten.com/lyric/jb50812050/	Sound Horizon	1
+若者	わかき	冥王	https://utaten.com/lyric/jb50810086/	Sound Horizon	1
+苦	ニガ	石畳の緋き悪魔	https://utaten.com/lyric/jb20810002/	Sound Horizon	1
+茜空	そら	死せる者達の物語	https://utaten.com/lyric/jb50810095/	Sound Horizon	1
+華飾衣	クライト	青き伯爵の城	https://utaten.com/lyric/jb51101244/	Sound Horizon	1
+葡萄樹	ビーニュ	歓びと哀しみの葡萄酒	https://utaten.com/lyric/jb20802198/	Sound Horizon	1
+葡萄畑	クリマ	歓びと哀しみの葡萄酒	https://utaten.com/lyric/jb20802198/	Sound Horizon	1
+葡萄酒	ヴァン	歓びと哀しみの葡萄酒	https://utaten.com/lyric/jb20802198/	Sound Horizon	1
+蒼の歌姫	ジュリエッタ	沈んだ歌姫	https://utaten.com/lyric/sa15120214/	Sound Horizon	1
+薄布	ベール	天使の彫像	https://utaten.com/lyric/jb20802196/	Sound Horizon	1
+薄氷色	アイスブルー	澪音の世界	https://utaten.com/lyric/jb50812048/	Sound Horizon	1
+薔薇	ローズ	StarDust	https://utaten.com/lyric/jb20810013/	Sound Horizon	1
+薔薇の庭園	オゥゼン・ゴルデン	光と闇の童話	https://utaten.com/lyric/jb71006112/	Sound Horizon	1
+虚空	そら	エルの絵本【魔女とラフレンツェ】	https://utaten.com/lyric/jb20810006/	Sound Horizon	1
+血色の風車	ムーランルージュ	緋色の風車	https://utaten.com/lyric/jb20802195/	Sound Horizon	1
+血赤色	ルージュ	檻の中の花	https://utaten.com/lyric/jb50812050/	Sound Horizon	1
+街娼	でみえ	死と嘆きの風の都-Ιλιον-	https://utaten.com/lyric/ya15030217/	Sound Horizon	1
+街娼	デミエ	死と嘆きと風の都	https://utaten.com/lyric/jb50810092/	Sound Horizon	1
+衝動	いど	生と死を別つ境界の古井戸	https://utaten.com/lyric/jb51101242/	Sound Horizon	2
+衝動	いど	青き伯爵の城	https://utaten.com/lyric/jb51101244/	Sound Horizon	2
+衝動	イド	この狭い鳥籠の中で	https://utaten.com/lyric/jb71006113/	Sound Horizon	1
+衣装	シャツ	StarDust	https://utaten.com/lyric/jb20810013/	Sound Horizon	1
+衣装	ドレス	StarDust	https://utaten.com/lyric/jb20810013/	Sound Horizon	1
+表情	かお	天使の彫像	https://utaten.com/lyric/jb20802196/	Sound Horizon	1
+襤褸	もろ	エルの楽園[→ side:E→]	https://utaten.com/lyric/jb20810004/	Sound Horizon	1
+観客	きみ	終端の王と異世界の騎士	https://utaten.com/lyric/jb50812051/	Sound Horizon	1
+言葉	ことのは	神々が愛した楽園	https://utaten.com/lyric/jb50812052/	Sound Horizon	1
+詩人の島	レスボス	聖なる詩人の島	https://utaten.com/lyric/jb50810093/	Sound Horizon	1
+詩美	うたうるわ	死せる乙女その手には水月	https://utaten.com/lyric/jb50810097/	Sound Horizon	1
+調和	アルモニー	歓びと哀しみの葡萄酒	https://utaten.com/lyric/jb20802198/	Sound Horizon	1
+譚詩曲	バレディア	終端の王と異世界の騎士	https://utaten.com/lyric/jb50812051/	Sound Horizon	1
+讀罪	しょくざい	彼女が魔女になった理由	https://utaten.com/lyric/jb71006114/	Sound Horizon	1
+貴女	あなた	Ark	https://utaten.com/lyric/jb20810005/	Sound Horizon	4
+貴女	あなた	火刑の魔女	https://utaten.com/lyric/jb51101239/	Sound Horizon	4
+貴女	あなた	硝子の棺で眠る姫君	https://utaten.com/lyric/jb51101241/	Sound Horizon	4
+貴婦人	ダームノーブル	檻の中の花	https://utaten.com/lyric/jb50812050/	Sound Horizon	1
+貴婦人	マダム	西洋骨董屋根裏堂	https://utaten.com/lyric/iz18120625/	Sound Horizon	1
+貴方	ムシュー	檻の中の花	https://utaten.com/lyric/jb50812050/	Sound Horizon	1
+貴族	ノーブル	歓びと哀しみの葡萄酒	https://utaten.com/lyric/jb20802198/	Sound Horizon	1
+貴柱	あなた	冥王	https://utaten.com/lyric/jb50810086/	Sound Horizon	1
+賃金	かね	星の綺麗な夜	https://utaten.com/lyric/jb71310038/	Sound Horizon	1
+賢女	けんじゃ	西洋骨董屋根裏堂	https://utaten.com/lyric/iz18120625/	Sound Horizon	1
+賢者	サバン	黄昏の賢者	https://utaten.com/lyric/jb20802199/	Sound Horizon	1
+贖罪	エクスピアシオン	天使の彫像	https://utaten.com/lyric/jb20802196/	Sound Horizon	1
+赤	ルージュ	歓びと哀しみの葡萄酒	https://utaten.com/lyric/jb20802198/	Sound Horizon	1
+赤い城塞	アラハンブラ	侵略する者される者	https://utaten.com/lyric/jb20810003/	Sound Horizon	1
+赤色金剛石	ディアマンルージュ	呪われし宝石	https://utaten.com/lyric/jb20802193/	Sound Horizon	1
+身体	からだ	奴隷市場	https://utaten.com/lyric/jb50810090/	Sound Horizon	1
+輪舞曲	ロンド	終端の王と異世界の騎士	https://utaten.com/lyric/jb50812051/	Sound Horizon	2
+輪舞曲	ロンド	魔法使いサラバント	https://utaten.com/lyric/jb50812047/	Sound Horizon	2
+辺境	フロンティア	星の綺麗な夜	https://utaten.com/lyric/jb71310038/	Sound Horizon	1
+迎暁	グーテン・モルゲン	光と闇の童話	https://utaten.com/lyric/jb71006112/	Sound Horizon	1
+迎賓	グーテン・アーベント	光と闇の童話	https://utaten.com/lyric/jb71006112/	Sound Horizon	1
+追想	ゆめ	辿りつく詩	https://utaten.com/lyric/jb50812045/	Sound Horizon	1
+追憶	ゆめ	星屑の革紐	https://utaten.com/lyric/jb20802194/	Sound Horizon	1
+追走曲	カノン	エルの絵本【魔女とラフレンツェ】	https://utaten.com/lyric/jb20810006/	Sound Horizon	2
+追走曲	カノン	終端の王と異世界の騎士	https://utaten.com/lyric/jb50812051/	Sound Horizon	2
+退廃	でがだんす	エルの楽園 [→ sideA →]	https://utaten.com/lyric/ya15030218/	Sound Horizon	1
+退廃	デカダンス	エルの肖像	https://utaten.com/lyric/jb20810008/	Sound Horizon	1
+逆説定理	パラドックス	檻の中の箱庭	https://utaten.com/lyric/mi22092217/	Sound Horizon	1
+速度	スピード	ヴァニシング・スターライト(よだかの星)	https://utaten.com/lyric/iz15121994/	Sound Horizon	1
+造り手達	リニューオン	歓びと哀しみの葡萄酒	https://utaten.com/lyric/jb20802198/	Sound Horizon	1
+連鎖移民	チェーンイミグレーション	おやすみレニー	https://utaten.com/lyric/jb71310043/	Sound Horizon	1
+遊戯盤	ボード	エルの天秤	https://utaten.com/lyric/jb20810010/	Sound Horizon	1
+運命	かぜ	遥か地平線の彼方へ	https://utaten.com/lyric/jb50810094/	Sound Horizon	1
+運命	かのじょ	運命の双子	https://utaten.com/lyric/jb50810089/	Sound Horizon	1
+運命	かみ	おやすみレニー	https://utaten.com/lyric/jb71310043/	Sound Horizon	4
+運命	かみ	死せる英雄達の戦い	https://utaten.com/lyric/jb50810099/	Sound Horizon	4
+運命	かみ	運命の双子	https://utaten.com/lyric/jb50810089/	Sound Horizon	4
+運命	さだめ	檻の中の箱庭	https://utaten.com/lyric/mi22092217/	Sound Horizon	8
+運命	さだめ	死せる英雄達の戦い	https://utaten.com/lyric/jb50810099/	Sound Horizon	8
+運命	さだめ	運命の双子	https://utaten.com/lyric/jb50810089/	Sound Horizon	8
+運命	とわ	呪われし宝石	https://utaten.com/lyric/jb20802193/	Sound Horizon	1
+運命	みら	死と嘆きの風の都-Ιλιον-	https://utaten.com/lyric/ya15030217/	Sound Horizon	1
+運命	ミラ	人生は入れ子人形	https://utaten.com/lyric/jb50810087/	Sound Horizon	6
+運命	ミラ	奴隷市場	https://utaten.com/lyric/jb50810090/	Sound Horizon	6
+運命	ミラ	死せる乙女その手には水月	https://utaten.com/lyric/jb50810097/	Sound Horizon	6
+道化師	ピエロ	エルの絵本【笛吹き男とパレード】	https://utaten.com/lyric/jb20810012/	Sound Horizon	1
+道標	みちしるべ	エルの楽園[→ side:E→]	https://utaten.com/lyric/jb20810004/	Sound Horizon	2
+道標	みちしるべ	火刑の魔女	https://utaten.com/lyric/jb51101239/	Sound Horizon	2
+邪神	やつ	雷神の系譜	https://utaten.com/lyric/jb50812049/	Sound Horizon	1
+都合	つどう	おやすみレニー	https://utaten.com/lyric/jb71310043/	Sound Horizon	1
+野心家	ゴーゲッター	星の綺麗な夜	https://utaten.com/lyric/jb71310038/	Sound Horizon	1
+金管	ラッパ	11文字の伝言	https://utaten.com/lyric/jb20802200/	Sound Horizon	1
+金貨	コイン	エルの天秤	https://utaten.com/lyric/jb20810010/	Sound Horizon	2
+金貨	コイン	エルの楽園[→ side:E→]	https://utaten.com/lyric/jb20810004/	Sound Horizon	2
+鈍色	にびいろ	磔刑の聖女	https://utaten.com/lyric/jb51101245/	Sound Horizon	1
+鉱山	みね	呪われし宝石	https://utaten.com/lyric/jb20802193/	Sound Horizon	1
+銀鈴	ベル	エルの絵本【魔女とラフレンツェ】	https://utaten.com/lyric/jb20810006/	Sound Horizon	1
+鍵穴	エル	エルの肖像	https://utaten.com/lyric/jb20810008/	Sound Horizon	1
+鎮魂歌	レクエイエム	エルの絵本【魔女とラフレンツェ】	https://utaten.com/lyric/jb20810006/	Sound Horizon	1
+門	ゲート	神々が愛した楽園	https://utaten.com/lyric/jb50812052/	Sound Horizon	2
+門	ゲート	終端の王と異世界の騎士	https://utaten.com/lyric/jb50812051/	Sound Horizon	2
+闇	エレボス	雷神域の英雄	https://utaten.com/lyric/jb50810091/	Sound Horizon	1
+闇	テネブレ	呪われし宝石	https://utaten.com/lyric/jb20802193/	Sound Horizon	1
+闇	テネーブル	檻の中の花	https://utaten.com/lyric/jb50812050/	Sound Horizon	1
+陥落	おと	侵略する者される者	https://utaten.com/lyric/jb20810003/	Sound Horizon	1
+陶酔	ゆめ	終端の王と異世界の騎士	https://utaten.com/lyric/jb50812051/	Sound Horizon	2
+陶酔	ゆめ	黄昏の賢者	https://utaten.com/lyric/jb20802199/	Sound Horizon	2
+陽光	ひかり	彼女が魔女になった理由	https://utaten.com/lyric/jb71006114/	Sound Horizon	1
+雪白姫	シュネービトヒェン	硝子の棺で眠る姫君	https://utaten.com/lyric/jb51101241/	Sound Horizon	1
+零	ゼロ	黄昏の賢者	https://utaten.com/lyric/jb20802199/	Sound Horizon	1
+静寂	しじま	エルの天秤	https://utaten.com/lyric/jb20810010/	Sound Horizon	1
+革紐	アーネ	星屑の革紐	https://utaten.com/lyric/jb20802194/	Sound Horizon	1
+題名	タイトル	エルの肖像	https://utaten.com/lyric/jb20810008/	Sound Horizon	1
+風の都	イーリオン	死と嘆きと風の都	https://utaten.com/lyric/jb50810092/	Sound Horizon	2
+風の都	イーリオン	雷神域の英雄	https://utaten.com/lyric/jb50810091/	Sound Horizon	2
+風味	サヴォール	緋色の風車	https://utaten.com/lyric/jb20802195/	Sound Horizon	1
+風景画	ベイザージュ	美しきもの	https://utaten.com/lyric/jb20802197/	Sound Horizon	1
+風車	ムーランナヴァン	朝と夜の物語	https://utaten.com/lyric/jb20802190/	Sound Horizon	1
+風車小屋	ムーランルラ	天使の彫像	https://utaten.com/lyric/jb20802196/	Sound Horizon	1
+飯食	おまんまく	黒き女将の宿	https://utaten.com/lyric/jb51101240/	Sound Horizon	1
+馬車よ	トロイカ	人生は入れ子人形	https://utaten.com/lyric/jb50810087/	Sound Horizon	1
+騎士	シュバリエ	見えざる腕	https://utaten.com/lyric/jb20802192/	Sound Horizon	1
+騎士	ナイツ	終端の王と異世界の騎士	https://utaten.com/lyric/jb50812051/	Sound Horizon	1
+騎士	ローラン	見えざる腕	https://utaten.com/lyric/jb20802192/	Sound Horizon	1
+骨董品	メンバー	西洋骨董屋根裏堂	https://utaten.com/lyric/iz18120625/	Sound Horizon	1
+高級遊女	ヘタイラ	死と嘆きと風の都	https://utaten.com/lyric/jb50810092/	Sound Horizon	1
+麦酒	ビーア	黒き女将の宿	https://utaten.com/lyric/jb51101240/	Sound Horizon	1
+黄道十二宮	ホトーンゾーイディオーン	星女神の巫女	https://utaten.com/lyric/jb50810096/	Sound Horizon	1
+黒犬	プルー	星屑の革紐	https://utaten.com/lyric/jb20802194/	Sound Horizon	1
+鼓動	リズモス	死せる者達の物語	https://utaten.com/lyric/jb50810095/	Sound Horizon	1
+一年	ひととせ	二十四節気恋唄	https://utaten.com/lyric/to15051338/	angela	1
+何処	いずこ	シドニア	https://utaten.com/lyric/to15051331/	angela	2
+何処	いずこ	君想う	https://utaten.com/lyric/ac21051409/	angela	2
+明日	あす	奇跡のring	https://utaten.com/lyric/za15102130/	angela	5
+明日	あす	明日へのbrilliant road	https://utaten.com/lyric/za15102120/	angela	5
+明日	あす	謝罪状況	https://utaten.com/lyric/za15102142/	angela	5
+時代	とき	Start again	https://utaten.com/lyric/ym23012404/	angela	3
+時代	とき	その時、蒼穹へ	https://utaten.com/lyric/to15051337/	angela	3
+時代	とき	叫べ	https://utaten.com/lyric/qk20109062/	angela	3
+時間	とき	Jump up!	https://utaten.com/lyric/ya16083113/	angela	2
+時間	とき	ひとひらの未来	https://utaten.com/lyric/mi22012418/	angela	2
+未来	あした	愛すること	https://utaten.com/lyric/ya16083112/	angela	1
+未来	あす	クライシス	https://utaten.com/lyric/ac21051404/	angela	1
+水面	みなも	暗夜航路	https://utaten.com/lyric/mo15021014/	angela	1
+泡沫	うたかた	君想う	https://utaten.com/lyric/ac21051409/	angela	1
+現実	いま	Sail away	https://utaten.com/lyric/to15051339/	angela	1
+理由	わけ	Fly Alive	https://utaten.com/lyric/hw24012601/	angela	2
+理由	わけ	蒼穹の彼方	https://utaten.com/lyric/mi24111234/	angela	2
+生命	いのち	DEAD OR ALIVE	https://utaten.com/lyric/iz15110901/	angela	4
+生命	いのち	愛、ひと欠片	https://utaten.com/lyric/sa15042806/	angela	4
+生命	いのち	蒼穹の彼方	https://utaten.com/lyric/mi24111234/	angela	4
+真実	ほんとう	AYAKASHI	https://utaten.com/lyric/qa30609133/	angela	1
+瞬間	とき	Peace of mind	https://utaten.com/lyric/za15102158/	angela	2
+瞬間	とき	暗夜航路	https://utaten.com/lyric/mo15021014/	angela	2
+破片	かけら	YOU GET TO BURNING	https://utaten.com/lyric/ya15121195/	angela	1
+社会	まち	YOU GET TO BURNING	https://utaten.com/lyric/ya15121195/	angela	1
+羽根	はな	いつかのゼロから	https://utaten.com/lyric/jb51401094/	angela	1
+蒼穹	そら	DEAD OR ALIVE	https://utaten.com/lyric/iz15110901/	angela	6
+蒼穹	そら	イグジスト	https://utaten.com/lyric/mo15021006/	angela	6
+蒼穹	そら	蒼穹の彼方	https://utaten.com/lyric/mi24111234/	angela	6
+身体	からだ	Jump up!	https://utaten.com/lyric/ya16083113/	angela	5
+身体	からだ	イグジスト	https://utaten.com/lyric/mo15021006/	angela	5
+身体	からだ	暗夜航路	https://utaten.com/lyric/mo15021014/	angela	5
+運命	さだめ	シドニア	https://utaten.com/lyric/to15051331/	angela	2
+運命	さだめ	叫べ	https://utaten.com/lyric/qk20109062/	angela	2
+過去	イエスタデー	正面突破 We are!	https://utaten.com/lyric/mi25100706/	angela	1
+道標	みちしるべ	クライシス	https://utaten.com/lyric/ac21051404/	angela	1
+青春	いま	JUST COMMUNICATION	https://utaten.com/lyric/hw22072710/	angela	1
+光景	ビジョン	white forces	https://utaten.com/lyric/sa16020802/	fripSide	1
+恒星	ほし	Luminize	https://utaten.com/lyric/kz15051134/	fripSide	1
+惑星	ほし	clockwork planet	https://utaten.com/lyric/ac17042114/	fripSide	1
+感情	おもい	Hesitation Snow	https://utaten.com/lyric/iz16060901/	fripSide	1
+旋律	メロディ	meditations	https://utaten.com/lyric/yh16032417/	fripSide	1
+旋律	メロディー	Decade	https://utaten.com/lyric/jb51308009/	fripSide	1
+明日	あす	The Edge of Reality	https://utaten.com/lyric/mi26082409/	fripSide	14
+明日	あす	black bullet	https://utaten.com/lyric/jb81405023/	fripSide	14
+明日	あす	fortissimo-the ultimate crisis-	https://utaten.com/lyric/jb51308011/	fripSide	14
+時間	とき	Decade	https://utaten.com/lyric/jb51308009/	fripSide	4
+時間	とき	clockwork planet	https://utaten.com/lyric/ac17042114/	fripSide	4
+時間	とき	legendary future	https://utaten.com/lyric/qk20104037/	fripSide	4
+未来	あした	clockwork planet	https://utaten.com/lyric/ac17042114/	fripSide	6
+未来	あした	dual existence	https://utaten.com/lyric/qk20079052/	fripSide	6
+未来	あした	white forces	https://utaten.com/lyric/sa16020802/	fripSide	6
+歯車	ギア	clockwork planet	https://utaten.com/lyric/ac17042114/	fripSide	1
+永久	とわ	everlasting	https://utaten.com/lyric/yr16020803/	fripSide	1
+永遠	とわ	divine criminal	https://utaten.com/lyric/qk18044135/	fripSide	2
+永遠	とわ	fortissimo -from insanity affection-	https://utaten.com/lyric/jb51308014/	fripSide	2
+現在	いま	Secret Operation feat. Yoshino Nanjo	https://utaten.com/lyric/mi24072943/	fripSide	7
+現在	いま	dual existence	https://utaten.com/lyric/qk20079052/	fripSide	7
+現在	いま	final phase	https://utaten.com/lyric/qk20020098/	fripSide	7
+現実	いま	everlasting	https://utaten.com/lyric/yr16020803/	fripSide	1
+現実	ひび	crescendo -version2016-	https://utaten.com/lyric/ya16100505/	fripSide	1
+現実	リアル	clockwork planet	https://utaten.com/lyric/ac17042114/	fripSide	1
+生命	いのち	Red Liberation	https://utaten.com/lyric/qa30909024/	fripSide	3
+生命	いのち	divine criminal	https://utaten.com/lyric/qk18044135/	fripSide	3
+生命	いのち	sister's noise	https://utaten.com/lyric/jb71305010/	fripSide	3
+疾風	はやて	Heaven is a Place on Earth	https://utaten.com/lyric/jb51308013/	fripSide	1
+能力	ちから	LEVEL5 -judgelight-	https://utaten.com/lyric/jb51007400/	fripSide	2
+能力	ちから	dual existence	https://utaten.com/lyric/qk20079052/	fripSide	2
+能力	チカラ	final phase	https://utaten.com/lyric/qk20020098/	fripSide	4
+能力	チカラ	only my railgun	https://utaten.com/lyric/jb51104074/	fripSide	4
+能力	チカラ	sister's noise	https://utaten.com/lyric/jb71305010/	fripSide	4
+身体	からだ	The Light of Darkness	https://utaten.com/lyric/mi23111030/	fripSide	2
+身体	からだ	Two souls-toward the truth-	https://utaten.com/lyric/mo15112501/	fripSide	2
+運命	さだめ	Red Liberation	https://utaten.com/lyric/qa30909024/	fripSide	2
+運命	さだめ	fermata～Akkord:fortissimo～	https://utaten.com/lyric/yh16032415/	fripSide	2
+鎮魂歌	レクイエム	fortissimo -from insanity affection-	https://utaten.com/lyric/jb51308014/	fripSide	1
+下僕	しもべ	Valkyrja	https://utaten.com/lyric/yq16012653/	妖精帝國	1
+傀儡	くぐつ	至純の残酷	https://utaten.com/lyric/jb50912607/	妖精帝國	1
+各々	それぞれ	Fortuna	https://utaten.com/lyric/yq16012659/	妖精帝國	1
+圏谷	たに	Hades:The end	https://utaten.com/lyric/yq16012648/	妖精帝國	1
+天空	そら	Noble Roar	https://utaten.com/lyric/yq16012645/	妖精帝國	1
+宝石	いし	Purify	https://utaten.com/lyric/yq16012657/	妖精帝國	1
+客人	まれびと	獄ノ幻	https://utaten.com/lyric/mi20031343/	妖精帝國	1
+屍櫃	からひつ	Gothic Lolita Propaganda	https://utaten.com/lyric/yq16012629/	妖精帝國	1
+微笑	ほほえみ	鮮血の誓い	https://utaten.com/lyric/yq16012638/	妖精帝國	1
+心臓	こころ	Hades:The end	https://utaten.com/lyric/yq16012648/	妖精帝國	1
+惑星	ほし	導きの蒼	https://utaten.com/lyric/yq16012662/	妖精帝國	1
+新星	ほし	使徒奏デシ破滅ノ堅琴	https://utaten.com/lyric/yq16012634/	妖精帝國	1
+旋風	つじかぜ	天鵞絨パピリオ	https://utaten.com/lyric/ya17053111/	妖精帝國	1
+明日	あす	Herrscher	https://utaten.com/lyric/yq16012661/	妖精帝國	2
+明日	あす	The Creator	https://utaten.com/lyric/jb51111110/	妖精帝國	2
+最後	いやはて	Hades:The end	https://utaten.com/lyric/yq16012648/	妖精帝國	1
+月夜	つくよ	Hades：The bloody rage	https://utaten.com/lyric/jb50912603/	妖精帝國	1
+未来	あす	神、ノゾム世界と箱庭幻想	https://utaten.com/lyric/na15010959/	妖精帝國	1
+機械	からくり	空想メソロギヰ	https://utaten.com/lyric/jb51111109/	妖精帝國	1
+永久	とわ	Ira	https://utaten.com/lyric/yq16012604/	妖精帝國	1
+永遠	あいおん	濫觴永遠	https://utaten.com/lyric/mi20031346/	妖精帝國	1
+永遠	とわ	Valtica	https://utaten.com/lyric/jb50912599/	妖精帝國	8
+永遠	とわ	機械少女幻想	https://utaten.com/lyric/jb50912600/	妖精帝國	8
+永遠	とわ	絶望plantation	https://utaten.com/lyric/yq16012639/	妖精帝國	8
+泡沫	うたかた	空想メソロギヰ	https://utaten.com/lyric/jb51111109/	妖精帝國	2
+泡沫	うたかた	誰そ彼の月華	https://utaten.com/lyric/yq16012641/	妖精帝國	2
+消魂	けたたま	使徒奏デシ破滅ノ堅琴	https://utaten.com/lyric/yq16012634/	妖精帝國	1
+灰色	いろ	獄ノ幻	https://utaten.com/lyric/mi20031343/	妖精帝國	1
+現在	いま	Herrscher	https://utaten.com/lyric/yq16012661/	妖精帝國	1
+現身	うつしみ	Hades:The rise	https://utaten.com/lyric/yq16012647/	妖精帝國	1
+生命	いのち	Astral Dogma	https://utaten.com/lyric/yq16012603/	妖精帝國	3
+生命	いのち	Hades:The end	https://utaten.com/lyric/yq16012648/	妖精帝國	3
+生命	いのち	内観宇宙死者のゆりかご	https://utaten.com/lyric/ya17053112/	妖精帝國	3
+生霊	いきすだま	霊喰い	https://utaten.com/lyric/jb50912609/	妖精帝國	1
+発条	ぜんまい	体内時計都市オルロイ	https://utaten.com/lyric/mo15080619/	妖精帝國	1
+白銀	しろがね	白銀薔薇奇譚	https://utaten.com/lyric/mo15080613/	妖精帝國	1
+白黒	モノクロ	使徒奏デシ破滅ノ堅琴	https://utaten.com/lyric/yq16012634/	妖精帝國	1
+真実	こたえ	gothic lolita agitator	https://utaten.com/lyric/yq16012630/	妖精帝國	1
+真実	ほんとう	Wahrheit	https://utaten.com/lyric/yq16012651/	妖精帝國	1
+瞬間	とき	"D" chronicle	https://utaten.com/lyric/mo15080611/	妖精帝國	2
+瞬間	とき	檄	https://utaten.com/lyric/mo15080617/	妖精帝國	2
+神霊	みたま	Destrudo	https://utaten.com/lyric/jb50912605/	妖精帝國	2
+神霊	みたま	Valtica	https://utaten.com/lyric/jb50912599/	妖精帝國	2
+精神	こころ	Dea x Crisis	https://utaten.com/lyric/yq16012643/	妖精帝國	2
+精神	こころ	Wisdom	https://utaten.com/lyric/jb50912604/	妖精帝國	2
+糸遊	かげろう	Gothic Lolita Propaganda	https://utaten.com/lyric/yq16012629/	妖精帝國	1
+羯磨	カルマ	葬送フリヰジアン	https://utaten.com/lyric/mi20031352/	妖精帝國	1
+聖衣	ろーぶ	Valkyrja	https://utaten.com/lyric/yq16012653/	妖精帝國	1
+苟且	かりそめ	誰そ彼の月華	https://utaten.com/lyric/yq16012641/	妖精帝國	1
+薄氷	うすらい	獄ノ幻	https://utaten.com/lyric/mi20031343/	妖精帝國	1
+虚偽	いつわり	Hades:The end	https://utaten.com/lyric/yq16012648/	妖精帝國	1
+身体	からだ	Valkyrja	https://utaten.com/lyric/yq16012653/	妖精帝國	17
+身体	からだ	filament	https://utaten.com/lyric/yq16012658/	妖精帝國	17
+身体	からだ	孤高の創世	https://utaten.com/lyric/yq16012627/	妖精帝國	17
+運命	さだめ	Alte Burg	https://utaten.com/lyric/jb50912610/	妖精帝國	9
+運命	さだめ	Valtica	https://utaten.com/lyric/jb50912599/	妖精帝國	9
+運命	さだめ	赤い扉	https://utaten.com/lyric/jb50912601/	妖精帝國	9
+鈍色	にびいろ	使徒奏デシ破滅ノ堅琴	https://utaten.com/lyric/yq16012634/	妖精帝國	1
+霊魂	こころ	Hades:The end	https://utaten.com/lyric/yq16012648/	妖精帝國	1
+静寂	しじま	Schwarzer Sarg	https://utaten.com/lyric/jb50912602/	妖精帝國	4
+静寂	しじま	至純の残酷	https://utaten.com/lyric/jb50912607/	妖精帝國	4
+静寂	しじま	闇色corsage	https://utaten.com/lyric/yq16012665/	妖精帝國	4
+一緒	とも	あの空の果てまで	https://utaten.com/lyric/yl15121003/	彩音	1
+世界	すべて	Arrival of Tears	https://utaten.com/lyric/yl15121005/	彩音	1
+信念	もの	Reckless fire	https://utaten.com/lyric/yl15121072/	彩音	1
+同志	とも	Crest of Knights	https://utaten.com/lyric/yl15121026/	彩音	1
+呪文	ことば	Endless Tears...	https://utaten.com/lyric/yl15121013/	彩音	1
+地球	ほし	ORANGE	https://utaten.com/lyric/yl15121015/	彩音	1
+幻想	ゆめ	Crest of Knights	https://utaten.com/lyric/yl15121026/	彩音	1
+惑星	ほし	STARLIGHT TWILIGHT	https://utaten.com/lyric/yl15121039/	彩音	1
+明日	あす	Arrival of Tears	https://utaten.com/lyric/yl15121005/	彩音	10
+明日	あす	Film Makers	https://utaten.com/lyric/yl15121058/	彩音	10
+明日	あす	真実への鎮魂歌	https://utaten.com/lyric/yl15121037/	彩音	10
+時間	とき	嘆きノ森	https://utaten.com/lyric/yl15121051/	彩音	1
+未来	あす	Fight for Victory	https://utaten.com/lyric/mi22072914/	彩音	4
+未来	あす	Reckless fire	https://utaten.com/lyric/yl15121072/	彩音	4
+未来	あす	あの空の果てまで	https://utaten.com/lyric/yl15121003/	彩音	4
+本能	ちから	Reckless fire	https://utaten.com/lyric/yl15121072/	彩音	1
+業	カルマ	Analogy	https://utaten.com/lyric/ma21072948/	彩音	2
+業	カルマ	Analogy (TVSize)	https://utaten.com/lyric/ma21070241/	彩音	2
+水面	みなも	箱庭の秘密	https://utaten.com/lyric/qa50443000/	彩音	1
+永遠	とわ	Arrival of Tears	https://utaten.com/lyric/yl15121005/	彩音	2
+永遠	とわ	創聖のアクエリオン	https://utaten.com/lyric/yl15121041/	彩音	2
+泥濘	ぬかるみ	Resonant fragments	https://utaten.com/lyric/qk21018004/	彩音	1
+海神	わだつみ	創聖のアクエリオン	https://utaten.com/lyric/yl15121041/	彩音	1
+物語	ストーリー	永遠のメモリーズ	https://utaten.com/lyric/yl15121011/	彩音	1
+現在	いま	創聖のアクエリオン	https://utaten.com/lyric/yl15121041/	彩音	2
+現在	いま	邂逅のフェタリテート	https://utaten.com/lyric/yl15121016/	彩音	2
+現実	リアル	Reckless fire	https://utaten.com/lyric/yl15121072/	彩音	1
+生命	いのち	創聖のアクエリオン	https://utaten.com/lyric/yl15121041/	彩音	1
+真実	まこと	掌の迷宮	https://utaten.com/lyric/yl15121047/	彩音	1
+瞬間	とき	A-nswer	https://utaten.com/lyric/qk19035017/	彩音	1
+身体	からだ	Invisible light	https://utaten.com/lyric/ma21072949/	彩音	4
+身体	からだ	十字架に捧ぐ七重奏	https://utaten.com/lyric/yl15121038/	彩音	4
+身体	からだ	忘却の剣	https://utaten.com/lyric/yl15121066/	彩音	4
+運命	さだめ	Arrival of Tears	https://utaten.com/lyric/yl15121005/	彩音	4
+運命	さだめ	Lunatic Tears...	https://utaten.com/lyric/yl15121071/	彩音	4
+運命	さだめ	Red Rose Evangel	https://utaten.com/lyric/yl15121073/	彩音	4
+鼓動	こえ	Resonant fragments	https://utaten.com/lyric/qk21018004/	彩音	1
+鼓動	リズム	邂逅のフェタリテート	https://utaten.com/lyric/yl15121016/	彩音	1

@@ -1,2412 +1,911 @@
-{
-  "format": "nandoku-diva/1",
-  "source": "公開の歌詞当て字単語帳から、語と読みと曲名だけを収録（歌詞本文は含まない）。主出典: https://mind.kittttttan.info/7/glossary/7words および https://mind.kittttttan.info/7/glossary/words",
-  "pairs": [
-    {
-      "word": "ご主人様",
-      "reading": "アルジ",
-      "keys": [
-        "アルジ",
-        "あるじ"
-      ],
-      "titles": [
-        "Bring it on!"
-      ]
-    },
-    {
-      "word": "不協和音",
-      "reading": "迷い",
-      "keys": [
-        "迷い",
-        "迷イ"
-      ],
-      "titles": [
-        "Vitalization"
-      ]
-    },
-    {
-      "word": "世界",
-      "reading": "ソラ",
-      "keys": [
-        "ソラ",
-        "そら"
-      ],
-      "titles": [
-        "Love Trippin'"
-      ]
-    },
-    {
-      "word": "交響曲",
-      "reading": "symphony",
-      "keys": [
-        "symphony"
-      ],
-      "titles": [
-        "アパッショナート"
-      ]
-    },
-    {
-      "word": "人形",
-      "reading": "モノ",
-      "keys": [
-        "モノ",
-        "もの"
-      ],
-      "titles": [
-        "パノラマ-panorama-"
-      ]
-    },
-    {
-      "word": "人生",
-      "reading": "シナリオ",
-      "keys": [
-        "シナリオ",
-        "しなりお"
-      ],
-      "titles": [
-        "ドリームライダー"
-      ]
-    },
-    {
-      "word": "人生",
-      "reading": "ダンジョン",
-      "keys": [
-        "ダンジョン",
-        "だんじょん"
-      ],
-      "titles": [
-        "JUMP!"
-      ]
-    },
-    {
-      "word": "人生",
-      "reading": "ドラマ",
-      "keys": [
-        "ドラマ",
-        "どらま"
-      ],
-      "titles": [
-        "Young Alive!"
-      ]
-    },
-    {
-      "word": "人生達",
-      "reading": "Roads",
-      "keys": [
-        "Roads",
-        "roads"
-      ],
-      "titles": [
-        "ブランブル"
-      ]
-    },
-    {
-      "word": "他人",
-      "reading": "ソレ",
-      "keys": [
-        "ソレ",
-        "それ"
-      ],
-      "titles": [
-        "Turn the World"
-      ]
-    },
-    {
-      "word": "体温",
-      "reading": "ネツ",
-      "keys": [
-        "ネツ",
-        "ねつ"
-      ],
-      "titles": [
-        "深愛"
-      ]
-    },
-    {
-      "word": "個性",
-      "reading": "ラシサ",
-      "keys": [
-        "ラシサ",
-        "らしさ"
-      ],
-      "titles": [
-        "JUMP!"
-      ]
-    },
-    {
-      "word": "充電",
-      "reading": "チャージ",
-      "keys": [
-        "チャージ",
-        "ちゃーじ"
-      ],
-      "titles": [
-        "UPSETTER"
-      ]
-    },
-    {
-      "word": "共鳴",
-      "reading": "ヒビキ",
-      "keys": [
-        "ヒビキ",
-        "ひびき"
-      ],
-      "titles": [
-        "囚われのBabel"
-      ]
-    },
-    {
-      "word": "円舞曲",
-      "reading": "ワルツ",
-      "keys": [
-        "ワルツ",
-        "わるつ"
-      ],
-      "titles": [
-        "アルビレオ"
-      ]
-    },
-    {
-      "word": "冒険",
-      "reading": "ラビリンス",
-      "keys": [
-        "ラビリンス",
-        "らびりんす"
-      ],
-      "titles": [
-        "ブランブル"
-      ]
-    },
-    {
-      "word": "到達点",
-      "reading": "居場所",
-      "keys": [
-        "居場所"
-      ],
-      "titles": [
-        "Turn the World"
-      ]
-    },
-    {
-      "word": "創造",
-      "reading": "想像",
-      "keys": [
-        "想像"
-      ],
-      "titles": [
-        "SUPER GENERATION"
-      ]
-    },
-    {
-      "word": "努力",
-      "reading": "当たり前",
-      "keys": [
-        "当たり前",
-        "当タリ前"
-      ],
-      "titles": [
-        "全力DREAMER"
-      ]
-    },
-    {
-      "word": "即興曲",
-      "reading": "セッション",
-      "keys": [
-        "セッション",
-        "せっしょん"
-      ],
-      "titles": [
-        "UNCHAIN∞WORLD"
-      ]
-    },
-    {
-      "word": "口遊ぶ",
-      "reading": "クチスサブ",
-      "keys": [
-        "クチスサブ",
-        "くちすさぶ"
-      ],
-      "titles": [
-        "純潔パラドックス"
-      ]
-    },
-    {
-      "word": "合唱隊",
-      "reading": "雑音",
-      "keys": [
-        "雑音"
-      ],
-      "titles": [
-        "JUMP!"
-      ]
-    },
-    {
-      "word": "否定",
-      "reading": "ヤミ",
-      "keys": [
-        "ヤミ",
-        "やみ"
-      ],
-      "titles": [
-        "FIRE SCREAM"
-      ]
-    },
-    {
-      "word": "哀歌",
-      "reading": "ウタ",
-      "keys": [
-        "ウタ",
-        "うた"
-      ],
-      "titles": [
-        "ミュステリオン"
-      ]
-    },
-    {
-      "word": "問題",
-      "reading": "ストレス",
-      "keys": [
-        "ストレス",
-        "すとれす"
-      ],
-      "titles": [
-        "JET PARK"
-      ]
-    },
-    {
-      "word": "回想",
-      "reading": "オサライ",
-      "keys": [
-        "オサライ",
-        "おさらい"
-      ],
-      "titles": [
-        "SUMMER PIRATES"
-      ]
-    },
-    {
-      "word": "回線",
-      "reading": "思考",
-      "keys": [
-        "思考"
-      ],
-      "titles": [
-        "全力DREAMER"
-      ]
-    },
-    {
-      "word": "困難",
-      "reading": "ヨル",
-      "keys": [
-        "ヨル",
-        "よる"
-      ],
-      "titles": [
-        "「好き!」"
-      ]
-    },
-    {
-      "word": "地球",
-      "reading": "ソラ",
-      "keys": [
-        "ソラ",
-        "そら"
-      ],
-      "titles": [
-        "HOME"
-      ]
-    },
-    {
-      "word": "地球",
-      "reading": "命の星",
-      "keys": [
-        "命の星",
-        "命ノ星"
-      ],
-      "titles": [
-        "7月7日"
-      ]
-    },
-    {
-      "word": "夜",
-      "reading": "カゲ",
-      "keys": [
-        "カゲ",
-        "かげ"
-      ],
-      "titles": [
-        "ETERNAL BLAZE"
-      ]
-    },
-    {
-      "word": "夜明け",
-      "reading": "アシタ",
-      "keys": [
-        "アシタ",
-        "あした"
-      ],
-      "titles": [
-        "SCARLET KNIGHT"
-      ]
-    },
-    {
-      "word": "夢",
-      "reading": "オト",
-      "keys": [
-        "オト",
-        "おと"
-      ],
-      "titles": [
-        "Exterminate"
-      ]
-    },
-    {
-      "word": "夢の座標",
-      "reading": "星座",
-      "keys": [
-        "星座"
-      ],
-      "titles": [
-        "PHANTOM MINDS"
-      ]
-    },
-    {
-      "word": "大志",
-      "reading": "カルミア",
-      "keys": [
-        "カルミア",
-        "かるみあ"
-      ],
-      "titles": [
-        "ROMANCERS' NEO"
-      ]
-    },
-    {
-      "word": "天使",
-      "reading": "ホシ",
-      "keys": [
-        "ホシ",
-        "ほし"
-      ],
-      "titles": [
-        "奇跡のメロディア"
-      ]
-    },
-    {
-      "word": "天泣",
-      "reading": "テンキュウ",
-      "keys": [
-        "テンキュウ",
-        "てんきゅう"
-      ],
-      "titles": [
-        "純潔パラドックス"
-      ]
-    },
-    {
-      "word": "天空",
-      "reading": "ソラ",
-      "keys": [
-        "ソラ",
-        "そら"
-      ],
-      "titles": [
-        "ETERNAL BLAZE"
-      ]
-    },
-    {
-      "word": "奇跡",
-      "reading": "アス",
-      "keys": [
-        "アス",
-        "あす"
-      ],
-      "titles": [
-        "Exterminate"
-      ]
-    },
-    {
-      "word": "女神",
-      "reading": "テンシ",
-      "keys": [
-        "テンシ",
-        "てんし"
-      ],
-      "titles": [
-        "ETERNAL BLAZE"
-      ]
-    },
-    {
-      "word": "嫉妬",
-      "reading": "トゲ",
-      "keys": [
-        "トゲ",
-        "とげ"
-      ],
-      "titles": [
-        "Turn the World"
-      ]
-    },
-    {
-      "word": "孤独",
-      "reading": "サミシサ",
-      "keys": [
-        "サミシサ",
-        "さみしさ"
-      ],
-      "titles": [
-        "囚われのBabel"
-      ]
-    },
-    {
-      "word": "宇宙",
-      "reading": "ソラ",
-      "keys": [
-        "ソラ",
-        "そら"
-      ],
-      "titles": [
-        "君よ叫べ",
-        "Young Alive!",
-        "Open Your Heart"
-      ]
-    },
-    {
-      "word": "完璧",
-      "reading": "理想",
-      "keys": [
-        "理想"
-      ],
-      "titles": [
-        "SUPER GENERATION"
-      ]
-    },
-    {
-      "word": "宝石",
-      "reading": "ホシ",
-      "keys": [
-        "ホシ",
-        "ほし"
-      ],
-      "titles": [
-        "MASSIVE WONDERS"
-      ]
-    },
-    {
-      "word": "宝箱",
-      "reading": "チャンス",
-      "keys": [
-        "チャンス",
-        "ちゃんす"
-      ],
-      "titles": [
-        "JUMP!"
-      ]
-    },
-    {
-      "word": "小夜曲",
-      "reading": "セレナーデ",
-      "keys": [
-        "セレナーデ",
-        "せれなーで"
-      ],
-      "titles": [
-        "アルビレオ"
-      ]
-    },
-    {
-      "word": "小悪魔",
-      "reading": "イタズラ",
-      "keys": [
-        "イタズラ",
-        "いたずら"
-      ],
-      "titles": [
-        "「好き!」"
-      ]
-    },
-    {
-      "word": "山梔子",
-      "reading": "クチナシ",
-      "keys": [
-        "クチナシ",
-        "くちなし"
-      ],
-      "titles": [
-        "夏恋模様"
-      ]
-    },
-    {
-      "word": "帆",
-      "reading": "サダメ",
-      "keys": [
-        "サダメ",
-        "さだめ"
-      ],
-      "titles": [
-        "ブランブル"
-      ]
-    },
-    {
-      "word": "希望",
-      "reading": "アサ",
-      "keys": [
-        "アサ",
-        "あさ"
-      ],
-      "titles": [
-        "Justice to Believe"
-      ]
-    },
-    {
-      "word": "希望",
-      "reading": "アス",
-      "keys": [
-        "アス",
-        "あす"
-      ],
-      "titles": [
-        "BRIGHT STREAM"
-      ]
-    },
-    {
-      "word": "希望",
-      "reading": "ウタ",
-      "keys": [
-        "ウタ",
-        "うた"
-      ],
-      "titles": [
-        "Vitalization"
-      ]
-    },
-    {
-      "word": "希望",
-      "reading": "ユメ",
-      "keys": [
-        "ユメ",
-        "ゆめ"
-      ],
-      "titles": [
-        "ETERNAL BLAZE"
-      ]
-    },
-    {
-      "word": "年表",
-      "reading": "運命",
-      "keys": [
-        "運命"
-      ],
-      "titles": [
-        "STARTING NOW!"
-      ]
-    },
-    {
-      "word": "幻",
-      "reading": "ユメ",
-      "keys": [
-        "ユメ",
-        "ゆめ"
-      ],
-      "titles": [
-        "METRO BAROQUE"
-      ]
-    },
-    {
-      "word": "幻",
-      "reading": "温もり",
-      "keys": [
-        "温もり",
-        "温モリ"
-      ],
-      "titles": [
-        "アルビレオ"
-      ]
-    },
-    {
-      "word": "幻影",
-      "reading": "マボロシ",
-      "keys": [
-        "マボロシ",
-        "まぼろし"
-      ],
-      "titles": [
-        "夢幻"
-      ]
-    },
-    {
-      "word": "幻想",
-      "reading": "アシタ",
-      "keys": [
-        "アシタ",
-        "あした"
-      ],
-      "titles": [
-        "Justice to Believe"
-      ]
-    },
-    {
-      "word": "幻想",
-      "reading": "アス",
-      "keys": [
-        "アス",
-        "あす"
-      ],
-      "titles": [
-        "奇跡のメロディア"
-      ]
-    },
-    {
-      "word": "幻想曲",
-      "reading": "ファンタジア",
-      "keys": [
-        "ファンタジア",
-        "ふぁんたじあ"
-      ],
-      "titles": [
-        "Orchestral Fantasia"
-      ]
-    },
-    {
-      "word": "影",
-      "reading": "ヤミ",
-      "keys": [
-        "ヤミ",
-        "やみ"
-      ],
-      "titles": [
-        "Justice to Believe"
-      ]
-    },
-    {
-      "word": "影",
-      "reading": "自分",
-      "keys": [
-        "自分"
-      ],
-      "titles": [
-        "MASSIVE WONDERS"
-      ]
-    },
-    {
-      "word": "彷徨える",
-      "reading": "マヨエル",
-      "keys": [
-        "マヨエル",
-        "まよえる"
-      ],
-      "titles": [
-        "ミュステリオン"
-      ]
-    },
-    {
-      "word": "心",
-      "reading": "トビラ",
-      "keys": [
-        "トビラ",
-        "とびら"
-      ],
-      "titles": [
-        "ミュステリオン"
-      ]
-    },
-    {
-      "word": "心臓",
-      "reading": "鐘",
-      "keys": [
-        "鐘"
-      ],
-      "titles": [
-        "WILD EYES"
-      ]
-    },
-    {
-      "word": "心電図",
-      "reading": "オシログラフ",
-      "keys": [
-        "オシログラフ",
-        "おしろぐらふ"
-      ],
-      "titles": [
-        "Violetta"
-      ]
-    },
-    {
-      "word": "思惑",
-      "reading": "ワナ",
-      "keys": [
-        "ワナ",
-        "わな"
-      ],
-      "titles": [
-        "WILD EYES"
-      ]
-    },
-    {
-      "word": "悠久",
-      "reading": "トワ",
-      "keys": [
-        "トワ",
-        "とわ"
-      ],
-      "titles": [
-        "ミュステリオン"
-      ]
-    },
-    {
-      "word": "悪夢",
-      "reading": "マボロシ",
-      "keys": [
-        "マボロシ",
-        "まぼろし"
-      ],
-      "titles": [
-        "ETERNAL BLAZE"
-      ]
-    },
-    {
-      "word": "悲愴曲",
-      "reading": "レクイエム",
-      "keys": [
-        "レクイエム",
-        "れくいえむ"
-      ],
-      "titles": [
-        "Crystal Letter"
-      ]
-    },
-    {
-      "word": "情報",
-      "reading": "ノイズ",
-      "keys": [
-        "ノイズ",
-        "のいず"
-      ],
-      "titles": [
-        "Vitalization"
-      ]
-    },
-    {
-      "word": "情熱",
-      "reading": "アイ",
-      "keys": [
-        "アイ",
-        "あい"
-      ],
-      "titles": [
-        "ヒメムラサキ"
-      ]
-    },
-    {
-      "word": "情熱",
-      "reading": "炎",
-      "keys": [
-        "炎"
-      ],
-      "titles": [
-        "TESTAMENT"
-      ]
-    },
-    {
-      "word": "情熱",
-      "reading": "鼓動",
-      "keys": [
-        "鼓動"
-      ],
-      "titles": [
-        "POP MASTER"
-      ]
-    },
-    {
-      "word": "想像",
-      "reading": "マボロシ",
-      "keys": [
-        "マボロシ",
-        "まぼろし"
-      ],
-      "titles": [
-        "MASSIVE WONDERS"
-      ]
-    },
-    {
-      "word": "意志",
-      "reading": "モノ",
-      "keys": [
-        "モノ",
-        "もの"
-      ],
-      "titles": [
-        "Heart-shaped chant"
-      ]
-    },
-    {
-      "word": "愛",
-      "reading": "イノチ",
-      "keys": [
-        "イノチ",
-        "いのち"
-      ],
-      "titles": [
-        "Vitalization",
-        "Trickster",
-        "ヒメムラサキ"
-      ]
-    },
-    {
-      "word": "愛",
-      "reading": "ネツ",
-      "keys": [
-        "ネツ",
-        "ねつ"
-      ],
-      "titles": [
-        "Silent Bible"
-      ]
-    },
-    {
-      "word": "愛",
-      "reading": "マコト",
-      "keys": [
-        "マコト",
-        "まこと"
-      ],
-      "titles": [
-        "HOT BLOOD"
-      ]
-    },
-    {
-      "word": "感情",
-      "reading": "時計",
-      "keys": [
-        "時計"
-      ],
-      "titles": [
-        "Trickster"
-      ]
-    },
-    {
-      "word": "成功",
-      "reading": "ゴール",
-      "keys": [
-        "ゴール",
-        "ごーる"
-      ],
-      "titles": [
-        "UPSETTER"
-      ]
-    },
-    {
-      "word": "戦闘服",
-      "reading": "ドレス",
-      "keys": [
-        "ドレス",
-        "どれす"
-      ],
-      "titles": [
-        "JUMP!"
-      ]
-    },
-    {
-      "word": "拘束",
-      "reading": "フリーズ",
-      "keys": [
-        "フリーズ",
-        "ふりーず"
-      ],
-      "titles": [
-        "METANOIA"
-      ]
-    },
-    {
-      "word": "挑戦",
-      "reading": "スリル",
-      "keys": [
-        "スリル",
-        "すりる"
-      ],
-      "titles": [
-        "サーチライト"
-      ]
-    },
-    {
-      "word": "擬似",
-      "reading": "ニセモノ",
-      "keys": [
-        "ニセモノ",
-        "にせもの"
-      ],
-      "titles": [
-        "FAKE ANGEL"
-      ]
-    },
-    {
-      "word": "支配する",
-      "reading": "抱く",
-      "keys": [
-        "抱く",
-        "抱ク"
-      ],
-      "titles": [
-        "悦楽カメリア"
-      ]
-    },
-    {
-      "word": "攻略",
-      "reading": "クリア",
-      "keys": [
-        "クリア",
-        "くりあ"
-      ],
-      "titles": [
-        "MASSIVE WONDERS"
-      ]
-    },
-    {
-      "word": "旋律",
-      "reading": "メロディー",
-      "keys": [
-        "メロディー",
-        "めろでぃー"
-      ],
-      "titles": [
-        "NEXT ARCADIA",
-        "UNCHAIN∞WORLD"
-      ]
-    },
-    {
-      "word": "日常",
-      "reading": "rail",
-      "keys": [
-        "rail"
-      ],
-      "titles": [
-        "アパッショナート"
-      ]
-    },
-    {
-      "word": "日常",
-      "reading": "アタリマエ",
-      "keys": [
-        "アタリマエ",
-        "あたりまえ"
-      ],
-      "titles": [
-        "夢幻"
-      ]
-    },
-    {
-      "word": "明暗",
-      "reading": "デュエット",
-      "keys": [
-        "デュエット",
-        "でゅえっと"
-      ],
-      "titles": [
-        "TESTAMENT"
-      ]
-    },
-    {
-      "word": "昔話",
-      "reading": "過去",
-      "keys": [
-        "過去"
-      ],
-      "titles": [
-        "Violetta"
-      ]
-    },
-    {
-      "word": "映像",
-      "reading": "キオク",
-      "keys": [
-        "キオク",
-        "きおく"
-      ],
-      "titles": [
-        "Love Trippin'"
-      ]
-    },
-    {
-      "word": "時空",
-      "reading": "トキ",
-      "keys": [
-        "トキ",
-        "とき"
-      ],
-      "titles": [
-        "ETERNAL BLAZE"
-      ]
-    },
-    {
-      "word": "時間",
-      "reading": "トキ",
-      "keys": [
-        "トキ",
-        "とき"
-      ],
-      "titles": [
-        "FATE"
-      ]
-    },
-    {
-      "word": "暗号",
-      "reading": "シルシ",
-      "keys": [
-        "シルシ",
-        "しるし"
-      ],
-      "titles": [
-        "Love Trippin'"
-      ]
-    },
-    {
-      "word": "暗夜",
-      "reading": "ヨル",
-      "keys": [
-        "ヨル",
-        "よる"
-      ],
-      "titles": [
-        "WILD EYES"
-      ]
-    },
-    {
-      "word": "暗海",
-      "reading": "ソラ",
-      "keys": [
-        "ソラ",
-        "そら"
-      ],
-      "titles": [
-        "純潔パラドックス"
-      ]
-    },
-    {
-      "word": "暗闇",
-      "reading": "沈黙",
-      "keys": [
-        "沈黙"
-      ],
-      "titles": [
-        "TESTAMENT"
-      ]
-    },
-    {
-      "word": "曇天",
-      "reading": "嘆きの空",
-      "keys": [
-        "嘆きの空",
-        "嘆キノ空"
-      ],
-      "titles": [
-        "SCARLET KNIGHT"
-      ]
-    },
-    {
-      "word": "月剣",
-      "reading": "ツルギ",
-      "keys": [
-        "ツルギ",
-        "つるぎ"
-      ],
-      "titles": [
-        "SECRET AMBITION"
-      ]
-    },
-    {
-      "word": "期待",
-      "reading": "ストレス",
-      "keys": [
-        "ストレス",
-        "すとれす"
-      ],
-      "titles": [
-        "Knock U down"
-      ]
-    },
-    {
-      "word": "未来",
-      "reading": "アス",
-      "keys": [
-        "アス",
-        "あす"
-      ],
-      "titles": [
-        "HOME",
-        "METANOIA",
-        "STAR ROAD",
-        "残光のガイア"
-      ]
-    },
-    {
-      "word": "未来",
-      "reading": "ユメ",
-      "keys": [
-        "ユメ",
-        "ゆめ"
-      ],
-      "titles": [
-        "Exterminate"
-      ]
-    },
-    {
-      "word": "未来",
-      "reading": "ヨル",
-      "keys": [
-        "ヨル",
-        "よる"
-      ],
-      "titles": [
-        "MASSIVE WONDERS"
-      ]
-    },
-    {
-      "word": "本性",
-      "reading": "十字架",
-      "keys": [
-        "十字架"
-      ],
-      "titles": [
-        "Dancing in the velvet moon"
-      ]
-    },
-    {
-      "word": "本能",
-      "reading": "メロディ",
-      "keys": [
-        "メロディ",
-        "めろでぃ"
-      ],
-      "titles": [
-        "Dancing in the velvet moon"
-      ]
-    },
-    {
-      "word": "本能",
-      "reading": "現実",
-      "keys": [
-        "現実"
-      ],
-      "titles": [
-        "Justice to Believe"
-      ]
-    },
-    {
-      "word": "本音",
-      "reading": "言葉",
-      "keys": [
-        "言葉"
-      ],
-      "titles": [
-        "Trickster"
-      ]
-    },
-    {
-      "word": "核",
-      "reading": "ネジ",
-      "keys": [
-        "ネジ",
-        "ねじ"
-      ],
-      "titles": [
-        "FAKE ANGEL"
-      ]
-    },
-    {
-      "word": "桜",
-      "reading": "花びら",
-      "keys": [
-        "花びら",
-        "花ビラ"
-      ],
-      "titles": [
-        "FATE"
-      ]
-    },
-    {
-      "word": "楽譜",
-      "reading": "メロディの地図",
-      "keys": [
-        "メロディの地図",
-        "めろでぃの地図",
-        "メロディノ地図"
-      ],
-      "titles": [
-        "Violetta"
-      ]
-    },
-    {
-      "word": "概念",
-      "reading": "ベール",
-      "keys": [
-        "ベール",
-        "べーる"
-      ],
-      "titles": [
-        "TESTAMENT"
-      ]
-    },
-    {
-      "word": "檻",
-      "reading": "カゴ",
-      "keys": [
-        "カゴ",
-        "かご"
-      ],
-      "titles": [
-        "SUPER GENERATION"
-      ]
-    },
-    {
-      "word": "歌",
-      "reading": "アイ",
-      "keys": [
-        "アイ",
-        "あい"
-      ],
-      "titles": [
-        "Vitalization"
-      ]
-    },
-    {
-      "word": "歴史",
-      "reading": "ウタ",
-      "keys": [
-        "ウタ",
-        "うた"
-      ],
-      "titles": [
-        "天空のカナリア"
-      ]
-    },
-    {
-      "word": "歴史",
-      "reading": "トキ",
-      "keys": [
-        "トキ",
-        "とき"
-      ],
-      "titles": [
-        "アパッショナート",
-        "ヒメムラサキ"
-      ]
-    },
-    {
-      "word": "残響",
-      "reading": "オト",
-      "keys": [
-        "オト",
-        "おと"
-      ],
-      "titles": [
-        "ミュステリオン"
-      ]
-    },
-    {
-      "word": "永却",
-      "reading": "トワ",
-      "keys": [
-        "トワ",
-        "とわ"
-      ],
-      "titles": [
-        "純潔パラドックス"
-      ]
-    },
-    {
-      "word": "決心",
-      "reading": "始まり",
-      "keys": [
-        "始まり",
-        "始マリ"
-      ],
-      "titles": [
-        "NEVER SURRENDER"
-      ]
-    },
-    {
-      "word": "決意",
-      "reading": "オモイ",
-      "keys": [
-        "オモイ",
-        "おもい"
-      ],
-      "titles": [
-        "Turn the World"
-      ]
-    },
-    {
-      "word": "流れ星",
-      "reading": "星の涙",
-      "keys": [
-        "星の涙",
-        "星ノ涙"
-      ],
-      "titles": [
-        "7月7日"
-      ]
-    },
-    {
-      "word": "涙",
-      "reading": "星",
-      "keys": [
-        "星"
-      ],
-      "titles": [
-        "BRIGHT STREAM"
-      ]
-    },
-    {
-      "word": "混沌",
-      "reading": "ノイズ",
-      "keys": [
-        "ノイズ",
-        "のいず"
-      ],
-      "titles": [
-        "FIRE SCREAM"
-      ]
-    },
-    {
-      "word": "温度",
-      "reading": "トキメキ",
-      "keys": [
-        "トキメキ",
-        "ときめき"
-      ],
-      "titles": [
-        "「好き!」"
-      ]
-    },
-    {
-      "word": "灼熱",
-      "reading": "ルビー",
-      "keys": [
-        "ルビー",
-        "るびー"
-      ],
-      "titles": [
-        "アルビレオ"
-      ]
-    },
-    {
-      "word": "物語",
-      "reading": "ウタ",
-      "keys": [
-        "ウタ",
-        "うた"
-      ],
-      "titles": [
-        "天空のカナリア"
-      ]
-    },
-    {
-      "word": "物語",
-      "reading": "ストーリー",
-      "keys": [
-        "ストーリー",
-        "すとーりー"
-      ],
-      "titles": [
-        "7月7日"
-      ]
-    },
-    {
-      "word": "物語",
-      "reading": "トキ",
-      "keys": [
-        "トキ",
-        "とき"
-      ],
-      "titles": [
-        "WILD EYES"
-      ]
-    },
-    {
-      "word": "現在",
-      "reading": "イマ",
-      "keys": [
-        "イマ",
-        "いま"
-      ],
-      "titles": [
-        "innocent starter"
-      ]
-    },
-    {
-      "word": "現実",
-      "reading": "イマ",
-      "keys": [
-        "イマ",
-        "いま"
-      ],
-      "titles": [
-        "マーガレット",
-        "Silent Bible",
-        "深愛",
-        "Independent Love Song"
-      ]
-    },
-    {
-      "word": "現実",
-      "reading": "リアル",
-      "keys": [
-        "リアル",
-        "りある"
-      ],
-      "titles": [
-        "Turn the World"
-      ]
-    },
-    {
-      "word": "現状",
-      "reading": "イマ",
-      "keys": [
-        "イマ",
-        "いま"
-      ],
-      "titles": [
-        "Turn the World",
-        "SUPER GENERATION"
-      ]
-    },
-    {
-      "word": "現状",
-      "reading": "コノママ",
-      "keys": [
-        "コノママ",
-        "このまま"
-      ],
-      "titles": [
-        "STAR ROAD"
-      ]
-    },
-    {
-      "word": "理想郷",
-      "reading": "オアシス",
-      "keys": [
-        "オアシス",
-        "おあしす"
-      ],
-      "titles": [
-        "Crystal Letter"
-      ]
-    },
-    {
-      "word": "琴",
-      "reading": "調べ",
-      "keys": [
-        "調べ",
-        "調ベ"
-      ],
-      "titles": [
-        "純潔パラドックス"
-      ]
-    },
-    {
-      "word": "生命",
-      "reading": "イノチ",
-      "keys": [
-        "イノチ",
-        "いのち"
-      ],
-      "titles": [
-        "METANOIA",
-        "Synchrogazer"
-      ]
-    },
-    {
-      "word": "痛み",
-      "reading": "シグナル",
-      "keys": [
-        "シグナル",
-        "しぐなる"
-      ],
-      "titles": [
-        "Exterminate"
-      ]
-    },
-    {
-      "word": "目標",
-      "reading": "星",
-      "keys": [
-        "星"
-      ],
-      "titles": [
-        "ADRENALIZED",
-        "Young Alive!"
-      ]
-    },
-    {
-      "word": "真実",
-      "reading": "リアル",
-      "keys": [
-        "リアル",
-        "りある"
-      ],
-      "titles": [
-        "Vitalization"
-      ]
-    },
-    {
-      "word": "真心",
-      "reading": "ヌクモリ",
-      "keys": [
-        "ヌクモリ",
-        "ぬくもり"
-      ],
-      "titles": [
-        "FAKE ANGEL"
-      ]
-    },
-    {
-      "word": "真珠",
-      "reading": "涙",
-      "keys": [
-        "涙"
-      ],
-      "titles": [
-        "哀愁トワイライト"
-      ]
-    },
-    {
-      "word": "瞬間",
-      "reading": "ジカン",
-      "keys": [
-        "ジカン",
-        "じかん"
-      ],
-      "titles": [
-        "Justice to Believe"
-      ]
-    },
-    {
-      "word": "瞬間",
-      "reading": "トキ",
-      "keys": [
-        "トキ",
-        "とき"
-      ],
-      "titles": [
-        "Rock you baby!",
-        "「好き!」"
-      ]
-    },
-    {
-      "word": "神話",
-      "reading": "星",
-      "keys": [
-        "星"
-      ],
-      "titles": [
-        "Trickster"
-      ]
-    },
-    {
-      "word": "福音",
-      "reading": "ゴスペル",
-      "keys": [
-        "ゴスペル",
-        "ごすぺる"
-      ],
-      "titles": [
-        "ROMANCERS' NEO"
-      ]
-    },
-    {
-      "word": "種",
-      "reading": "ツブ",
-      "keys": [
-        "ツブ",
-        "つぶ"
-      ],
-      "titles": [
-        "MASSIVE WONDERS"
-      ]
-    },
-    {
-      "word": "空",
-      "reading": "blue",
-      "keys": [
-        "blue"
-      ],
-      "titles": [
-        "POP MASTER"
-      ]
-    },
-    {
-      "word": "空想",
-      "reading": "エガク",
-      "keys": [
-        "エガク",
-        "えがく"
-      ],
-      "titles": [
-        "Independent Love Song"
-      ]
-    },
-    {
-      "word": "空気",
-      "reading": "カゼ",
-      "keys": [
-        "カゼ",
-        "かぜ"
-      ],
-      "titles": [
-        "Open Your Heart"
-      ]
-    },
-    {
-      "word": "空虚",
-      "reading": "安らぎ",
-      "keys": [
-        "安らぎ",
-        "安ラギ"
-      ],
-      "titles": [
-        "Justice to Believe"
-      ]
-    },
-    {
-      "word": "空谷",
-      "reading": "クウコク",
-      "keys": [
-        "クウコク",
-        "くうこく"
-      ],
-      "titles": [
-        "純潔パラドックス"
-      ]
-    },
-    {
-      "word": "答え",
-      "reading": "真実",
-      "keys": [
-        "真実"
-      ],
-      "titles": [
-        "MASSIVE WONDERS"
-      ]
-    },
-    {
-      "word": "紋章",
-      "reading": "シルシ",
-      "keys": [
-        "シルシ",
-        "しるし"
-      ],
-      "titles": [
-        "Sacred Force"
-      ]
-    },
-    {
-      "word": "純粋",
-      "reading": "ピュア",
-      "keys": [
-        "ピュア",
-        "ぴゅあ"
-      ],
-      "titles": [
-        "JUMP!"
-      ]
-    },
-    {
-      "word": "終焉",
-      "reading": "フィナーレ",
-      "keys": [
-        "フィナーレ",
-        "ふぃなーれ"
-      ],
-      "titles": [
-        "ミュステリオン"
-      ]
-    },
-    {
-      "word": "終焉",
-      "reading": "フィーネ",
-      "keys": [
-        "フィーネ",
-        "ふぃーね"
-      ],
-      "titles": [
-        "UNCHAIN∞WORLD"
-      ]
-    },
-    {
-      "word": "絆",
-      "reading": "ヒカリ",
-      "keys": [
-        "ヒカリ",
-        "ひかり"
-      ],
-      "titles": [
-        "Turn the World"
-      ]
-    },
-    {
-      "word": "結末",
-      "reading": "ミライ",
-      "keys": [
-        "ミライ",
-        "みらい"
-      ],
-      "titles": [
-        "Turn the World"
-      ]
-    },
-    {
-      "word": "結果",
-      "reading": "答え",
-      "keys": [
-        "答え",
-        "答エ"
-      ],
-      "titles": [
-        "ADRENALIZED"
-      ]
-    },
-    {
-      "word": "結葉",
-      "reading": "ムスビバ",
-      "keys": [
-        "ムスビバ",
-        "むすびば"
-      ],
-      "titles": [
-        "純潔パラドックス"
-      ]
-    },
-    {
-      "word": "絶唱",
-      "reading": "ウタ",
-      "keys": [
-        "ウタ",
-        "うた"
-      ],
-      "titles": [
-        "Synchrogazer"
-      ]
-    },
-    {
-      "word": "絶唱",
-      "reading": "愛の旋律",
-      "keys": [
-        "愛の旋律",
-        "愛ノ旋律"
-      ],
-      "titles": [
-        "FIRE SCREAM"
-      ]
-    },
-    {
-      "word": "綯",
-      "reading": "ツム",
-      "keys": [
-        "ツム",
-        "つむ"
-      ],
-      "titles": [
-        "Turn the World"
-      ]
-    },
-    {
-      "word": "胸",
-      "reading": "ココ",
-      "keys": [
-        "ココ",
-        "ここ"
-      ],
-      "titles": [
-        "Love Trippin'"
-      ]
-    },
-    {
-      "word": "自分",
-      "reading": "オリジナル",
-      "keys": [
-        "オリジナル",
-        "おりじなる"
-      ],
-      "titles": [
-        "JET PARK"
-      ]
-    },
-    {
-      "word": "自分",
-      "reading": "コノ",
-      "keys": [
-        "コノ",
-        "この"
-      ],
-      "titles": [
-        "Violetta"
-      ]
-    },
-    {
-      "word": "自分",
-      "reading": "今",
-      "keys": [
-        "今"
-      ],
-      "titles": [
-        "SECRET AMBITION"
-      ]
-    },
-    {
-      "word": "自分的規則",
-      "reading": "ルール",
-      "keys": [
-        "ルール",
-        "るーる"
-      ],
-      "titles": [
-        "MASSIVE WONDERS"
-      ]
-    },
-    {
-      "word": "自由な法則",
-      "reading": "freedom rule",
-      "keys": [
-        "freedom rule"
-      ],
-      "titles": [
-        "Young Alive!"
-      ]
-    },
-    {
-      "word": "舞台",
-      "reading": "オペラ",
-      "keys": [
-        "オペラ",
-        "おぺら"
-      ],
-      "titles": [
-        "Pray"
-      ]
-    },
-    {
-      "word": "航路",
-      "reading": "タビジ",
-      "keys": [
-        "タビジ",
-        "たびじ"
-      ],
-      "titles": [
-        "BLUE"
-      ]
-    },
-    {
-      "word": "虹",
-      "reading": "ツバサ",
-      "keys": [
-        "ツバサ",
-        "つばさ"
-      ],
-      "titles": [
-        "Love Trippin'"
-      ]
-    },
-    {
-      "word": "血",
-      "reading": "イト",
-      "keys": [
-        "イト",
-        "いと"
-      ],
-      "titles": [
-        "WILD EYES"
-      ]
-    },
-    {
-      "word": "血脈",
-      "reading": "イト",
-      "keys": [
-        "イト",
-        "いと"
-      ],
-      "titles": [
-        "HOT BLOOD"
-      ]
-    },
-    {
-      "word": "表情",
-      "reading": "カオ",
-      "keys": [
-        "カオ",
-        "かお"
-      ],
-      "titles": [
-        "「好き!」"
-      ]
-    },
-    {
-      "word": "装飾",
-      "reading": "フィルム",
-      "keys": [
-        "フィルム",
-        "ふぃるむ"
-      ],
-      "titles": [
-        "Independent Love Song"
-      ]
-    },
-    {
-      "word": "補正機能",
-      "reading": "フィルター",
-      "keys": [
-        "フィルター",
-        "ふぃるたー"
-      ],
-      "titles": [
-        "UPSETTER"
-      ]
-    },
-    {
-      "word": "言葉",
-      "reading": "キューブ",
-      "keys": [
-        "キューブ",
-        "きゅーぶ"
-      ],
-      "titles": [
-        "Violetta"
-      ]
-    },
-    {
-      "word": "言葉遊び",
-      "reading": "キレイゴト",
-      "keys": [
-        "キレイゴト",
-        "きれいごと"
-      ],
-      "titles": [
-        "Bring it on!"
-      ]
-    },
-    {
-      "word": "記憶",
-      "reading": "メモリー",
-      "keys": [
-        "メモリー",
-        "めもりー"
-      ],
-      "titles": [
-        "残光のガイア"
-      ]
-    },
-    {
-      "word": "証",
-      "reading": "パス",
-      "keys": [
-        "パス",
-        "ぱす"
-      ],
-      "titles": [
-        "UPSETTER"
-      ]
-    },
-    {
-      "word": "試練",
-      "reading": "愛",
-      "keys": [
-        "愛"
-      ],
-      "titles": [
-        "ADRENALIZED"
-      ]
-    },
-    {
-      "word": "試練",
-      "reading": "気まぐれ",
-      "keys": [
-        "気まぐれ",
-        "気マグレ"
-      ],
-      "titles": [
-        "STARTING NOW!"
-      ]
-    },
-    {
-      "word": "調和",
-      "reading": "ハーモニー",
-      "keys": [
-        "ハーモニー",
-        "はーもにー"
-      ],
-      "titles": [
-        "ミュステリオン"
-      ]
-    },
-    {
-      "word": "転生",
-      "reading": "トラップ",
-      "keys": [
-        "トラップ",
-        "とらっぷ"
-      ],
-      "titles": [
-        "残光のガイア"
-      ]
-    },
-    {
-      "word": "輪舞",
-      "reading": "リズム",
-      "keys": [
-        "リズム",
-        "りずむ"
-      ],
-      "titles": [
-        "UNCHAIN∞WORLD"
-      ]
-    },
-    {
-      "word": "迷宮",
-      "reading": "楽園",
-      "keys": [
-        "楽園"
-      ],
-      "titles": [
-        "純潔パラドックス"
-      ]
-    },
-    {
-      "word": "通学路",
-      "reading": "ミチ",
-      "keys": [
-        "ミチ",
-        "みち"
-      ],
-      "titles": [
-        "「好き!」"
-      ]
-    },
-    {
-      "word": "遊戯",
-      "reading": "イタズラ",
-      "keys": [
-        "イタズラ",
-        "いたずら"
-      ],
-      "titles": [
-        "Dancing in the velvet moon"
-      ]
-    },
-    {
-      "word": "運命",
-      "reading": "イマ",
-      "keys": [
-        "イマ",
-        "いま"
-      ],
-      "titles": [
-        "Pray"
-      ]
-    },
-    {
-      "word": "運命",
-      "reading": "サダメ",
-      "keys": [
-        "サダメ",
-        "さだめ"
-      ],
-      "titles": [
-        "Crystal Letter"
-      ]
-    },
-    {
-      "word": "運命",
-      "reading": "ホシ",
-      "keys": [
-        "ホシ",
-        "ほし"
-      ],
-      "titles": [
-        "ヒメムラサキ"
-      ]
-    },
-    {
-      "word": "運命",
-      "reading": "レール",
-      "keys": [
-        "レール",
-        "れーる"
-      ],
-      "titles": [
-        "TESTAMENT"
-      ]
-    },
-    {
-      "word": "過去",
-      "reading": "ヨル",
-      "keys": [
-        "ヨル",
-        "よる"
-      ],
-      "titles": [
-        "BRIGHT STREAM"
-      ]
-    },
-    {
-      "word": "過去",
-      "reading": "幻",
-      "keys": [
-        "幻"
-      ],
-      "titles": [
-        "Destiny's Prelude"
-      ]
-    },
-    {
-      "word": "道",
-      "reading": "Roads",
-      "keys": [
-        "Roads",
-        "roads"
-      ],
-      "titles": [
-        "ブランブル"
-      ]
-    },
-    {
-      "word": "道",
-      "reading": "未知",
-      "keys": [
-        "未知"
-      ],
-      "titles": [
-        "ADRENALIZED"
-      ]
-    },
-    {
-      "word": "道化師",
-      "reading": "ピエロ",
-      "keys": [
-        "ピエロ",
-        "ぴえろ"
-      ],
-      "titles": [
-        "FAKE ANGEL"
-      ]
-    },
-    {
-      "word": "野次馬",
-      "reading": "理不尽",
-      "keys": [
-        "理不尽"
-      ],
-      "titles": [
-        "STARTING NOW!"
-      ]
-    },
-    {
-      "word": "金打",
-      "reading": "カネウチ",
-      "keys": [
-        "カネウチ",
-        "かねうち"
-      ],
-      "titles": [
-        "純潔パラドックス"
-      ]
-    },
-    {
-      "word": "金糸雀",
-      "reading": "カナリア",
-      "keys": [
-        "カナリア",
-        "かなりあ"
-      ],
-      "titles": [
-        "天空のカナリア"
-      ]
-    },
-    {
-      "word": "銅山",
-      "reading": "アカガネ",
-      "keys": [
-        "アカガネ",
-        "あかがね"
-      ],
-      "titles": [
-        "つがざくら"
-      ]
-    },
-    {
-      "word": "閃光",
-      "reading": "ヒカリ",
-      "keys": [
-        "ヒカリ",
-        "ひかり"
-      ],
-      "titles": [
-        "SUPER GENERATION"
-      ]
-    },
-    {
-      "word": "闇",
-      "reading": "ヨル",
-      "keys": [
-        "ヨル",
-        "よる"
-      ],
-      "titles": [
-        "Violetta"
-      ]
-    },
-    {
-      "word": "闘志",
-      "reading": "プライド",
-      "keys": [
-        "プライド",
-        "ぷらいど"
-      ],
-      "titles": [
-        "ADRENALIZED"
-      ]
-    },
-    {
-      "word": "限界",
-      "reading": "終わり",
-      "keys": [
-        "終わり",
-        "終ワリ"
-      ],
-      "titles": [
-        "Justice to Believe"
-      ]
-    },
-    {
-      "word": "集合体",
-      "reading": "塊",
-      "keys": [
-        "塊"
-      ],
-      "titles": [
-        "Get up! Shout!"
-      ]
-    },
-    {
-      "word": "難関",
-      "reading": "セキュリティ",
-      "keys": [
-        "セキュリティ",
-        "せきゅりてぃ"
-      ],
-      "titles": [
-        "SUMMER PIRATES"
-      ]
-    },
-    {
-      "word": "青空",
-      "reading": "ソラ",
-      "keys": [
-        "ソラ",
-        "そら"
-      ],
-      "titles": [
-        "残光のガイア"
-      ]
-    },
-    {
-      "word": "静寂",
-      "reading": "シジマ",
-      "keys": [
-        "シジマ",
-        "しじま"
-      ],
-      "titles": [
-        "純潔パラドックス"
-      ]
-    },
-    {
-      "word": "音楽",
-      "reading": "メロディ",
-      "keys": [
-        "メロディ",
-        "めろでぃ"
-      ],
-      "titles": [
-        "「好き!」"
-      ]
-    },
-    {
-      "word": "風",
-      "reading": "コエ",
-      "keys": [
-        "コエ",
-        "こえ"
-      ],
-      "titles": [
-        "innocent starter"
-      ]
-    },
-    {
-      "word": "魂",
-      "reading": "イノチ",
-      "keys": [
-        "イノチ",
-        "いのち"
-      ],
-      "titles": [
-        "Turn the World",
-        "Exterminate"
-      ]
-    },
-    {
-      "word": "魂",
-      "reading": "エナジー",
-      "keys": [
-        "エナジー",
-        "えなじー"
-      ],
-      "titles": [
-        "FAKE ANGEL"
-      ]
-    },
-    {
-      "word": "魂",
-      "reading": "コエ",
-      "keys": [
-        "コエ",
-        "こえ"
-      ],
-      "titles": [
-        "FIRE SCREAM",
-        "パノラマ-panorama-",
-        "Crystal Letter"
-      ]
-    },
-    {
-      "word": "黄金",
-      "reading": "コガネ",
-      "keys": [
-        "コガネ",
-        "こがね"
-      ],
-      "titles": [
-        "Crystal Letter"
-      ]
-    },
-    {
-      "word": "黒天",
-      "reading": "真夜中",
-      "keys": [
-        "真夜中"
-      ],
-      "titles": [
-        "ETERNAL BLAZE"
-      ]
-    },
-    {
-      "word": "鼓動",
-      "reading": "オト",
-      "keys": [
-        "オト",
-        "おと"
-      ],
-      "titles": [
-        "Open Your Heart"
-      ]
-    }
-  ]
-}
+{"format": "nandoku-diva/2", "source": "公開の歌詞当て字単語帳と、歌詞ふりがなページ（UtaTen）の表記から、語と読みと曲名だけを収録（歌詞本文は含まない）。アーティスト別の出典は data/seed/*.tsv と README に記載。","pairs":[
+ {"word":"お人形","reading":"ドール","style":"kata","weight":1,"keys":["ドール","どーる"],"titles":["StarDust"]},
+ {"word":"お別れだ","reading":"アディオス","style":"kata","weight":1,"keys":["アディオス","あでぃおす"],"titles":["争いの系譜"]},
+ {"word":"お嬢さん","reading":"フロイライン","style":"kata","weight":1,"keys":["フロイライン","ふろいらいん"],"titles":["宵闇の唄"]},
+ {"word":"お嬢さん","reading":"ミーシャ","style":"kata","weight":1,"keys":["ミーシャ","みーしゃ"],"titles":["聖なる詩人の島"]},
+ {"word":"お楽しみ","reading":"パーティ","style":"kata","weight":1,"keys":["パーティ","ぱーてぃ"],"titles":["朝までハロウィン"]},
+ {"word":"お母さん","reading":"ママ","style":"kata","weight":1,"keys":["ママ","まま"],"titles":["おやすみレニー"]},
+ {"word":"お母さん","reading":"マム","style":"kata","weight":1,"keys":["マム","まむ"],"titles":["Yield"]},
+ {"word":"お母さん","reading":"マメール","style":"kata","weight":1,"keys":["マメール","まめーる"],"titles":["星屑の革紐"]},
+ {"word":"お父さん","reading":"ダド","style":"kata","weight":1,"keys":["ダド","だど"],"titles":["Yield"]},
+ {"word":"お父さん","reading":"パパ","style":"kata","weight":1,"keys":["パパ","ぱぱ"],"titles":["おやすみレニー"]},
+ {"word":"お父さん","reading":"ファーティ","style":"kata","weight":1,"keys":["ファーティ","ふぁーてぃ"],"titles":["生と死を別つ境界の古井戸"]},
+ {"word":"お父様","reading":"パパ","style":"kata","weight":1,"keys":["パパ","ぱぱ"],"titles":["エルの楽園[→ side:E→]"]},
+ {"word":"お祭り","reading":"ハロウィン","style":"kata","weight":1,"keys":["ハロウィン","はろうぃん"],"titles":["朝までハロウィン"]},
+ {"word":"この両眼","reading":"スウィユ","style":"kata","weight":1,"keys":["スウィユ","すうぃゆ"],"titles":["星屑の革紐"]},
+ {"word":"この名前","reading":"スノン","style":"kata","weight":1,"keys":["スノン","すのん"],"titles":["星屑の革紐"]},
+ {"word":"ご主人様","reading":"アルジ","style":"kata","weight":1,"keys":["アルジ","あるじ"],"titles":["Bring it on!"]},
+ {"word":"一人の女","reading":"エリーザベート","style":"kata","weight":1,"keys":["エリーザベート","えりーざべーと"],"titles":["磔刑の聖女"]},
+ {"word":"一年","reading":"ひととせ","style":"hira","weight":1,"keys":["ひととせ","ヒトトセ"],"titles":["二十四節気恋唄"]},
+ {"word":"一瞬","reading":"とき","style":"hira","weight":1,"keys":["とき","トキ"],"titles":["Gravity"]},
+ {"word":"一粒","reading":"アングラン","style":"kata","weight":1,"keys":["アングラン","あんぐらん"],"titles":["歓びと哀しみの葡萄酒"]},
+ {"word":"一緒","reading":"とも","style":"hira","weight":1,"keys":["とも","トモ"],"titles":["あの空の果てまで"]},
+ {"word":"一行","reading":"パーティ","style":"kata","weight":1,"keys":["パーティ","ぱーてぃ"],"titles":["朝までハロウィン"]},
+ {"word":"七の罪科","reading":"ズィープトシュールト","style":"kata","weight":1,"keys":["ズィープトシュールト","ずぃーぷとしゅーると"],"titles":["薔薇の塔で眠る姫君"]},
+ {"word":"七の苦痛","reading":"ズィーベンパイン","style":"kata","weight":1,"keys":["ズィーベンパイン","ずぃーべんぱいん"],"titles":["宵闇の唄"]},
+ {"word":"下僕","reading":"しもべ","style":"hira","weight":2,"keys":["しもべ","シモベ"],"titles":["澪音の世界","Valkyrja"]},
+ {"word":"不協和音","reading":"迷い","style":"kata","weight":1,"keys":["迷い","迷イ"],"titles":["Vitalization"]},
+ {"word":"不貞","reading":"いろ","style":"hira","weight":1,"keys":["いろ","イロ"],"titles":["青き伯爵の城"]},
+ {"word":"不運","reading":"マルチャンス","style":"kata","weight":1,"keys":["マルチャンス","まるちゃんす"],"titles":["呪われし宝石"]},
+ {"word":"不響和音","reading":"ハーモニー","style":"kata","weight":1,"keys":["ハーモニー","はーもにー"],"titles":["エルの絵本【魔女とラフレンツェ】"]},
+ {"word":"世界","reading":"うつつ","style":"hira","weight":1,"keys":["うつつ","ウツツ"],"titles":["Lolicate"]},
+ {"word":"世界","reading":"すべて","style":"hira","weight":1,"keys":["すべて","スベテ"],"titles":["Arrival of Tears"]},
+ {"word":"世界","reading":"ばしょ","style":"hira","weight":1,"keys":["ばしょ","バショ"],"titles":["焔"]},
+ {"word":"世界","reading":"もの","style":"hira","weight":1,"keys":["もの","モノ"],"titles":["歓びと哀しみの葡萄酒"]},
+ {"word":"世界","reading":"ソラ","style":"kata","weight":1,"keys":["ソラ","そら"],"titles":["Love Trippin'"]},
+ {"word":"世界","reading":"モザイク","style":"kata","weight":1,"keys":["モザイク","もざいく"],"titles":["宵闇の唄"]},
+ {"word":"乙女","reading":"エウリュディケ","style":"kata","weight":1,"keys":["エウリュディケ","えうりゅでぃけ"],"titles":["エルの絵本【魔女とラフレンツェ】"]},
+ {"word":"乙女","reading":"パルテノス","style":"kata","weight":1,"keys":["パルテノス","ぱるてのす"],"titles":["死せる乙女その手には水月"]},
+ {"word":"乙女","reading":"ローレライ","style":"kata","weight":1,"keys":["ローレライ","ろーれらい"],"titles":["生と死を別つ境界の古井戸"]},
+ {"word":"乙女宮","reading":"パルテノス","style":"kata","weight":1,"keys":["パルテノス","ぱるてのす"],"titles":["星女神の巫女"]},
+ {"word":"亡母","reading":"なきはは","style":"hira","weight":1,"keys":["なきはは","ナキハハ"],"titles":["硝子の棺で眠る姫君"]},
+ {"word":"交響曲","reading":"symphony","style":"kata","weight":1,"keys":["symphony"],"titles":["アパッショナート"]},
+ {"word":"交響曲","reading":"シンフォニア","style":"kata","weight":1,"keys":["シンフォニア","しんふぉにあ"],"titles":["終端の王と異世界の騎士"]},
+ {"word":"人々","reading":"たみ","style":"hira","weight":1,"keys":["たみ","タミ"],"titles":["神々が愛した楽園"]},
+ {"word":"人形","reading":"ドール","style":"kata","weight":1,"keys":["ドール","どーる"],"titles":["西洋骨董屋根裏堂"]},
+ {"word":"人形","reading":"モノ","style":"kata","weight":1,"keys":["モノ","もの"],"titles":["パノラマ-panorama-"]},
+ {"word":"人生","reading":"いのち","style":"hira","weight":2,"keys":["いのち","イノチ"],"titles":["エルの天秤","檻の中の箱庭"]},
+ {"word":"人生","reading":"せい","style":"hira","weight":2,"keys":["せい","セイ"],"titles":["星屑の革紐","西洋骨董屋根裏堂"]},
+ {"word":"人生","reading":"シナリオ","style":"kata","weight":1,"keys":["シナリオ","しなりお"],"titles":["ドリームライダー"]},
+ {"word":"人生","reading":"セイ","style":"kata","weight":1,"keys":["セイ","せい"],"titles":["黄昏の賢者"]},
+ {"word":"人生","reading":"ダンジョン","style":"kata","weight":1,"keys":["ダンジョン","だんじょん"],"titles":["JUMP!"]},
+ {"word":"人生","reading":"ドラマ","style":"kata","weight":1,"keys":["ドラマ","どらま"],"titles":["Young Alive!"]},
+ {"word":"人生","reading":"ラビ","style":"kata","weight":1,"keys":["ラビ","らび"],"titles":["見えざる腕"]},
+ {"word":"人生達","reading":"Roads","style":"kata","weight":1,"keys":["Roads","roads"],"titles":["ブランブル"]},
+ {"word":"人間","reading":"ひと","style":"hira","weight":9,"keys":["ひと","ヒト"],"titles":["地下牢から愛を込めて","エルの天秤","死せる者達の物語","死せる英雄達の戦い"]},
+ {"word":"他人","reading":"ひと","style":"hira","weight":5,"keys":["ひと","ヒト"],"titles":["欲望","True High","Sacrifice","エルの天秤"]},
+ {"word":"他人","reading":"ソレ","style":"kata","weight":1,"keys":["ソレ","それ"],"titles":["Turn the World"]},
+ {"word":"他者","reading":"ひと","style":"hira","weight":1,"keys":["ひと","ヒト"],"titles":["人生は入れ子人形"]},
+ {"word":"代償","reading":"リスク","style":"kata","weight":1,"keys":["リスク","りすく"],"titles":["澪音の世界"]},
+ {"word":"令嬢","reading":"マドモワゼル","style":"kata","weight":1,"keys":["マドモワゼル","まどもわぜる"],"titles":["檻の中の花"]},
+ {"word":"伍","reading":"サンク","style":"kata","weight":1,"keys":["サンク","さんく"],"titles":["黄昏の賢者"]},
+ {"word":"伝言","reading":"メッサージュ","style":"kata","weight":1,"keys":["メッサージュ","めっさーじゅ"],"titles":["朝と夜の物語"]},
+ {"word":"伝説","reading":"いいつたえ","style":"hira","weight":1,"keys":["いいつたえ","イイツタエ"],"titles":["薔薇の塔で眠る姫君"]},
+ {"word":"伯爵家","reading":"レコンテ","style":"kata","weight":1,"keys":["レコンテ","れこんて"],"titles":["歓びと哀しみの葡萄酒"]},
+ {"word":"体温","reading":"ネツ","style":"kata","weight":1,"keys":["ネツ","ねつ"],"titles":["深愛"]},
+ {"word":"何処","reading":"いずこ","style":"hira","weight":4,"keys":["いずこ","イズコ"],"titles":["わが臈たし悪の華","死せる者達の物語","シドニア","君想う"]},
+ {"word":"何刻","reading":"いつ","style":"hira","weight":2,"keys":["いつ","イツ"],"titles":["彼女が魔女になった理由","神々が愛した楽園"]},
+ {"word":"你","reading":"ニー","style":"kata","weight":1,"keys":["ニー","にー"],"titles":["桃源恋歌"]},
+ {"word":"使用人","reading":"おとこ","style":"hira","weight":1,"keys":["おとこ","オトコ"],"titles":["エルの天秤"]},
+ {"word":"使用人","reading":"アンプロワイエ","style":"kata","weight":1,"keys":["アンプロワイエ","あんぷろわいえ"],"titles":["歓びと哀しみの葡萄酒"]},
+ {"word":"信念","reading":"もの","style":"hira","weight":1,"keys":["もの","モノ"],"titles":["Reckless fire"]},
+ {"word":"修道院","reading":"モナステル","style":"kata","weight":1,"keys":["モナステル","もなすてる"],"titles":["天使の彫像"]},
+ {"word":"個性","reading":"ラシサ","style":"kata","weight":1,"keys":["ラシサ","らしさ"],"titles":["JUMP!"]},
+ {"word":"傀儡","reading":"くぐつ","style":"hira","weight":2,"keys":["くぐつ","クグツ"],"titles":["廻廻奇譚","至純の残酷"]},
+ {"word":"兄","reading":"アゼルフォス","style":"kata","weight":1,"keys":["アゼルフォス","あぜるふぉす"],"titles":["死せる者達の物語"]},
+ {"word":"兄","reading":"フラーテル","style":"kata","weight":1,"keys":["フラーテル","ふらーてる"],"titles":["Ark"]},
+ {"word":"兄さん","reading":"エレフ","style":"kata","weight":1,"keys":["エレフ","えれふ"],"titles":["星女神の巫女"]},
+ {"word":"兄妹","reading":"イミス","style":"kata","weight":1,"keys":["イミス","いみす"],"titles":["死せる者達の物語"]},
+ {"word":"兄弟","reading":"アークフ","style":"kata","weight":1,"keys":["アークフ","あーくふ"],"titles":["侵略する者される者"]},
+ {"word":"充電","reading":"チャージ","style":"kata","weight":1,"keys":["チャージ","ちゃーじ"],"titles":["UPSETTER"]},
+ {"word":"光景","reading":"ビジョン","style":"kata","weight":1,"keys":["ビジョン","びじょん"],"titles":["white forces"]},
+ {"word":"入れ子人形","reading":"マトリョーシカ","style":"kata","weight":1,"keys":["マトリョーシカ","まとりょーしか"],"titles":["人生は入れ子人形"]},
+ {"word":"全員","reading":"みんな","style":"hira","weight":1,"keys":["みんな","ミンナ"],"titles":["地下牢から愛を込めて"]},
+ {"word":"全速力","reading":"スピード","style":"kata","weight":1,"keys":["スピード","すぴーど"],"titles":["ヴァニシング・スターライト(よだかの星)"]},
+ {"word":"共鳴","reading":"ヒビキ","style":"kata","weight":1,"keys":["ヒビキ","ひびき"],"titles":["囚われのBabel"]},
+ {"word":"其れは","reading":"セイ","style":"kata","weight":1,"keys":["セイ","せい"],"titles":["美しきもの"]},
+ {"word":"其方","reading":"そなた","style":"hira","weight":1,"keys":["そなた","ソナタ"],"titles":["刀と鞘"]},
+ {"word":"円舞曲","reading":"ワルツ","style":"kata","weight":2,"keys":["ワルツ","わるつ"],"titles":["アルビレオ","終端の王と異世界の騎士"]},
+ {"word":"再征服","reading":"レコンキスタ","style":"kata","weight":1,"keys":["レコンキスタ","れこんきすた"],"titles":["争いの系譜"]},
+ {"word":"再征服せよ","reading":"レコンキスタ","style":"kata","weight":1,"keys":["レコンキスタ","れこんきすた"],"titles":["争いの系譜"]},
+ {"word":"冒険","reading":"ラビリンス","style":"kata","weight":1,"keys":["ラビリンス","らびりんす"],"titles":["ブランブル"]},
+ {"word":"処女","reading":"おとめ","style":"hira","weight":1,"keys":["おとめ","オトメ"],"titles":["薔薇の塔で眠る姫君"]},
+ {"word":"処女","reading":"アンジュ","style":"kata","weight":1,"keys":["アンジュ","あんじゅ"],"titles":["西洋骨董屋根裏堂"]},
+ {"word":"凶鳥","reading":"まがどり","style":"hira","weight":1,"keys":["まがどり","マガドリ"],"titles":["北京LOVERS"]},
+ {"word":"刃物","reading":"ナイフ","style":"kata","weight":1,"keys":["ナイフ","ないふ"],"titles":["澪音の世界"]},
+ {"word":"切り札","reading":"カルト","style":"kata","weight":1,"keys":["カルト","かると"],"titles":["歓びと哀しみの葡萄酒"]},
+ {"word":"刑罰","reading":"ピエレ","style":"kata","weight":1,"keys":["ピエレ","ぴえれ"],"titles":["呪われし宝石"]},
+ {"word":"別人格","reading":"アナザー","style":"kata","weight":1,"keys":["アナザー","あなざー"],"titles":["StarDust"]},
+ {"word":"到達点","reading":"居場所","style":"kata","weight":1,"keys":["居場所"],"titles":["Turn the World"]},
+ {"word":"刺青","reading":"タトゥー","style":"kata","weight":1,"keys":["タトゥー","たとぅー"],"titles":["エルの絵本【笛吹き男とパレード】"]},
+ {"word":"創造","reading":"想像","style":"kata","weight":1,"keys":["想像"],"titles":["SUPER GENERATION"]},
+ {"word":"努力","reading":"当たり前","style":"kata","weight":1,"keys":["当たり前","当タリ前"],"titles":["全力DREAMER"]},
+ {"word":"包帯","reading":"ガーゼ","style":"kata","weight":1,"keys":["ガーゼ","がーぜ"],"titles":["禁じられた遊び"]},
+ {"word":"匕首","reading":"あいくち","style":"hira","weight":1,"keys":["あいくち","アイクチ"],"titles":["雪ノ女"]},
+ {"word":"化学","reading":"ケミストリー","style":"kata","weight":1,"keys":["ケミストリー","けみすとりー"],"titles":["恋愛分子ガストロノミー"]},
+ {"word":"北京","reading":"ぺいしん","style":"hira","weight":1,"keys":["ぺいしん","ペイシン"],"titles":["北京LOVERS"]},
+ {"word":"北狄","reading":"アマゾン","style":"kata","weight":1,"keys":["アマゾン","あまぞん"],"titles":["死せる英雄達の戦い"]},
+ {"word":"午睡","reading":"ひるね","style":"hira","weight":1,"keys":["ひるね","ヒルネ"],"titles":["日曜日のシエスタ"]},
+ {"word":"半神","reading":"デミゴッド","style":"kata","weight":1,"keys":["デミゴッド","でみごっど"],"titles":["暗黒天国"]},
+ {"word":"博打人生","reading":"ゲーム","style":"kata","weight":1,"keys":["ゲーム","げーむ"],"titles":["星の綺麗な夜"]},
+ {"word":"即ち創造","reading":"プレナシオン","style":"kata","weight":1,"keys":["プレナシオン","ぷれなしおん"],"titles":["天使の彫像"]},
+ {"word":"即興曲","reading":"セッション","style":"kata","weight":1,"keys":["セッション","せっしょん"],"titles":["UNCHAIN∞WORLD"]},
+ {"word":"原罪","reading":"つみ","style":"hira","weight":1,"keys":["つみ","ツミ"],"titles":["エルの肖像"]},
+ {"word":"参","reading":"トロワ","style":"kata","weight":1,"keys":["トロワ","とろわ"],"titles":["黄昏の賢者"]},
+ {"word":"友達","reading":"ジョニー","style":"kata","weight":1,"keys":["ジョニー","じょにー"],"titles":["おやすみレニー"]},
+ {"word":"双子宮","reading":"ディデュモイ","style":"kata","weight":1,"keys":["ディデュモイ","でぃでゅもい"],"titles":["星女神の巫女"]},
+ {"word":"双星","reading":"ほし","style":"hira","weight":1,"keys":["ほし","ホシ"],"titles":["死せる者達の物語"]},
+ {"word":"口塞","reading":"くちふさぎ","style":"hira","weight":1,"keys":["くちふさぎ","クチフサギ"],"titles":["幻愛遊戯"]},
+ {"word":"口紅","reading":"ルージュ","style":"kata","weight":1,"keys":["ルージュ","るーじゅ"],"titles":["StarDust"]},
+ {"word":"口遊ぶ","reading":"クチスサブ","style":"kata","weight":1,"keys":["クチスサブ","くちすさぶ"],"titles":["純潔パラドックス"]},
+ {"word":"口風琴","reading":"ハーモニカ","style":"kata","weight":1,"keys":["ハーモニカ","はーもにか"],"titles":["美しきもの"]},
+ {"word":"可能性","reading":"ポテンシャル","style":"kata","weight":1,"keys":["ポテンシャル","ぽてんしゃる"],"titles":["西洋骨董屋根裏堂"]},
+ {"word":"各々","reading":"それぞれ","style":"hira","weight":1,"keys":["それぞれ","ソレゾレ"],"titles":["Fortuna"]},
+ {"word":"合唱隊","reading":"雑音","style":"kata","weight":1,"keys":["雑音"],"titles":["JUMP!"]},
+ {"word":"同志","reading":"とも","style":"hira","weight":1,"keys":["とも","トモ"],"titles":["Crest of Knights"]},
+ {"word":"同胞","reading":"とも","style":"hira","weight":2,"keys":["とも","トモ"],"titles":["天気晴朗ナレドモ波高シ","死せる者達の物語"]},
+ {"word":"同胞","reading":"はらから","style":"hira","weight":1,"keys":["はらから","ハラカラ"],"titles":["わが臈たし悪の華"]},
+ {"word":"名","reading":"ノーム","style":"kata","weight":1,"keys":["ノーム","のーむ"],"titles":["見えざる腕"]},
+ {"word":"名声","reading":"めえせえ","style":"hira","weight":1,"keys":["めえせえ","メエセエ"],"titles":["人生は入れ子人形"]},
+ {"word":"君","reading":"トワ","style":"kata","weight":1,"keys":["トワ","とわ"],"titles":["黄昏の賢者"]},
+ {"word":"君の輝き","reading":"ダインシャイン","style":"kata","weight":1,"keys":["ダインシャイン","だいんしゃいん"],"titles":["宵闇の唄"]},
+ {"word":"君は独り","reading":"ドゥビストアライン","style":"kata","weight":1,"keys":["ドゥビストアライン","どぅびすとあらいん"],"titles":["宵闇の唄"]},
+ {"word":"否定","reading":"ヤミ","style":"kata","weight":1,"keys":["ヤミ","やみ"],"titles":["FIRE SCREAM"]},
+ {"word":"呪文","reading":"ことば","style":"hira","weight":1,"keys":["ことば","コトバ"],"titles":["Endless Tears..."]},
+ {"word":"和音","reading":"コード","style":"kata","weight":1,"keys":["コード","こーど"],"titles":["光の旋律"]},
+ {"word":"哀しみ","reading":"シャングラン","style":"kata","weight":1,"keys":["シャングラン","しゃんぐらん"],"titles":["歓びと哀しみの葡萄酒"]},
+ {"word":"哀歌","reading":"ウタ","style":"kata","weight":1,"keys":["ウタ","うた"],"titles":["ミュステリオン"]},
+ {"word":"品質","reading":"カリテ","style":"kata","weight":1,"keys":["カリテ","かりて"],"titles":["歓びと哀しみの葡萄酒"]},
+ {"word":"問題","reading":"ストレス","style":"kata","weight":1,"keys":["ストレス","すとれす"],"titles":["JET PARK"]},
+ {"word":"嗜虐的","reading":"サディスティック","style":"kata","weight":1,"keys":["サディスティック","さでぃすてぃっく"],"titles":["エルの天秤"]},
+ {"word":"回想","reading":"オサライ","style":"kata","weight":1,"keys":["オサライ","おさらい"],"titles":["SUMMER PIRATES"]},
+ {"word":"回線","reading":"思考","style":"kata","weight":1,"keys":["思考"],"titles":["全力DREAMER"]},
+ {"word":"回転盤","reading":"ルーレット","style":"kata","weight":1,"keys":["ルーレット","るーれっと"],"titles":["呪われし宝石"]},
+ {"word":"困難","reading":"ヨル","style":"kata","weight":1,"keys":["ヨル","よる"],"titles":["「好き!」"]},
+ {"word":"圏谷","reading":"たに","style":"hira","weight":1,"keys":["たに","タニ"],"titles":["Hades:The end"]},
+ {"word":"地上","reading":"ここ","style":"hira","weight":1,"keys":["ここ","ココ"],"titles":["Anniversary of Angel"]},
+ {"word":"地平線","reading":"せかい","style":"hira","weight":2,"keys":["せかい","セカイ"],"titles":["11文字の伝言","檻の中の箱庭"]},
+ {"word":"地平線","reading":"ホリゾン","style":"kata","weight":1,"keys":["ホリゾン","ほりぞん"],"titles":["黄昏の賢者"]},
+ {"word":"地球","reading":"ほし","style":"hira","weight":1,"keys":["ほし","ホシ"],"titles":["ORANGE"]},
+ {"word":"地球","reading":"ソラ","style":"kata","weight":1,"keys":["ソラ","そら"],"titles":["HOME"]},
+ {"word":"地球","reading":"命の星","style":"kata","weight":1,"keys":["命の星","命ノ星"],"titles":["7月7日"]},
+ {"word":"坊や","reading":"メル","style":"kata","weight":1,"keys":["メル","める"],"titles":["彼女が魔女になった理由"]},
+ {"word":"城壁","reading":"しろ","style":"hira","weight":1,"keys":["しろ","シロ"],"titles":["死と嘆きの風の都-Ιλιον-"]},
+ {"word":"報告","reading":"ニュース","style":"kata","weight":1,"keys":["ニュース","にゅーす"],"titles":["星の綺麗な夜"]},
+ {"word":"場処","reading":"ところ","style":"hira","weight":1,"keys":["ところ","トコロ"],"titles":["聖なる詩人の島"]},
+ {"word":"墓碑銘","reading":"エピタフ","style":"kata","weight":1,"keys":["エピタフ","えぴたふ"],"titles":["暁光の唄"]},
+ {"word":"壁石","reading":"いし","style":"hira","weight":2,"keys":["いし","イシ"],"titles":["死と嘆きと風の都","死と嘆きの風の都-Ιλιον-"]},
+ {"word":"壱","reading":"アン","style":"kata","weight":1,"keys":["アン","あん"],"titles":["黄昏の賢者"]},
+ {"word":"売女","reading":"ぽるね","style":"hira","weight":1,"keys":["ぽるね","ポルネ"],"titles":["死と嘆きの風の都-Ιλιον-"]},
+ {"word":"売女","reading":"ボルネ","style":"kata","weight":1,"keys":["ボルネ","ぼるね"],"titles":["死と嘆きと風の都"]},
+ {"word":"夕星","reading":"ゆうずつ","style":"hira","weight":1,"keys":["ゆうずつ","ユウズツ"],"titles":["コトダマ"]},
+ {"word":"夕闇","reading":"よいやみ","style":"hira","weight":2,"keys":["よいやみ","ヨイヤミ"],"titles":["死と嘆きと風の都","死と嘆きの風の都-Ιλιον-"]},
+ {"word":"多層菓子","reading":"ミルフィーユ","style":"kata","weight":1,"keys":["ミルフィーユ","みるふぃーゆ"],"titles":["光と闇の童話"]},
+ {"word":"夜","reading":"カゲ","style":"kata","weight":1,"keys":["カゲ","かげ"],"titles":["ETERNAL BLAZE"]},
+ {"word":"夜","reading":"ニュイ","style":"kata","weight":1,"keys":["ニュイ","にゅい"],"titles":["檻の中の花"]},
+ {"word":"夜明け","reading":"アシタ","style":"kata","weight":1,"keys":["アシタ","あした"],"titles":["SCARLET KNIGHT"]},
+ {"word":"夢","reading":"オト","style":"kata","weight":1,"keys":["オト","おと"],"titles":["Exterminate"]},
+ {"word":"夢の座標","reading":"星座","style":"kata","weight":1,"keys":["星座"],"titles":["PHANTOM MINDS"]},
+ {"word":"夢幻","reading":"むそう","style":"hira","weight":1,"keys":["むそう","ムソウ"],"titles":["エルの楽園[→ side:E→]"]},
+ {"word":"夢想的","reading":"ロマンティック","style":"kata","weight":1,"keys":["ロマンティック","ろまんてぃっく"],"titles":["エルの天秤"]},
+ {"word":"夢魔","reading":"あくむ","style":"hira","weight":1,"keys":["あくむ","アクム"],"titles":["異端者たちの悦楽"]},
+ {"word":"大地の恵み","reading":"テロワール","style":"kata","weight":1,"keys":["テロワール","てろわーる"],"titles":["歓びと哀しみの葡萄酒"]},
+ {"word":"大志","reading":"カルミア","style":"kata","weight":1,"keys":["カルミア","かるみあ"],"titles":["ROMANCERS' NEO"]},
+ {"word":"大抵の場合","reading":"ユークスファ","style":"kata","weight":1,"keys":["ユークスファ","ゆーくすふぁ"],"titles":["見えざる腕"]},
+ {"word":"大河","reading":"ボルガ","style":"kata","weight":1,"keys":["ボルガ","ぼるが"],"titles":["人生は入れ子人形"]},
+ {"word":"大蛇","reading":"セレペンス","style":"kata","weight":1,"keys":["セレペンス","せれぺんす"],"titles":["エルの絵本【魔女とラフレンツェ】"]},
+ {"word":"大飢饉","reading":"グレートファミン","style":"kata","weight":1,"keys":["グレートファミン","ぐれーとふぁみん"],"titles":["おやすみレニー"]},
+ {"word":"天上","reading":"てん","style":"hira","weight":1,"keys":["てん","テン"],"titles":["Troubadour"]},
+ {"word":"天使","reading":"アンジュ","style":"kata","weight":2,"keys":["アンジュ","あんじゅ"],"titles":["11文字の伝言","天使の彫像"]},
+ {"word":"天使","reading":"ホシ","style":"kata","weight":1,"keys":["ホシ","ほし"],"titles":["奇跡のメロディア"]},
+ {"word":"天泣","reading":"テンキュウ","style":"kata","weight":1,"keys":["テンキュウ","てんきゅう"],"titles":["純潔パラドックス"]},
+ {"word":"天球","reading":"そら","style":"hira","weight":1,"keys":["そら","ソラ"],"titles":["星女神の巫女"]},
+ {"word":"天空","reading":"そら","style":"hira","weight":2,"keys":["そら","ソラ"],"titles":["Wish","Noble Roar"]},
+ {"word":"天空","reading":"ソラ","style":"kata","weight":1,"keys":["ソラ","そら"],"titles":["ETERNAL BLAZE"]},
+ {"word":"天鵞絨","reading":"びろーど","style":"hira","weight":2,"keys":["びろーど","ビロード"],"titles":["La Fee Verte～アブサニストによる音楽的試み","令嬢薔薇図鑑"]},
+ {"word":"天鵞絨","reading":"ビロード","style":"kata","weight":3,"keys":["ビロード","びろーど"],"titles":["Nocturnal","暴夜layla幻談","逢魔ヶ恋"]},
+ {"word":"太陽","reading":"ヘリオス","style":"kata","weight":1,"keys":["ヘリオス","へりおす"],"titles":["雷神域の英雄"]},
+ {"word":"太陽神","reading":"イリオス","style":"kata","weight":1,"keys":["イリオス","いりおす"],"titles":["聖なる詩人の島"]},
+ {"word":"夫","reading":"ショーン","style":"kata","weight":1,"keys":["ショーン","しょーん"],"titles":["おやすみレニー"]},
+ {"word":"失敗","reading":"へま","style":"hira","weight":1,"keys":["へま","ヘマ"],"titles":["呪われし宝石"]},
+ {"word":"奇跡","reading":"アス","style":"kata","weight":1,"keys":["アス","あす"],"titles":["Exterminate"]},
+ {"word":"契約","reading":"ちかい","style":"hira","weight":1,"keys":["ちかい","チカイ"],"titles":["石畳の緋き悪魔"]},
+ {"word":"女","reading":"ミシェル","style":"kata","weight":1,"keys":["ミシェル","みしぇる"],"titles":["檻の中の花"]},
+ {"word":"女の子","reading":"アイン・メートヒェン","style":"kata","weight":1,"keys":["アイン・メートヒェン","あいん・めーとひぇん"],"titles":["光と闇の童話"]},
+ {"word":"女優","reading":"アクトリス","style":"kata","weight":1,"keys":["アクトリス","あくとりす"],"titles":["檻の中の花"]},
+ {"word":"女優達よ","reading":"シャオシュピーレリンネン","style":"kata","weight":1,"keys":["シャオシュピーレリンネン","しゃおしゅぴーれりんねん"],"titles":["宵闇の唄"]},
+ {"word":"女性","reading":"ひと","style":"hira","weight":3,"keys":["ひと","ヒト"],"titles":["大正撫子モダンガール","Baroque","硝子の棺で眠る姫君"]},
+ {"word":"女性","reading":"レディ","style":"kata","weight":1,"keys":["レディ","れでぃ"],"titles":["星の綺麗な夜"]},
+ {"word":"女王","reading":"アーレ","style":"kata","weight":1,"keys":["アーレ","あーれ"],"titles":["呪われし宝石"]},
+ {"word":"女神","reading":"テンシ","style":"kata","weight":1,"keys":["テンシ","てんし"],"titles":["ETERNAL BLAZE"]},
+ {"word":"女神","reading":"ミラ","style":"kata","weight":2,"keys":["ミラ","みら"],"titles":["人生は入れ子人形","死せる英雄達の戦い"]},
+ {"word":"女蛮族","reading":"アマゾン","style":"kata","weight":1,"keys":["アマゾン","あまぞん"],"titles":["死と嘆きと風の都"]},
+ {"word":"妹","reading":"アゼルフィー","style":"kata","weight":1,"keys":["アゼルフィー","あぜるふぃー"],"titles":["死せる者達の物語"]},
+ {"word":"妹","reading":"ソロル","style":"kata","weight":1,"keys":["ソロル","そろる"],"titles":["Ark"]},
+ {"word":"妹","reading":"ノエル","style":"kata","weight":1,"keys":["ノエル","のえる"],"titles":["呪われし宝石"]},
+ {"word":"妹","reading":"プルー","style":"kata","weight":1,"keys":["プルー","ぷるー"],"titles":["星屑の革紐"]},
+ {"word":"娼妓","reading":"おどりこ","style":"hira","weight":1,"keys":["おどりこ","オドリコ"],"titles":["北京LOVERS"]},
+ {"word":"娼婦","reading":"カシサンマ","style":"kata","weight":1,"keys":["カシサンマ","かしさんま"],"titles":["呪われし宝石"]},
+ {"word":"嫉妬","reading":"トゲ","style":"kata","weight":1,"keys":["トゲ","とげ"],"titles":["Turn the World"]},
+ {"word":"子宮","reading":"はら","style":"hira","weight":1,"keys":["はら","ハラ"],"titles":["北京LOVERS"]},
+ {"word":"季節","reading":"とき","style":"hira","weight":4,"keys":["とき","トキ"],"titles":["私の薔薇を喰みなさい","Yield","死せる乙女その手には水月","緋色の風車"]},
+ {"word":"季節","reading":"セゾン","style":"kata","weight":2,"keys":["セゾン","せぞん"],"titles":["歓びと哀しみの葡萄酒","美しきもの"]},
+ {"word":"孤独","reading":"ひとり","style":"hira","weight":1,"keys":["ひとり","ヒトリ"],"titles":["星屑の革紐"]},
+ {"word":"孤独","reading":"サミシサ","style":"kata","weight":1,"keys":["サミシサ","さみしさ"],"titles":["囚われのBabel"]},
+ {"word":"孤独恐怖症","reading":"モノフォビア","style":"kata","weight":1,"keys":["モノフォビア","ものふぉびあ"],"titles":["お毒味LADY"]},
+ {"word":"学者","reading":"ひと","style":"hira","weight":1,"keys":["ひと","ヒト"],"titles":["人生は入れ子人形"]},
+ {"word":"宇宙","reading":"ソラ","style":"kata","weight":4,"keys":["ソラ","そら"],"titles":["君よ叫べ","Young Alive!","Open Your Heart","Arrow of Love"]},
+ {"word":"完璧","reading":"理想","style":"kata","weight":1,"keys":["理想"],"titles":["SUPER GENERATION"]},
+ {"word":"宝物","reading":"もの","style":"hira","weight":1,"keys":["もの","モノ"],"titles":["緋色の風車"]},
+ {"word":"宝石","reading":"いし","style":"hira","weight":2,"keys":["いし","イシ"],"titles":["天使の彫像","Purify"]},
+ {"word":"宝石","reading":"ピエレ","style":"kata","weight":1,"keys":["ピエレ","ぴえれ"],"titles":["呪われし宝石"]},
+ {"word":"宝石","reading":"ピエール","style":"kata","weight":1,"keys":["ピエール","ぴえーる"],"titles":["朝と夜の物語"]},
+ {"word":"宝石","reading":"ホシ","style":"kata","weight":1,"keys":["ホシ","ほし"],"titles":["MASSIVE WONDERS"]},
+ {"word":"宝石商","reading":"ホーネンソン","style":"kata","weight":1,"keys":["ホーネンソン","ほーねんそん"],"titles":["呪われし宝石"]},
+ {"word":"宝箱","reading":"チャンス","style":"kata","weight":1,"keys":["チャンス","ちゃんす"],"titles":["JUMP!"]},
+ {"word":"客人","reading":"まれびと","style":"hira","weight":1,"keys":["まれびと","マレビト"],"titles":["獄ノ幻"]},
+ {"word":"宿命","reading":"さだめ","style":"hira","weight":1,"keys":["さだめ","サダメ"],"titles":["神々が愛した楽園"]},
+ {"word":"寝具","reading":"ベッド","style":"kata","weight":2,"keys":["ベッド","べっど"],"titles":["おやすみレニー","星屑の革紐"]},
+ {"word":"寝台","reading":"ベッド","style":"kata","weight":1,"keys":["ベッド","べっど"],"titles":["聖少女領域"]},
+ {"word":"寡婦","reading":"はは","style":"hira","weight":1,"keys":["はは","ハハ"],"titles":["生と死を別つ境界の古井戸"]},
+ {"word":"対価","reading":"それ","style":"hira","weight":1,"keys":["それ","ソレ"],"titles":["西洋骨董屋根裏堂"]},
+ {"word":"小さな口","reading":"ムンテライン","style":"kata","weight":1,"keys":["ムンテライン","むんてらいん"],"titles":["宵闇の唄"]},
+ {"word":"小さな川","reading":"バシュライン","style":"kata","weight":1,"keys":["バシュライン","ばしゅらいん"],"titles":["宵闇の唄"]},
+ {"word":"小夜曲","reading":"セレナーデ","style":"kata","weight":1,"keys":["セレナーデ","せれなーで"],"titles":["アルビレオ"]},
+ {"word":"小悪魔","reading":"イタズラ","style":"kata","weight":1,"keys":["イタズラ","いたずら"],"titles":["「好き!」"]},
+ {"word":"小銃","reading":"マスケット","style":"kata","weight":1,"keys":["マスケット","ますけっと"],"titles":["星の綺麗な夜"]},
+ {"word":"小鳥","reading":"とり","style":"hira","weight":1,"keys":["とり","トリ"],"titles":["Chu Chu"]},
+ {"word":"少女","reading":"ひと","style":"hira","weight":1,"keys":["ひと","ヒト"],"titles":["Baroque"]},
+ {"word":"少女","reading":"エル","style":"kata","weight":1,"keys":["エル","える"],"titles":["エルの肖像"]},
+ {"word":"少女","reading":"フィール","style":"kata","weight":1,"keys":["フィール","ふぃーる"],"titles":["呪われし宝石"]},
+ {"word":"少女","reading":"メートヒェン","style":"kata","weight":1,"keys":["メートヒェン","めーとひぇん"],"titles":["宵闇の唄"]},
+ {"word":"少女","reading":"モニカ","style":"kata","weight":1,"keys":["モニカ","もにか"],"titles":["美しきもの"]},
+ {"word":"少年","reading":"かれ","style":"hira","weight":1,"keys":["かれ","カレ"],"titles":["終端の王と異世界の騎士"]},
+ {"word":"少年","reading":"ギャルソン","style":"kata","weight":2,"keys":["ギャルソン","ぎゃるそん"],"titles":["檻の中の花","西洋骨董屋根裏堂"]},
+ {"word":"居城","reading":"シャトー","style":"kata","weight":1,"keys":["シャトー","しゃとー"],"titles":["見えざる腕"]},
+ {"word":"屋外","reading":"そと","style":"hira","weight":1,"keys":["そと","ソト"],"titles":["星屑の革紐"]},
+ {"word":"屋敷","reading":"いえ","style":"hira","weight":1,"keys":["いえ","イエ"],"titles":["Adieu"]},
+ {"word":"屍体","reading":"しかばね","style":"hira","weight":1,"keys":["しかばね","シカバネ"],"titles":["お毒味LADY"]},
+ {"word":"屍櫃","reading":"からひつ","style":"hira","weight":1,"keys":["からひつ","カラヒツ"],"titles":["Gothic Lolita Propaganda"]},
+ {"word":"屍肉","reading":"にく","style":"hira","weight":1,"keys":["にく","ニク"],"titles":["緋色の風車"]},
+ {"word":"山梔子","reading":"クチナシ","style":"kata","weight":1,"keys":["クチナシ","くちなし"],"titles":["夏恋模様"]},
+ {"word":"嵐女神","reading":"シエラ","style":"kata","weight":1,"keys":["シエラ","しえら"],"titles":["奴隷達の英雄"]},
+ {"word":"工房","reading":"アトリエ","style":"kata","weight":1,"keys":["アトリエ","あとりえ"],"titles":["天使の彫像"]},
+ {"word":"帆","reading":"サダメ","style":"kata","weight":1,"keys":["サダメ","さだめ"],"titles":["ブランブル"]},
+ {"word":"希望","reading":"みらい","style":"hira","weight":1,"keys":["みらい","ミライ"],"titles":["死せる英雄達の戦い"]},
+ {"word":"希望","reading":"ゆめ","style":"hira","weight":3,"keys":["ゆめ","ユメ"],"titles":["凶夢伝染","裸々イヴ新世紀","星の綺麗な夜"]},
+ {"word":"希望","reading":"アサ","style":"kata","weight":1,"keys":["アサ","あさ"],"titles":["Justice to Believe"]},
+ {"word":"希望","reading":"アス","style":"kata","weight":1,"keys":["アス","あす"],"titles":["BRIGHT STREAM"]},
+ {"word":"希望","reading":"ウタ","style":"kata","weight":1,"keys":["ウタ","うた"],"titles":["Vitalization"]},
+ {"word":"希望","reading":"エルピーザ","style":"kata","weight":1,"keys":["エルピーザ","えるぴーざ"],"titles":["奴隷市場"]},
+ {"word":"希望","reading":"ユメ","style":"kata","weight":1,"keys":["ユメ","ゆめ"],"titles":["ETERNAL BLAZE"]},
+ {"word":"平行世界","reading":"パラレルワールド","style":"kata","weight":1,"keys":["パラレルワールド","ぱられるわーるど"],"titles":["西洋骨董屋根裏堂"]},
+ {"word":"年月","reading":"とき","style":"hira","weight":1,"keys":["とき","トキ"],"titles":["神々が愛した楽園"]},
+ {"word":"年表","reading":"運命","style":"kata","weight":1,"keys":["運命"],"titles":["STARTING NOW!"]},
+ {"word":"幸福","reading":"しあわせ","style":"hira","weight":8,"keys":["しあわせ","シアワセ"],"titles":["アレルヤ","光の旋律","この狭い鳥籠の中で","エルの天秤"]},
+ {"word":"幸福","reading":"ひかり","style":"hira","weight":1,"keys":["ひかり","ヒカリ"],"titles":["暁光の唄"]},
+ {"word":"幸福","reading":"ボヌール","style":"kata","weight":1,"keys":["ボヌール","ぼぬーる"],"titles":["11文字の伝言"]},
+ {"word":"幻","reading":"ユメ","style":"kata","weight":1,"keys":["ユメ","ゆめ"],"titles":["METRO BAROQUE"]},
+ {"word":"幻","reading":"温もり","style":"kata","weight":1,"keys":["温もり","温モリ"],"titles":["アルビレオ"]},
+ {"word":"幻喪","reading":"ドエル","style":"kata","weight":1,"keys":["ドエル","どえる"],"titles":["呪われし宝石"]},
+ {"word":"幻影","reading":"マボロシ","style":"kata","weight":1,"keys":["マボロシ","まぼろし"],"titles":["夢幻"]},
+ {"word":"幻影城","reading":"シャトー・ノワール","style":"kata","weight":1,"keys":["シャトー・ノワール","しゃとー・のわーる"],"titles":["MALICE"]},
+ {"word":"幻想","reading":"あした","style":"hira","weight":1,"keys":["あした","アシタ"],"titles":["Desir"]},
+ {"word":"幻想","reading":"やみ","style":"hira","weight":1,"keys":["やみ","ヤミ"],"titles":["朝と夜の物語"]},
+ {"word":"幻想","reading":"ゆめ","style":"hira","weight":5,"keys":["ゆめ","ユメ"],"titles":["oblivious","エルの楽園 [→ sideA →]","星の綺麗な夜","星屑の革紐"]},
+ {"word":"幻想","reading":"アシタ","style":"kata","weight":1,"keys":["アシタ","あした"],"titles":["Justice to Believe"]},
+ {"word":"幻想","reading":"アス","style":"kata","weight":1,"keys":["アス","あす"],"titles":["奇跡のメロディア"]},
+ {"word":"幻想曲","reading":"ファンタジア","style":"kata","weight":1,"keys":["ファンタジア","ふぁんたじあ"],"titles":["Orchestral Fantasia"]},
+ {"word":"幻橙","reading":"ひかり","style":"hira","weight":1,"keys":["ひかり","ヒカリ"],"titles":["この狭い鳥籠の中で"]},
+ {"word":"幽体","reading":"からだ","style":"hira","weight":1,"keys":["からだ","カラダ"],"titles":["誰ソ彼パピヨン回廊"]},
+ {"word":"底方","reading":"そこい","style":"hira","weight":1,"keys":["そこい","ソコイ"],"titles":["水月鏡花"]},
+ {"word":"廃虚","reading":"まち","style":"hira","weight":1,"keys":["まち","マチ"],"titles":["戦争と平和"]},
+ {"word":"弐","reading":"ドゥ","style":"kata","weight":1,"keys":["ドゥ","どぅ"],"titles":["黄昏の賢者"]},
+ {"word":"弓矢","reading":"アロー","style":"kata","weight":1,"keys":["アロー","あろー"],"titles":["恋人を射ち堕とした日"]},
+ {"word":"影","reading":"オンブル","style":"kata","weight":1,"keys":["オンブル","おんぶる"],"titles":["呪われし宝石"]},
+ {"word":"影","reading":"ヤミ","style":"kata","weight":1,"keys":["ヤミ","やみ"],"titles":["Justice to Believe"]},
+ {"word":"影","reading":"自分","style":"kata","weight":1,"keys":["自分"],"titles":["MASSIVE WONDERS"]},
+ {"word":"彷徨える","reading":"マヨエル","style":"kata","weight":1,"keys":["マヨエル","まよえる"],"titles":["ミュステリオン"]},
+ {"word":"役者","reading":"ドール","style":"kata","weight":1,"keys":["ドール","どーる"],"titles":["終端の王と異世界の騎士"]},
+ {"word":"彼","reading":"オルフェウス","style":"kata","weight":1,"keys":["オルフェウス","おるふぇうす"],"titles":["エルの絵本【魔女とラフレンツェ】"]},
+ {"word":"彼の人生","reading":"サビ","style":"kata","weight":1,"keys":["サビ","さび"],"titles":["見えざる腕"]},
+ {"word":"後悔","reading":"ルグレ","style":"kata","weight":1,"keys":["ルグレ","るぐれ"],"titles":["天使の彫像"]},
+ {"word":"御主人様","reading":"マスター","style":"kata","weight":1,"keys":["マスター","ますたー"],"titles":["魔法使いサラバント"]},
+ {"word":"御足","reading":"おみあし","style":"hira","weight":1,"keys":["おみあし","オミアシ"],"titles":["鹿鳴館ブギウギ"]},
+ {"word":"微笑","reading":"えみ","style":"hira","weight":1,"keys":["えみ","エミ"],"titles":["歓びと哀しみの葡萄酒"]},
+ {"word":"微笑","reading":"ほほえみ","style":"hira","weight":4,"keys":["ほほえみ","ホホエミ"],"titles":["あたしがアリスだった頃","水月鏡花","Sacrifice","鮮血の誓い"]},
+ {"word":"微笑","reading":"わら","style":"hira","weight":4,"keys":["わら","ワラ"],"titles":["Cheri Cheri","刀と鞘","雪のひとひら"]},
+ {"word":"徹底的","reading":"ドラスティック","style":"kata","weight":1,"keys":["ドラスティック","どらすてぃっく"],"titles":["エルの天秤"]},
+ {"word":"心","reading":"トビラ","style":"kata","weight":1,"keys":["トビラ","とびら"],"titles":["ミュステリオン"]},
+ {"word":"心算","reading":"つもり","style":"hira","weight":3,"keys":["つもり","ツモリ"],"titles":["Ark","澪音の世界","火刑の魔女"]},
+ {"word":"心臓","reading":"こころ","style":"hira","weight":1,"keys":["こころ","ココロ"],"titles":["Hades:The end"]},
+ {"word":"心臓","reading":"しんのぞう","style":"hira","weight":1,"keys":["しんのぞう","シンノゾウ"],"titles":["阿芙蓉寝台"]},
+ {"word":"心臓","reading":"ハート","style":"kata","weight":1,"keys":["ハート","はーと"],"titles":["恋愛分子ガストロノミー"]},
+ {"word":"心臓","reading":"鐘","style":"kata","weight":1,"keys":["鐘"],"titles":["WILD EYES"]},
+ {"word":"心電図","reading":"オシログラフ","style":"kata","weight":1,"keys":["オシログラフ","おしろぐらふ"],"titles":["Violetta"]},
+ {"word":"快楽","reading":"けいらく","style":"hira","weight":2,"keys":["けいらく","ケイラク"],"titles":["亡國覚醒カタルシス","暴夜layla幻談"]},
+ {"word":"思惑","reading":"ワナ","style":"kata","weight":1,"keys":["ワナ","わな"],"titles":["WILD EYES"]},
+ {"word":"性格","reading":"タイプ","style":"kata","weight":1,"keys":["タイプ","たいぷ"],"titles":["西洋骨董屋根裏堂"]},
+ {"word":"恋人","reading":"あなた","style":"hira","weight":2,"keys":["あなた","アナタ"],"titles":["恋人を射ち堕とした日","辿りつく詩"]},
+ {"word":"恋人","reading":"ひと","style":"hira","weight":1,"keys":["ひと","ヒト"],"titles":["死せる英雄達の戦い"]},
+ {"word":"恋心","reading":"スイーツ","style":"kata","weight":1,"keys":["スイーツ","すいーつ"],"titles":["Yield"]},
+ {"word":"恋物語","reading":"ロマンス","style":"kata","weight":1,"keys":["ロマンス","ろまんす"],"titles":["エルの肖像"]},
+ {"word":"恍惚","reading":"うっとり","style":"hira","weight":1,"keys":["うっとり","ウットリ"],"titles":["暗黒天国"]},
+ {"word":"恒星","reading":"ほし","style":"hira","weight":1,"keys":["ほし","ホシ"],"titles":["Luminize"]},
+ {"word":"恩寵","reading":"ひかり","style":"hira","weight":1,"keys":["ひかり","ヒカリ"],"titles":["暁光の唄"]},
+ {"word":"息仔","reading":"ねくろす","style":"hira","weight":1,"keys":["ねくろす","ネクロス"],"titles":["死と嘆きの風の都-Ιλιον-"]},
+ {"word":"息子","reading":"レナード","style":"kata","weight":1,"keys":["レナード","れなーど"],"titles":["おやすみレニー"]},
+ {"word":"悠久","reading":"トワ","style":"kata","weight":1,"keys":["トワ","とわ"],"titles":["ミュステリオン"]},
+ {"word":"悪夢","reading":"ゆめ","style":"hira","weight":1,"keys":["ゆめ","ユメ"],"titles":["見えざる腕"]},
+ {"word":"悪夢","reading":"マボロシ","style":"kata","weight":1,"keys":["マボロシ","まぼろし"],"titles":["ETERNAL BLAZE"]},
+ {"word":"悪魔","reading":"むま","style":"hira","weight":1,"keys":["むま","ムマ"],"titles":["北京LOVERS"]},
+ {"word":"悪魔","reading":"トイフェル","style":"kata","weight":1,"keys":["トイフェル","といふぇる"],"titles":["硝子の棺で眠る姫君"]},
+ {"word":"悲愴曲","reading":"レクイエム","style":"kata","weight":1,"keys":["レクイエム","れくいえむ"],"titles":["Crystal Letter"]},
+ {"word":"情事","reading":"ゆめ","style":"hira","weight":1,"keys":["ゆめ","ユメ"],"titles":["Yield"]},
+ {"word":"情報","reading":"ノイズ","style":"kata","weight":1,"keys":["ノイズ","のいず"],"titles":["Vitalization"]},
+ {"word":"情景","reading":"シーン","style":"kata","weight":1,"keys":["シーン","しーん"],"titles":["呪われし宝石"]},
+ {"word":"情欲","reading":"イド","style":"kata","weight":1,"keys":["イド","いど"],"titles":["この狭い鳥籠の中で"]},
+ {"word":"情熱","reading":"アイ","style":"kata","weight":1,"keys":["アイ","あい"],"titles":["ヒメムラサキ"]},
+ {"word":"情熱","reading":"炎","style":"kata","weight":1,"keys":["炎"],"titles":["TESTAMENT"]},
+ {"word":"情熱","reading":"鼓動","style":"kata","weight":1,"keys":["鼓動"],"titles":["POP MASTER"]},
+ {"word":"惑星","reading":"ほし","style":"hira","weight":4,"keys":["ほし","ホシ"],"titles":["Moon Landing","clockwork planet","導きの蒼","STARLIGHT TWILIGHT"]},
+ {"word":"想像","reading":"マボロシ","style":"kata","weight":1,"keys":["マボロシ","まぼろし"],"titles":["MASSIVE WONDERS"]},
+ {"word":"想像力","reading":"イマジナシオン","style":"kata","weight":1,"keys":["イマジナシオン","いまじなしおん"],"titles":["天使の彫像"]},
+ {"word":"意志","reading":"モノ","style":"kata","weight":1,"keys":["モノ","もの"],"titles":["Heart-shaped chant"]},
+ {"word":"愛","reading":"アムール","style":"kata","weight":2,"keys":["アムール","あむーる"],"titles":["暗黒天国","檻の中の花"]},
+ {"word":"愛","reading":"イノチ","style":"kata","weight":3,"keys":["イノチ","いのち"],"titles":["Vitalization","Trickster","ヒメムラサキ"]},
+ {"word":"愛","reading":"ネツ","style":"kata","weight":1,"keys":["ネツ","ねつ"],"titles":["Silent Bible"]},
+ {"word":"愛","reading":"マコト","style":"kata","weight":1,"keys":["マコト","まこと"],"titles":["HOT BLOOD"]},
+ {"word":"愛しい人よ","reading":"ディアナ","style":"kata","weight":1,"keys":["ディアナ","でぃあな"],"titles":["星の綺麗な夜"]},
+ {"word":"愛人","reading":"ラマン","style":"kata","weight":1,"keys":["ラマン","らまん"],"titles":["百合の日々は追憶の中に潜み薫る"]},
+ {"word":"愛情","reading":"ひかり","style":"hira","weight":1,"keys":["ひかり","ヒカリ"],"titles":["暁光の唄"]},
+ {"word":"愛情","reading":"アフェクシオン","style":"kata","weight":1,"keys":["アフェクシオン","あふぇくしおん"],"titles":["天使の彫像"]},
+ {"word":"愛犬","reading":"プルー","style":"kata","weight":1,"keys":["プルー","ぷるー"],"titles":["星屑の革紐"]},
+ {"word":"感情","reading":"おもい","style":"hira","weight":1,"keys":["おもい","オモイ"],"titles":["Hesitation Snow"]},
+ {"word":"感情","reading":"時計","style":"kata","weight":1,"keys":["時計"],"titles":["Trickster"]},
+ {"word":"憧憬","reading":"ロマン","style":"kata","weight":1,"keys":["ロマン","ろまん"],"titles":["朝と夜の物語"]},
+ {"word":"成功","reading":"ゴール","style":"kata","weight":1,"keys":["ゴール","ごーる"],"titles":["UPSETTER"]},
+ {"word":"我らが神よ","reading":"ディオス","style":"kata","weight":1,"keys":["ディオス","でぃおす"],"titles":["争いの系譜"]},
+ {"word":"我愛","reading":"ウォー・アイ","style":"kata","weight":1,"keys":["ウォー・アイ","うぉー・あい"],"titles":["桃源恋歌"]},
+ {"word":"戦争","reading":"いくさ","style":"hira","weight":1,"keys":["いくさ","イクサ"],"titles":["天気晴朗ナレドモ波高シ"]},
+ {"word":"戦闘服","reading":"ドレス","style":"kata","weight":1,"keys":["ドレス","どれす"],"titles":["JUMP!"]},
+ {"word":"戯曲","reading":"ドラマ","style":"kata","weight":1,"keys":["ドラマ","どらま"],"titles":["終端の王と異世界の騎士"]},
+ {"word":"戯曲的","reading":"ドラマティック","style":"kata","weight":1,"keys":["ドラマティック","どらまてぃっく"],"titles":["エルの天秤"]},
+ {"word":"房間","reading":"へや","style":"hira","weight":1,"keys":["へや","ヘヤ"],"titles":["北京LOVERS"]},
+ {"word":"所為","reading":"せい","style":"hira","weight":1,"keys":["せい","セイ"],"titles":["エルの楽園 [→ sideA →]"]},
+ {"word":"扉","reading":"ドア","style":"kata","weight":1,"keys":["ドア","どあ"],"titles":["Fraulein Rose"]},
+ {"word":"手套","reading":"てぶくろ","style":"hira","weight":2,"keys":["てぶくろ","テブクロ"],"titles":["Poisoner","RED WALTZ"]},
+ {"word":"抗","reading":"アラガ","style":"kata","weight":1,"keys":["アラガ","あらが"],"titles":["絶叫哲学"]},
+ {"word":"拘束","reading":"フリーズ","style":"kata","weight":1,"keys":["フリーズ","ふりーず"],"titles":["METANOIA"]},
+ {"word":"挑戦","reading":"スリル","style":"kata","weight":1,"keys":["スリル","すりる"],"titles":["サーチライト"]},
+ {"word":"接吻","reading":"くちづけ","style":"hira","weight":5,"keys":["くちづけ","クチヅケ"],"titles":["この狭い鳥籠の中で","石畳の緋き悪魔","磔刑の聖女"]},
+ {"word":"接吻","reading":"やくそく","style":"hira","weight":1,"keys":["やくそく","ヤクソク"],"titles":["辿りつく詩"]},
+ {"word":"接吻","reading":"ベゼ","style":"kata","weight":1,"keys":["ベゼ","べぜ"],"titles":["檻の中の花"]},
+ {"word":"接吻","reading":"ルーズ","style":"kata","weight":1,"keys":["ルーズ","るーず"],"titles":["呪われし宝石"]},
+ {"word":"摂理","reading":"かみ","style":"hira","weight":4,"keys":["かみ","カミ"],"titles":["光と闇の童話","磔刑の聖女","西洋骨董屋根裏堂"]},
+ {"word":"操り人形","reading":"マリオネット","style":"kata","weight":1,"keys":["マリオネット","まりおねっと"],"titles":["西洋骨董屋根裏堂"]},
+ {"word":"擬似","reading":"ニセモノ","style":"kata","weight":1,"keys":["ニセモノ","にせもの"],"titles":["FAKE ANGEL"]},
+ {"word":"支配する","reading":"抱く","style":"kata","weight":1,"keys":["抱く","抱ク"],"titles":["悦楽カメリア"]},
+ {"word":"攻略","reading":"クリア","style":"kata","weight":1,"keys":["クリア","くりあ"],"titles":["MASSIVE WONDERS"]},
+ {"word":"故郷","reading":"くに","style":"hira","weight":1,"keys":["くに","クニ"],"titles":["星の綺麗な夜"]},
+ {"word":"故郷よ","reading":"アルカディア","style":"kata","weight":1,"keys":["アルカディア","あるかでぃあ"],"titles":["遥か地平線の彼方へ"]},
+ {"word":"数式","reading":"しき","style":"hira","weight":1,"keys":["しき","シキ"],"titles":["黄昏の賢者"]},
+ {"word":"新星","reading":"ほし","style":"hira","weight":1,"keys":["ほし","ホシ"],"titles":["使徒奏デシ破滅ノ堅琴"]},
+ {"word":"旋律","reading":"しらべ","style":"hira","weight":1,"keys":["しらべ","シラベ"],"titles":["輝く空の静寂には"]},
+ {"word":"旋律","reading":"メロス","style":"kata","weight":1,"keys":["メロス","めろす"],"titles":["死せる者達の物語"]},
+ {"word":"旋律","reading":"メロディ","style":"kata","weight":1,"keys":["メロディ","めろでぃ"],"titles":["meditations"]},
+ {"word":"旋律","reading":"メロディー","style":"kata","weight":4,"keys":["メロディー","めろでぃー"],"titles":["NEXT ARCADIA","UNCHAIN∞WORLD","美しきもの","Decade"]},
+ {"word":"旋風","reading":"つじかぜ","style":"hira","weight":1,"keys":["つじかぜ","ツジカゼ"],"titles":["天鵞絨パピリオ"]},
+ {"word":"日常","reading":"rail","style":"kata","weight":1,"keys":["rail"],"titles":["アパッショナート"]},
+ {"word":"日常","reading":"アタリマエ","style":"kata","weight":1,"keys":["アタリマエ","あたりまえ"],"titles":["夢幻"]},
+ {"word":"明日","reading":"あす","style":"hira","weight":51,"keys":["あす","アス"],"titles":["KING KNIGHT","聖少女領域","逢魔ヶ恋","春よ、来い"]},
+ {"word":"明暗","reading":"デュエット","style":"kata","weight":1,"keys":["デュエット","でゅえっと"],"titles":["TESTAMENT"]},
+ {"word":"昔話","reading":"過去","style":"kata","weight":1,"keys":["過去"],"titles":["Violetta"]},
+ {"word":"星","reading":"エトワール","style":"kata","weight":1,"keys":["エトワール","えとわーる"],"titles":["星屑の革紐"]},
+ {"word":"星","reading":"キミ","style":"kata","weight":1,"keys":["キミ","きみ"],"titles":["SPiCa -ReACT-"]},
+ {"word":"星","reading":"ステラ","style":"kata","weight":1,"keys":["ステラ","すてら"],"titles":["StarDust"]},
+ {"word":"星空","reading":"そら","style":"hira","weight":1,"keys":["そら","ソラ"],"titles":["死せる者達の物語"]},
+ {"word":"映像","reading":"キオク","style":"kata","weight":1,"keys":["キオク","きおく"],"titles":["Love Trippin'"]},
+ {"word":"春告鳥","reading":"うぐいす","style":"hira","weight":1,"keys":["うぐいす","ウグイス"],"titles":["堕ちて候"]},
+ {"word":"時代","reading":"とき","style":"hira","weight":12,"keys":["とき","トキ"],"titles":["Troubadour","亡國覚醒カタルシス","勇侠青春謳","謳歌爛漫"]},
+ {"word":"時空","reading":"トキ","style":"kata","weight":1,"keys":["トキ","とき"],"titles":["ETERNAL BLAZE"]},
+ {"word":"時間","reading":"とき","style":"hira","weight":10,"keys":["とき","トキ"],"titles":["ドリアンヌ嬢の肖像","星屑の革紐","石畳の緋き悪魔","Jump up!"]},
+ {"word":"時間","reading":"トキ","style":"kata","weight":1,"keys":["トキ","とき"],"titles":["FATE"]},
+ {"word":"暖炉","reading":"ペチカ","style":"kata","weight":1,"keys":["ペチカ","ぺちか"],"titles":["人生は入れ子人形"]},
+ {"word":"暗号","reading":"シルシ","style":"kata","weight":1,"keys":["シルシ","しるし"],"titles":["Love Trippin'"]},
+ {"word":"暗夜","reading":"ヨル","style":"kata","weight":1,"keys":["ヨル","よる"],"titles":["WILD EYES"]},
+ {"word":"暗海","reading":"ソラ","style":"kata","weight":1,"keys":["ソラ","そら"],"titles":["純潔パラドックス"]},
+ {"word":"暗闇","reading":"やみ","style":"hira","weight":1,"keys":["やみ","ヤミ"],"titles":["焔"]},
+ {"word":"暗闇","reading":"沈黙","style":"kata","weight":1,"keys":["沈黙"],"titles":["TESTAMENT"]},
+ {"word":"暗闇嗜好症","reading":"スコトフィリア","style":"kata","weight":1,"keys":["スコトフィリア","すことふぃりあ"],"titles":["お毒味LADY"]},
+ {"word":"暗黒","reading":"のわーる","style":"hira","weight":1,"keys":["のわーる","ノワール"],"titles":["Lolicate"]},
+ {"word":"暴力行使","reading":"テロリズム","style":"kata","weight":1,"keys":["テロリズム","てろりずむ"],"titles":["CYBER DEVILS"]},
+ {"word":"曇天","reading":"嘆きの空","style":"kata","weight":1,"keys":["嘆きの空","嘆キノ空"],"titles":["SCARLET KNIGHT"]},
+ {"word":"曲線","reading":"カーブ","style":"kata","weight":1,"keys":["カーブ","かーぶ"],"titles":["追憶"]},
+ {"word":"書物","reading":"かみ","style":"hira","weight":1,"keys":["かみ","カミ"],"titles":["焔"]},
+ {"word":"曼珠沙華","reading":"リコリス","style":"kata","weight":1,"keys":["リコリス","りこりす"],"titles":["エルの絵本【魔女とラフレンツェ】"]},
+ {"word":"最後","reading":"いやはて","style":"hira","weight":1,"keys":["いやはて","イヤハテ"],"titles":["Hades:The end"]},
+ {"word":"最期","reading":"とき","style":"hira","weight":1,"keys":["とき","トキ"],"titles":["Troubadour"]},
+ {"word":"最高","reading":"グー","style":"kata","weight":1,"keys":["グー","ぐー"],"titles":["黒き女将の宿"]},
+ {"word":"月","reading":"フェンガリ","style":"kata","weight":1,"keys":["フェンガリ","ふぇんがり"],"titles":["死せる乙女その手には水月"]},
+ {"word":"月","reading":"ルナ","style":"kata","weight":1,"keys":["ルナ","るな"],"titles":["StarDust"]},
+ {"word":"月光","reading":"ツキアカリ","style":"kata","weight":1,"keys":["ツキアカリ","つきあかり"],"titles":["聖少女領域"]},
+ {"word":"月剣","reading":"ツルギ","style":"kata","weight":1,"keys":["ツルギ","つるぎ"],"titles":["SECRET AMBITION"]},
+ {"word":"月夜","reading":"つくよ","style":"hira","weight":1,"keys":["つくよ","ツクヨ"],"titles":["Hades：The bloody rage"]},
+ {"word":"期待","reading":"ストレス","style":"kata","weight":1,"keys":["ストレス","すとれす"],"titles":["Knock U down"]},
+ {"word":"木霊","reading":"エコー","style":"kata","weight":1,"keys":["エコー","えこー"],"titles":["misterioso"]},
+ {"word":"未来","reading":"あした","style":"hira","weight":9,"keys":["あした","アシタ"],"titles":["亡國覚醒カタルシス","LiNKAGE","愛すること","clockwork planet"]},
+ {"word":"未来","reading":"あす","style":"hira","weight":8,"keys":["あす","アス"],"titles":["Wish","地獄の季節","クライシス","神、ノゾム世界と箱庭幻想"]},
+ {"word":"未来","reading":"さき","style":"hira","weight":1,"keys":["さき","サキ"],"titles":["美シ国ノ四季ハ夢ム"]},
+ {"word":"未来","reading":"とき","style":"hira","weight":2,"keys":["とき","トキ"],"titles":["澪音の世界","雷神の系譜"]},
+ {"word":"未来","reading":"ひかり","style":"hira","weight":1,"keys":["ひかり","ヒカリ"],"titles":["暁光の唄"]},
+ {"word":"未来","reading":"ゆくえ","style":"hira","weight":1,"keys":["ゆくえ","ユクエ"],"titles":["緋ノ月"]},
+ {"word":"未来","reading":"アス","style":"kata","weight":4,"keys":["アス","あす"],"titles":["HOME","METANOIA","STAR ROAD","残光のガイア"]},
+ {"word":"未来","reading":"ユメ","style":"kata","weight":1,"keys":["ユメ","ゆめ"],"titles":["Exterminate"]},
+ {"word":"未来","reading":"ヨル","style":"kata","weight":1,"keys":["ヨル","よる"],"titles":["MASSIVE WONDERS"]},
+ {"word":"末妹よ","reading":"カチューシャ","style":"kata","weight":1,"keys":["カチューシャ","かちゅーしゃ"],"titles":["人生は入れ子人形"]},
+ {"word":"本性","reading":"十字架","style":"kata","weight":1,"keys":["十字架"],"titles":["Dancing in the velvet moon"]},
+ {"word":"本物","reading":"ほんとう","style":"hira","weight":1,"keys":["ほんとう","ホントウ"],"titles":["贋作師"]},
+ {"word":"本能","reading":"ちから","style":"hira","weight":1,"keys":["ちから","チカラ"],"titles":["Reckless fire"]},
+ {"word":"本能","reading":"メロディ","style":"kata","weight":1,"keys":["メロディ","めろでぃ"],"titles":["Dancing in the velvet moon"]},
+ {"word":"本能","reading":"現実","style":"kata","weight":1,"keys":["現実"],"titles":["Justice to Believe"]},
+ {"word":"本音","reading":"言葉","style":"kata","weight":1,"keys":["言葉"],"titles":["Trickster"]},
+ {"word":"杯","reading":"グラス","style":"kata","weight":1,"keys":["グラス","ぐらす"],"titles":["La Fee Verte～アブサニストによる音楽的試み"]},
+ {"word":"東夷","reading":"バルバロイ","style":"kata","weight":1,"keys":["バルバロイ","ばるばろい"],"titles":["死せる英雄達の戦い"]},
+ {"word":"東方","reading":"アナトリア","style":"kata","weight":1,"keys":["アナトリア","あなとりあ"],"titles":["雷神域の英雄"]},
+ {"word":"林檎","reading":"アップフェル","style":"kata","weight":1,"keys":["アップフェル","あっぷふぇる"],"titles":["硝子の棺で眠る姫君"]},
+ {"word":"果実","reading":"ピノ","style":"kata","weight":1,"keys":["ピノ","ぴの"],"titles":["歓びと哀しみの葡萄酒"]},
+ {"word":"果実","reading":"フルーツ","style":"kata","weight":1,"keys":["フルーツ","ふるーつ"],"titles":["Yield"]},
+ {"word":"果皮","reading":"タンニン","style":"kata","weight":1,"keys":["タンニン","たんにん"],"titles":["歓びと哀しみの葡萄酒"]},
+ {"word":"核","reading":"ネジ","style":"kata","weight":1,"keys":["ネジ","ねじ"],"titles":["FAKE ANGEL"]},
+ {"word":"桑港","reading":"サンフランシスコ","style":"kata","weight":1,"keys":["サンフランシスコ","さんふらんしすこ"],"titles":["おやすみレニー"]},
+ {"word":"桜","reading":"花びら","style":"kata","weight":1,"keys":["花びら","花ビラ"],"titles":["FATE"]},
+ {"word":"棲処","reading":"すみか","style":"hira","weight":1,"keys":["すみか","スミカ"],"titles":["恋闇路"]},
+ {"word":"棺","reading":"キャスケット","style":"kata","weight":1,"keys":["キャスケット","きゃすけっと"],"titles":["暗黒IDOL"]},
+ {"word":"業","reading":"カルマ","style":"kata","weight":2,"keys":["カルマ","かるま"],"titles":["Analogy","Analogy (TVSize)"]},
+ {"word":"楽劇","reading":"ショー","style":"kata","weight":1,"keys":["ショー","しょー"],"titles":["檻の中の箱庭"]},
+ {"word":"楽園","reading":"エデン","style":"kata","weight":1,"keys":["エデン","えでん"],"titles":["宵闇の唄"]},
+ {"word":"楽園","reading":"エル","style":"kata","weight":1,"keys":["エル","える"],"titles":["エルの肖像"]},
+ {"word":"楽園","reading":"エルシオン","style":"kata","weight":1,"keys":["エルシオン","えるしおん"],"titles":["エルの絵本【魔女とラフレンツェ】"]},
+ {"word":"楽譜","reading":"メロディの地図","style":"kata","weight":1,"keys":["メロディの地図","めろでぃの地図","メロディノ地図"],"titles":["Violetta"]},
+ {"word":"概念","reading":"ベール","style":"kata","weight":1,"keys":["ベール","べーる"],"titles":["TESTAMENT"]},
+ {"word":"模型","reading":"モデル","style":"kata","weight":1,"keys":["モデル","もでる"],"titles":["Ark"]},
+ {"word":"権力","reading":"ちから","style":"hira","weight":1,"keys":["ちから","チカラ"],"titles":["澪音の世界"]},
+ {"word":"樫","reading":"シェーヌ","style":"kata","weight":1,"keys":["シェーヌ","しぇーぬ"],"titles":["歓びと哀しみの葡萄酒"]},
+ {"word":"橙色","reading":"オレンジ","style":"kata","weight":1,"keys":["オレンジ","おれんじ"],"titles":["11文字の伝言"]},
+ {"word":"機械","reading":"からくり","style":"hira","weight":1,"keys":["からくり","カラクリ"],"titles":["空想メソロギヰ"]},
+ {"word":"檻","reading":"カゴ","style":"kata","weight":1,"keys":["カゴ","かご"],"titles":["SUPER GENERATION"]},
+ {"word":"檻","reading":"カージュ","style":"kata","weight":1,"keys":["カージュ","かーじゅ"],"titles":["檻の中の花"]},
+ {"word":"歌","reading":"アイ","style":"kata","weight":1,"keys":["アイ","あい"],"titles":["Vitalization"]},
+ {"word":"歓び","reading":"ジョワ","style":"kata","weight":1,"keys":["ジョワ","じょわ"],"titles":["歓びと哀しみの葡萄酒"]},
+ {"word":"歯車","reading":"ギア","style":"kata","weight":1,"keys":["ギア","ぎあ"],"titles":["clockwork planet"]},
+ {"word":"歴史","reading":"ウタ","style":"kata","weight":1,"keys":["ウタ","うた"],"titles":["天空のカナリア"]},
+ {"word":"歴史","reading":"トキ","style":"kata","weight":2,"keys":["トキ","とき"],"titles":["アパッショナート","ヒメムラサキ"]},
+ {"word":"死","reading":"タナトス","style":"kata","weight":1,"keys":["タナトス","たなとす"],"titles":["月蝕グランギニョル"]},
+ {"word":"死体愛好症","reading":"ネクロフィリア","style":"kata","weight":1,"keys":["ネクロフィリア","ねくろふぃりあ"],"titles":["お毒味LADY"]},
+ {"word":"死恐怖症","reading":"タナトフォビア","style":"kata","weight":1,"keys":["タナトフォビア","たなとふぉびあ"],"titles":["お毒味LADY"]},
+ {"word":"死神","reading":"かみ","style":"hira","weight":1,"keys":["かみ","カミ"],"titles":["澪音の世界"]},
+ {"word":"死神","reading":"リデュー","style":"kata","weight":1,"keys":["リデュー","りでゅー"],"titles":["呪われし宝石"]},
+ {"word":"死者","reading":"われら","style":"hira","weight":1,"keys":["われら","ワレラ"],"titles":["冥王"]},
+ {"word":"残照","reading":"ひかり","style":"hira","weight":1,"keys":["ひかり","ヒカリ"],"titles":["宵闇の唄"]},
+ {"word":"残響","reading":"オト","style":"kata","weight":1,"keys":["オト","おと"],"titles":["ミュステリオン"]},
+ {"word":"殺戮の女王","reading":"レーンドゥミシェル","style":"kata","weight":1,"keys":["レーンドゥミシェル","れーんどぅみしぇる"],"titles":["呪われし宝石"]},
+ {"word":"母","reading":"アナタ","style":"kata","weight":1,"keys":["アナタ","あなた"],"titles":["CYBER DEVILS"]},
+ {"word":"母さん","reading":"ムッティ","style":"kata","weight":1,"keys":["ムッティ","むってぃ"],"titles":["火刑の魔女"]},
+ {"word":"母上","reading":"モイラ","style":"kata","weight":1,"keys":["モイラ","もいら"],"titles":["冥王"]},
+ {"word":"母様","reading":"かあさま","style":"hira","weight":1,"keys":["かあさま","カアサマ"],"titles":["跪いて足をお嘗め"]},
+ {"word":"母親","reading":"ママ","style":"kata","weight":1,"keys":["ママ","まま"],"titles":["人生は入れ子人形"]},
+ {"word":"毒薬","reading":"ポワゾン","style":"kata","weight":1,"keys":["ポワゾン","ぽわぞん"],"titles":["暗黒天国"]},
+ {"word":"水底","reading":"みなそこ","style":"hira","weight":2,"keys":["みなそこ","ミナソコ"],"titles":["また風が強くなった","エルの楽園[→ side:E→]"]},
+ {"word":"水底","reading":"みなぞこ","style":"hira","weight":1,"keys":["みなぞこ","ミナゾコ"],"titles":["エルの天秤"]},
+ {"word":"水色の花","reading":"オルタンシア","style":"kata","weight":1,"keys":["オルタンシア","おるたんしあ"],"titles":["焔"]},
+ {"word":"水面","reading":"みなも","style":"hira","weight":12,"keys":["みなも","ミナモ"],"titles":["名なしの森","水月鏡花","緋ノ月","Uncertainty"]},
+ {"word":"氷久","reading":"とこしえ","style":"hira","weight":1,"keys":["とこしえ","トコシエ"],"titles":["光の旋律"]},
+ {"word":"永久","reading":"とこしえ","style":"hira","weight":2,"keys":["とこしえ","トコシエ"],"titles":["storia","春は黄金の夢の中"]},
+ {"word":"永久","reading":"とわ","style":"hira","weight":6,"keys":["とわ","トワ"],"titles":["愛と誠","最愛なる魔王さま","跪いて足をお嘗め","everlasting"]},
+ {"word":"永却","reading":"トワ","style":"kata","weight":1,"keys":["トワ","とわ"],"titles":["純潔パラドックス"]},
+ {"word":"永遠","reading":"あいおん","style":"hira","weight":1,"keys":["あいおん","アイオン"],"titles":["濫觴永遠"]},
+ {"word":"永遠","reading":"とわ","style":"hira","weight":26,"keys":["とわ","トワ"],"titles":["KING KNIGHT","Troubadour","胡蝶夢心中","桃源恋歌"]},
+ {"word":"決心","reading":"始まり","style":"kata","weight":1,"keys":["始まり","始マリ"],"titles":["NEVER SURRENDER"]},
+ {"word":"決意","reading":"オモイ","style":"kata","weight":1,"keys":["オモイ","おもい"],"titles":["Turn the World"]},
+ {"word":"法衣","reading":"ローブ","style":"kata","weight":1,"keys":["ローブ","ろーぶ"],"titles":["雷神の系譜"]},
+ {"word":"泡沫","reading":"うたかた","style":"hira","weight":7,"keys":["うたかた","ウタカタ"],"titles":["暗黒天国","阿修羅姫","Gravity","ホシノウタ"]},
+ {"word":"泥濘","reading":"ぬかるみ","style":"hira","weight":2,"keys":["ぬかるみ","ヌカルミ"],"titles":["異端者たちの悦楽","Resonant fragments"]},
+ {"word":"洋墨","reading":"インク","style":"kata","weight":1,"keys":["インク","いんく"],"titles":["禁書"]},
+ {"word":"洋靴","reading":"ヒール","style":"kata","weight":1,"keys":["ヒール","ひーる"],"titles":["StarDust"]},
+ {"word":"流れ星","reading":"星の涙","style":"kata","weight":1,"keys":["星の涙","星ノ涙"],"titles":["7月7日"]},
+ {"word":"海原","reading":"うみ","style":"hira","weight":1,"keys":["うみ","ウミ"],"titles":["聖なる詩人の島"]},
+ {"word":"海原女神","reading":"サラサ","style":"kata","weight":1,"keys":["サラサ","さらさ"],"titles":["聖なる詩人の島"]},
+ {"word":"海神","reading":"わだつみ","style":"hira","weight":1,"keys":["わだつみ","ワダツミ"],"titles":["創聖のアクエリオン"]},
+ {"word":"海馬","reading":"きかん","style":"hira","weight":1,"keys":["きかん","キカン"],"titles":["Ark"]},
+ {"word":"消魂","reading":"けたたま","style":"hira","weight":1,"keys":["けたたま","ケタタマ"],"titles":["使徒奏デシ破滅ノ堅琴"]},
+ {"word":"涙","reading":"星","style":"kata","weight":1,"keys":["星"],"titles":["BRIGHT STREAM"]},
+ {"word":"液体","reading":"サン","style":"kata","weight":2,"keys":["サン","さん"],"titles":["檻の中の花","見えざる腕"]},
+ {"word":"深紅","reading":"スカーレット","style":"kata","weight":1,"keys":["スカーレット","すかーれっと"],"titles":["StarDust"]},
+ {"word":"混沌","reading":"ノイズ","style":"kata","weight":1,"keys":["ノイズ","のいず"],"titles":["FIRE SCREAM"]},
+ {"word":"渇き","reading":"ソアフ","style":"kata","weight":1,"keys":["ソアフ","そあふ"],"titles":["歓びと哀しみの葡萄酒"]},
+ {"word":"渋み","reading":"アストラジャン","style":"kata","weight":1,"keys":["アストラジャン","あすとらじゃん"],"titles":["歓びと哀しみの葡萄酒"]},
+ {"word":"温度","reading":"トキメキ","style":"kata","weight":1,"keys":["トキメキ","ときめき"],"titles":["「好き!」"]},
+ {"word":"漆黒","reading":"くろ","style":"hira","weight":1,"keys":["くろ","クロ"],"titles":["宵闇の唄"]},
+ {"word":"灰色","reading":"いろ","style":"hira","weight":1,"keys":["いろ","イロ"],"titles":["獄ノ幻"]},
+ {"word":"灼熱","reading":"ルビー","style":"kata","weight":1,"keys":["ルビー","るびー"],"titles":["アルビレオ"]},
+ {"word":"焼き菓子","reading":"レープクーヘン","style":"kata","weight":1,"keys":["レープクーヘン","れーぷくーへん"],"titles":["火刑の魔女"]},
+ {"word":"父","reading":"アナタ","style":"kata","weight":1,"keys":["アナタ","あなた"],"titles":["CYBER DEVILS"]},
+ {"word":"父さん","reading":"モンペール","style":"kata","weight":1,"keys":["モンペール","もんぺーる"],"titles":["星屑の革紐"]},
+ {"word":"父様","reading":"ととさま","style":"hira","weight":1,"keys":["ととさま","トトサマ"],"titles":["沈んだ歌姫"]},
+ {"word":"父親","reading":"カージュ","style":"kata","weight":1,"keys":["カージュ","かーじゅ"],"titles":["西洋骨董屋根裏堂"]},
+ {"word":"父親","reading":"パパ","style":"kata","weight":1,"keys":["パパ","ぱぱ"],"titles":["人生は入れ子人形"]},
+ {"word":"父親","reading":"ペール","style":"kata","weight":2,"keys":["ペール","ぺーる"],"titles":["歓びと哀しみの葡萄酒","見えざる腕"]},
+ {"word":"父達","reading":"とうたち","style":"hira","weight":1,"keys":["とうたち","トウタチ"],"titles":["黒き女将の宿"]},
+ {"word":"牝猫","reading":"シャット","style":"kata","weight":1,"keys":["シャット","しゃっと"],"titles":["見えざる腕"]},
+ {"word":"牡鹿","reading":"おしが","style":"hira","weight":1,"keys":["おしが","オシガ"],"titles":["アラ皮"]},
+ {"word":"物語","reading":"ウタ","style":"kata","weight":1,"keys":["ウタ","うた"],"titles":["天空のカナリア"]},
+ {"word":"物語","reading":"ストーリー","style":"kata","weight":2,"keys":["ストーリー","すとーりー"],"titles":["7月7日","永遠のメモリーズ"]},
+ {"word":"物語","reading":"トキ","style":"kata","weight":1,"keys":["トキ","とき"],"titles":["WILD EYES"]},
+ {"word":"物語","reading":"ロマン","style":"kata","weight":8,"keys":["ロマン","ろまん"],"titles":["宵闇の唄","朝と夜の物語","焔"]},
+ {"word":"物語の意味","reading":"ロマン","style":"kata","weight":1,"keys":["ロマン","ろまん"],"titles":["11文字の伝言"]},
+ {"word":"物語の証","reading":"ロマン","style":"kata","weight":1,"keys":["ロマン","ろまん"],"titles":["11文字の伝言"]},
+ {"word":"狂乱の和音","reading":"リュヌノアクモニー","style":"kata","weight":1,"keys":["リュヌノアクモニー","りゅぬのあくもにー"],"titles":["緋色の風車"]},
+ {"word":"狂夢","reading":"ゆめ","style":"hira","weight":1,"keys":["ゆめ","ユメ"],"titles":["澪音の世界"]},
+ {"word":"狂詩曲","reading":"ラプソディア","style":"kata","weight":1,"keys":["ラプソディア","らぷそでぃあ"],"titles":["終端の王と異世界の騎士"]},
+ {"word":"狩人","reading":"かりうど","style":"hira","weight":2,"keys":["かりうど","カリウド"],"titles":["聖少女領域","硝子の棺で眠る姫君"]},
+ {"word":"猛者","reading":"つわもの","style":"hira","weight":1,"keys":["つわもの","ツワモノ"],"titles":["六道輪廻サバイバル"]},
+ {"word":"獅子宮","reading":"レオン","style":"kata","weight":1,"keys":["レオン","れおん"],"titles":["星女神の巫女"]},
+ {"word":"獲物","reading":"もの","style":"hira","weight":1,"keys":["もの","モノ"],"titles":["呪われし宝石"]},
+ {"word":"玄関","reading":"エントランス","style":"kata","weight":1,"keys":["エントランス","えんとらんす"],"titles":["西洋骨董屋根裏堂"]},
+ {"word":"王","reading":"ロワ","style":"kata","weight":1,"keys":["ロワ","ろわ"],"titles":["黄昏の賢者"]},
+ {"word":"王妃","reading":"ファイル","style":"kata","weight":1,"keys":["ファイル","ふぁいる"],"titles":["呪われし宝石"]},
+ {"word":"王妃様","reading":"ディーケーニギン","style":"kata","weight":1,"keys":["ディーケーニギン","でぃーけーにぎん"],"titles":["硝子の棺で眠る姫君"]},
+ {"word":"王子","reading":"プランス","style":"kata","weight":1,"keys":["プランス","ぷらんす"],"titles":["呪われし宝石"]},
+ {"word":"王者","reading":"おう","style":"hira","weight":1,"keys":["おう","オウ"],"titles":["冥王"]},
+ {"word":"王都","reading":"ロマーナ","style":"kata","weight":1,"keys":["ロマーナ","ろまーな"],"titles":["沈んだ歌姫"]},
+ {"word":"玻璃","reading":"がらす","style":"hira","weight":1,"keys":["がらす","ガラス"],"titles":["アタシ狂乱ノ時代ヲ歌ウ"]},
+ {"word":"現世","reading":"いま","style":"hira","weight":1,"keys":["いま","イマ"],"titles":["神風"]},
+ {"word":"現代","reading":"いま","style":"hira","weight":1,"keys":["いま","イマ"],"titles":["緋ノ月"]},
+ {"word":"現在","reading":"いま","style":"hira","weight":16,"keys":["いま","イマ"],"titles":["あたしがアリスだった頃","六道輪廻サバイバル","この狭い鳥籠の中で","朝と夜の物語"]},
+ {"word":"現在","reading":"イマ","style":"kata","weight":1,"keys":["イマ","いま"],"titles":["innocent starter"]},
+ {"word":"現実","reading":"あした","style":"hira","weight":1,"keys":["あした","アシタ"],"titles":["Desir"]},
+ {"word":"現実","reading":"いま","style":"hira","weight":3,"keys":["いま","イマ"],"titles":["聖少女領域","Sail away","everlasting"]},
+ {"word":"現実","reading":"かなしみ","style":"hira","weight":1,"keys":["かなしみ","カナシミ"],"titles":["ヴァニシング・スターライト(よだかの星)"]},
+ {"word":"現実","reading":"ひび","style":"hira","weight":1,"keys":["ひび","ヒビ"],"titles":["crescendo -version2016-"]},
+ {"word":"現実","reading":"イマ","style":"kata","weight":4,"keys":["イマ","いま"],"titles":["マーガレット","Silent Bible","深愛","Independent Love Song"]},
+ {"word":"現実","reading":"リアル","style":"kata","weight":4,"keys":["リアル","りある"],"titles":["Turn the World","暗黒IDOL","clockwork planet","Reckless fire"]},
+ {"word":"現状","reading":"イマ","style":"kata","weight":2,"keys":["イマ","いま"],"titles":["Turn the World","SUPER GENERATION"]},
+ {"word":"現状","reading":"コノママ","style":"kata","weight":1,"keys":["コノママ","このまま"],"titles":["STAR ROAD"]},
+ {"word":"現身","reading":"うつしみ","style":"hira","weight":1,"keys":["うつしみ","ウツシミ"],"titles":["Hades:The rise"]},
+ {"word":"理想","reading":"おもい","style":"hira","weight":1,"keys":["おもい","オモイ"],"titles":["believe"]},
+ {"word":"理想","reading":"そら","style":"hira","weight":1,"keys":["そら","ソラ"],"titles":["ヴァニシング・スターライト(よだかの星)"]},
+ {"word":"理想","reading":"エル","style":"kata","weight":1,"keys":["エル","える"],"titles":["エルの肖像"]},
+ {"word":"理想","reading":"ユメ","style":"kata","weight":1,"keys":["ユメ","ゆめ"],"titles":["REBEL FLAG"]},
+ {"word":"理想郷","reading":"オアシス","style":"kata","weight":1,"keys":["オアシス","おあしす"],"titles":["Crystal Letter"]},
+ {"word":"理由","reading":"わけ","style":"hira","weight":4,"keys":["わけ","ワケ"],"titles":["テトテトメトメ","薔薇の塔で眠る姫君","Fly Alive","蒼穹の彼方"]},
+ {"word":"琴","reading":"調べ","style":"kata","weight":1,"keys":["調べ","調ベ"],"titles":["純潔パラドックス"]},
+ {"word":"甘い果実","reading":"ララスイーツ","style":"kata","weight":1,"keys":["ララスイーツ","ららすいーつ"],"titles":["Yield"]},
+ {"word":"甘み","reading":"ドゥスール","style":"kata","weight":1,"keys":["ドゥスール","どぅすーる"],"titles":["歓びと哀しみの葡萄酒"]},
+ {"word":"生","reading":"エロス","style":"kata","weight":1,"keys":["エロス","えろす"],"titles":["月蝕グランギニョル"]},
+ {"word":"生命","reading":"いのち","style":"hira","weight":16,"keys":["いのち","イノチ"],"titles":["檻の中の箱庭","神々が愛した楽園","終端の王と異世界の騎士","DEAD OR ALIVE"]},
+ {"word":"生命","reading":"ひと","style":"hira","weight":2,"keys":["ひと","ヒト"],"titles":["焔","美しきもの"]},
+ {"word":"生命","reading":"イノチ","style":"kata","weight":2,"keys":["イノチ","いのち"],"titles":["METANOIA","Synchrogazer"]},
+ {"word":"生存","reading":"せい","style":"hira","weight":1,"keys":["せい","セイ"],"titles":["美しきもの"]},
+ {"word":"生者","reading":"あなた","style":"hira","weight":1,"keys":["あなた","アナタ"],"titles":["冥王"]},
+ {"word":"生霊","reading":"いきすだま","style":"hira","weight":1,"keys":["いきすだま","イキスダマ"],"titles":["霊喰い"]},
+ {"word":"男","reading":"ヒト","style":"kata","weight":1,"keys":["ヒト","ひと"],"titles":["絶叫哲学"]},
+ {"word":"男","reading":"ローラン","style":"kata","weight":1,"keys":["ローラン","ろーらん"],"titles":["見えざる腕"]},
+ {"word":"画布","reading":"トワレ","style":"kata","weight":1,"keys":["トワレ","とわれ"],"titles":["美しきもの"]},
+ {"word":"異民族","reading":"バルバロイ","style":"kata","weight":1,"keys":["バルバロイ","ばるばろい"],"titles":["雷神域の英雄"]},
+ {"word":"疑惑","reading":"ツバイフェル","style":"kata","weight":1,"keys":["ツバイフェル","つばいふぇる"],"titles":["硝子の棺で眠る姫君"]},
+ {"word":"疾風","reading":"はやて","style":"hira","weight":2,"keys":["はやて","ハヤテ"],"titles":["青嵐血風録","Heaven is a Place on Earth"]},
+ {"word":"痛み","reading":"シグナル","style":"kata","weight":1,"keys":["シグナル","しぐなる"],"titles":["Exterminate"]},
+ {"word":"発条","reading":"ぜんまい","style":"hira","weight":1,"keys":["ぜんまい","ゼンマイ"],"titles":["体内時計都市オルロイ"]},
+ {"word":"白銀","reading":"しろがね","style":"hira","weight":1,"keys":["しろがね","シロガネ"],"titles":["白銀薔薇奇譚"]},
+ {"word":"白黒","reading":"モノクロ","style":"kata","weight":1,"keys":["モノクロ","ものくろ"],"titles":["使徒奏デシ破滅ノ堅琴"]},
+ {"word":"監視卿","reading":"ウォッチャー","style":"kata","weight":1,"keys":["ウォッチャー","うぉっちゃー"],"titles":["Ark"]},
+ {"word":"監視鏡","reading":"モニター","style":"kata","weight":1,"keys":["モニター","もにたー"],"titles":["Ark"]},
+ {"word":"目合","reading":"まぐわ","style":"hira","weight":1,"keys":["まぐわ","マグワ"],"titles":["Lolicate"]},
+ {"word":"目標","reading":"星","style":"kata","weight":2,"keys":["星"],"titles":["ADRENALIZED","Young Alive!"]},
+ {"word":"真実","reading":"こたえ","style":"hira","weight":1,"keys":["こたえ","コタエ"],"titles":["gothic lolita agitator"]},
+ {"word":"真実","reading":"せいかい","style":"hira","weight":1,"keys":["せいかい","セイカイ"],"titles":["True High"]},
+ {"word":"真実","reading":"ほんと","style":"hira","weight":1,"keys":["ほんと","ホント"],"titles":["少女貴族"]},
+ {"word":"真実","reading":"ほんとう","style":"hira","weight":4,"keys":["ほんとう","ホントウ"],"titles":["ドリアンヌ嬢の肖像","sprinter","AYAKASHI","Wahrheit"]},
+ {"word":"真実","reading":"まこと","style":"hira","weight":2,"keys":["まこと","マコト"],"titles":["誰ソ彼パピヨン回廊","掌の迷宮"]},
+ {"word":"真実","reading":"ホント","style":"kata","weight":1,"keys":["ホント","ほんと"],"titles":["幻愛遊戯"]},
+ {"word":"真実","reading":"リアル","style":"kata","weight":1,"keys":["リアル","りある"],"titles":["Vitalization"]},
+ {"word":"真心","reading":"ヌクモリ","style":"kata","weight":1,"keys":["ヌクモリ","ぬくもり"],"titles":["FAKE ANGEL"]},
+ {"word":"真珠","reading":"涙","style":"kata","weight":1,"keys":["涙"],"titles":["哀愁トワイライト"]},
+ {"word":"瞬間","reading":"とき","style":"hira","weight":11,"keys":["とき","トキ"],"titles":["Anniversary of Angel","SPiCa -ReACT-","幻愛遊戯","Ark"]},
+ {"word":"瞬間","reading":"よる","style":"hira","weight":1,"keys":["よる","ヨル"],"titles":["NEON NIGHT"]},
+ {"word":"瞬間","reading":"ジカン","style":"kata","weight":1,"keys":["ジカン","じかん"],"titles":["Justice to Believe"]},
+ {"word":"瞬間","reading":"トキ","style":"kata","weight":2,"keys":["トキ","とき"],"titles":["Rock you baby!","「好き!」"]},
+ {"word":"瞳","reading":"ウインク","style":"kata","weight":1,"keys":["ウインク","ういんく"],"titles":["この狭い鳥籠の中で"]},
+ {"word":"矜持","reading":"オグホイユ","style":"kata","weight":1,"keys":["オグホイユ","おぐほいゆ"],"titles":["呪われし宝石"]},
+ {"word":"知人","reading":"ひと","style":"hira","weight":1,"keys":["ひと","ヒト"],"titles":["辿りつく詩"]},
+ {"word":"破片","reading":"かけら","style":"hira","weight":1,"keys":["かけら","カケラ"],"titles":["YOU GET TO BURNING"]},
+ {"word":"破落戸","reading":"ならずもの","style":"hira","weight":1,"keys":["ならずもの","ナラズモノ"],"titles":["星の綺麗な夜"]},
+ {"word":"硝子","reading":"ベレ","style":"kata","weight":1,"keys":["ベレ","べれ"],"titles":["呪われし宝石"]},
+ {"word":"硝子匣","reading":"ガラスケエス","style":"kata","weight":1,"keys":["ガラスケエス","がらすけえす"],"titles":["聖少女領域"]},
+ {"word":"社会","reading":"まち","style":"hira","weight":1,"keys":["まち","マチ"],"titles":["YOU GET TO BURNING"]},
+ {"word":"祖父","reading":"グランパ","style":"kata","weight":1,"keys":["グランパ","ぐらんぱ"],"titles":["歓びと哀しみの葡萄酒"]},
+ {"word":"神よ","reading":"ディオス","style":"kata","weight":1,"keys":["ディオス","でぃおす"],"titles":["争いの系譜"]},
+ {"word":"神話","reading":"星","style":"kata","weight":1,"keys":["星"],"titles":["Trickster"]},
+ {"word":"神霊","reading":"みたま","style":"hira","weight":2,"keys":["みたま","ミタマ"],"titles":["Destrudo","Valtica"]},
+ {"word":"禁忌","reading":"タブー","style":"kata","weight":1,"keys":["タブー","たぶー"],"titles":["未來のイヴ"]},
+ {"word":"福音","reading":"ゴスペル","style":"kata","weight":1,"keys":["ゴスペル","ごすぺる"],"titles":["ROMANCERS' NEO"]},
+ {"word":"私","reading":"モア","style":"kata","weight":1,"keys":["モア","もあ"],"titles":["黄昏の賢者"]},
+ {"word":"私","reading":"モワ","style":"kata","weight":1,"keys":["モワ","もわ"],"titles":["檻の中の花"]},
+ {"word":"私の槍で","reading":"ロンギヌス","style":"kata","weight":1,"keys":["ロンギヌス","ろんぎぬす"],"titles":["青き伯爵の城"]},
+ {"word":"秘石","reading":"いし","style":"hira","weight":1,"keys":["いし","イシ"],"titles":["争いの系譜"]},
+ {"word":"種","reading":"ツブ","style":"kata","weight":1,"keys":["ツブ","つぶ"],"titles":["MASSIVE WONDERS"]},
+ {"word":"穴","reading":"ロット","style":"kata","weight":1,"keys":["ロット","ろっと"],"titles":["青き伯爵の城"]},
+ {"word":"空","reading":"blue","style":"kata","weight":1,"keys":["blue"],"titles":["POP MASTER"]},
+ {"word":"空想","reading":"エガク","style":"kata","weight":1,"keys":["エガク","えがく"],"titles":["Independent Love Song"]},
+ {"word":"空気","reading":"カゼ","style":"kata","weight":1,"keys":["カゼ","かぜ"],"titles":["Open Your Heart"]},
+ {"word":"空虚","reading":"安らぎ","style":"kata","weight":1,"keys":["安らぎ","安ラギ"],"titles":["Justice to Believe"]},
+ {"word":"空谷","reading":"クウコク","style":"kata","weight":1,"keys":["クウコク","くうこく"],"titles":["純潔パラドックス"]},
+ {"word":"竜騎兵","reading":"ドラグーン","style":"kata","weight":1,"keys":["ドラグーン","どらぐーん"],"titles":["星の綺麗な夜"]},
+ {"word":"童話","reading":"メアヒェン","style":"kata","weight":1,"keys":["メアヒェン","めあひぇん"],"titles":["宵闇の唄"]},
+ {"word":"童話","reading":"メルヒェン","style":"kata","weight":1,"keys":["メルヒェン","めるひぇん"],"titles":["光と闇の童話"]},
+ {"word":"笑劇","reading":"ファルス","style":"kata","weight":1,"keys":["ファルス","ふぁるす"],"titles":["鹿鳴館ブギウギ"]},
+ {"word":"笑顔","reading":"かお","style":"hira","weight":1,"keys":["かお","カオ"],"titles":["天使の彫像"]},
+ {"word":"第七の物語","reading":"ズィーベン・メルヒェン","style":"kata","weight":1,"keys":["ズィーベン・メルヒェン","ずぃーべん・めるひぇん"],"titles":["光と闇の童話"]},
+ {"word":"第五の物語","reading":"ロマン","style":"kata","weight":1,"keys":["ロマン","ろまん"],"titles":["星の綺麗な夜"]},
+ {"word":"答え","reading":"真実","style":"kata","weight":1,"keys":["真実"],"titles":["MASSIVE WONDERS"]},
+ {"word":"管理者","reading":"コンチャオフシャー","style":"kata","weight":1,"keys":["コンチャオフシャー","こんちゃおふしゃー"],"titles":["呪われし宝石"]},
+ {"word":"箱舟","reading":"アーク","style":"kata","weight":1,"keys":["アーク","あーく"],"titles":["Ark"]},
+ {"word":"精神","reading":"こころ","style":"hira","weight":4,"keys":["こころ","ココロ"],"titles":["Ark","澪音の世界","Dea x Crisis","Wisdom"]},
+ {"word":"糸遊","reading":"かげろう","style":"hira","weight":1,"keys":["かげろう","カゲロウ"],"titles":["Gothic Lolita Propaganda"]},
+ {"word":"紅の歌姫","reading":"ロベリア","style":"kata","weight":1,"keys":["ロベリア","ろべりあ"],"titles":["沈んだ歌姫"]},
+ {"word":"紅玉","reading":"ルビー","style":"kata","weight":1,"keys":["ルビー","るびー"],"titles":["未來のイヴ"]},
+ {"word":"紋章","reading":"しるし","style":"hira","weight":1,"keys":["しるし","シルシ"],"titles":["雷神の系譜"]},
+ {"word":"紋章","reading":"シルシ","style":"kata","weight":1,"keys":["シルシ","しるし"],"titles":["Sacred Force"]},
+ {"word":"純愛","reading":"あい","style":"hira","weight":1,"keys":["あい","アイ"],"titles":["西洋骨董屋根裏堂"]},
+ {"word":"純粋","reading":"ピュア","style":"kata","weight":1,"keys":["ピュア","ぴゅあ"],"titles":["JUMP!"]},
+ {"word":"素描力","reading":"デッサン","style":"kata","weight":1,"keys":["デッサン","でっさん"],"titles":["天使の彫像"]},
+ {"word":"素数","reading":"かず","style":"hira","weight":1,"keys":["かず","カズ"],"titles":["黄昏の賢者"]},
+ {"word":"紡錘","reading":"つむ","style":"hira","weight":2,"keys":["つむ","ツム"],"titles":["薔薇の塔で眠る姫君","西洋骨董屋根裏堂"]},
+ {"word":"紫煙","reading":"けむり","style":"hira","weight":1,"keys":["けむり","ケムリ"],"titles":["アタシ狂乱ノ時代ヲ歌ウ"]},
+ {"word":"紫色の花","reading":"ヴィオレッド","style":"kata","weight":1,"keys":["ヴィオレッド","ゔぃおれっど"],"titles":["焔"]},
+ {"word":"細工職人","reading":"アフチィエイザー","style":"kata","weight":1,"keys":["アフチィエイザー","あふちぃえいざー"],"titles":["呪われし宝石"]},
+ {"word":"終焉","reading":"フィナーレ","style":"kata","weight":1,"keys":["フィナーレ","ふぃなーれ"],"titles":["ミュステリオン"]},
+ {"word":"終焉","reading":"フィーネ","style":"kata","weight":1,"keys":["フィーネ","ふぃーね"],"titles":["UNCHAIN∞WORLD"]},
+ {"word":"終端の王","reading":"エンディア","style":"kata","weight":1,"keys":["エンディア","えんでぃあ"],"titles":["終端の王と異世界の騎士"]},
+ {"word":"絆","reading":"ヒカリ","style":"kata","weight":1,"keys":["ヒカリ","ひかり"],"titles":["Turn the World"]},
+ {"word":"結末","reading":"ミライ","style":"kata","weight":1,"keys":["ミライ","みらい"],"titles":["Turn the World"]},
+ {"word":"結果","reading":"答え","style":"kata","weight":1,"keys":["答え","答エ"],"titles":["ADRENALIZED"]},
+ {"word":"結葉","reading":"ムスビバ","style":"kata","weight":1,"keys":["ムスビバ","むすびば"],"titles":["純潔パラドックス"]},
+ {"word":"絶唱","reading":"ウタ","style":"kata","weight":1,"keys":["ウタ","うた"],"titles":["Synchrogazer"]},
+ {"word":"絶唱","reading":"愛の旋律","style":"kata","weight":1,"keys":["愛の旋律","愛ノ旋律"],"titles":["FIRE SCREAM"]},
+ {"word":"絹布","reading":"しるく","style":"hira","weight":1,"keys":["しるく","シルク"],"titles":["アタシ狂乱ノ時代ヲ歌ウ"]},
+ {"word":"継母","reading":"おんな","style":"hira","weight":1,"keys":["おんな","オンナ"],"titles":["歓びと哀しみの葡萄酒"]},
+ {"word":"継母","reading":"はは","style":"hira","weight":2,"keys":["はは","ハハ"],"titles":["生と死を別つ境界の古井戸","硝子の棺で眠る姫君"]},
+ {"word":"継母","reading":"メア","style":"kata","weight":1,"keys":["メア","めあ"],"titles":["歓びと哀しみの葡萄酒"]},
+ {"word":"綯","reading":"ツム","style":"kata","weight":1,"keys":["ツム","つむ"],"titles":["Turn the World"]},
+ {"word":"緋い葡萄酒","reading":"ロットバイン","style":"kata","weight":1,"keys":["ロットバイン","ろっとばいん"],"titles":["宵闇の唄"]},
+ {"word":"緋色の風車","reading":"ムーランルージュ","style":"kata","weight":1,"keys":["ムーランルージュ","むーらんるーじゅ"],"titles":["緋色の風車"]},
+ {"word":"罌粟","reading":"どく","style":"hira","weight":1,"keys":["どく","ドク"],"titles":["阿芙蓉寝台"]},
+ {"word":"署名","reading":"サイン","style":"kata","weight":1,"keys":["サイン","さいん"],"titles":["エルの肖像"]},
+ {"word":"美女神","reading":"カーラ","style":"kata","weight":1,"keys":["カーラ","かーら"],"titles":["聖なる詩人の島"]},
+ {"word":"美姫","reading":"ひめ","style":"hira","weight":1,"keys":["ひめ","ヒメ"],"titles":["西洋骨董屋根裏堂"]},
+ {"word":"美学","reading":"フレイバー","style":"kata","weight":1,"keys":["フレイバー","ふれいばー"],"titles":["ambiguous"]},
+ {"word":"美花","reading":"フルール","style":"kata","weight":1,"keys":["フルール","ふるーる"],"titles":["朝と夜の物語"]},
+ {"word":"美食学","reading":"ガストロノミー","style":"kata","weight":2,"keys":["ガストロノミー","がすとろのみー"],"titles":["人生美味礼讃","恋愛分子ガストロノミー"]},
+ {"word":"美食家達","reading":"グルマンディーズ","style":"kata","weight":1,"keys":["グルマンディーズ","ぐるまんでぃーず"],"titles":["人生美味礼讃"]},
+ {"word":"群衆恐怖症","reading":"デモフォビア","style":"kata","weight":1,"keys":["デモフォビア","でもふぉびあ"],"titles":["お毒味LADY"]},
+ {"word":"義妹","reading":"いもうと","style":"hira","weight":1,"keys":["いもうと","イモウト"],"titles":["生と死を別つ境界の古井戸"]},
+ {"word":"羯磨","reading":"カルマ","style":"kata","weight":1,"keys":["カルマ","かるま"],"titles":["葬送フリヰジアン"]},
+ {"word":"羽根","reading":"はな","style":"hira","weight":1,"keys":["はな","ハナ"],"titles":["いつかのゼロから"]},
+ {"word":"羽毛","reading":"はね","style":"hira","weight":1,"keys":["はね","ハネ"],"titles":["生と死を別つ境界の古井戸"]},
+ {"word":"翅根","reading":"つばさ","style":"hira","weight":1,"keys":["つばさ","ツバサ"],"titles":["Lolicate"]},
+ {"word":"翅根","reading":"はね","style":"hira","weight":1,"keys":["はね","ハネ"],"titles":["私の薔薇を喰みなさい"]},
+ {"word":"翼","reading":"ウイング","style":"kata","weight":1,"keys":["ウイング","ういんぐ"],"titles":["この狭い鳥籠の中で"]},
+ {"word":"老婆","reading":"ばばぁ","style":"hira","weight":1,"keys":["ばばぁ","ババァ"],"titles":["奴隷市場"]},
+ {"word":"老婆","reading":"ビエユ","style":"kata","weight":1,"keys":["ビエユ","びえゆ"],"titles":["呪われし宝石"]},
+ {"word":"老爺","reading":"じじぃ","style":"hira","weight":1,"keys":["じじぃ","ジジィ"],"titles":["奴隷市場"]},
+ {"word":"聖戦","reading":"あらそい","style":"hira","weight":1,"keys":["あらそい","アラソイ"],"titles":["石畳の緋き悪魔"]},
+ {"word":"聖書","reading":"バイブル","style":"kata","weight":1,"keys":["バイブル","ばいぶる"],"titles":["星の綺麗な夜"]},
+ {"word":"聖衣","reading":"ろーぶ","style":"hira","weight":1,"keys":["ろーぶ","ローブ"],"titles":["Valkyrja"]},
+ {"word":"聖都","reading":"イリオン","style":"kata","weight":1,"keys":["イリオン","いりおん"],"titles":["死せる英雄達の戦い"]},
+ {"word":"肉体","reading":"からだ","style":"hira","weight":4,"keys":["からだ","カラダ"],"titles":["アタシ狂乱ノ時代ヲ歌ウ","密林ヨリ応答セヨ","薔薇架刑","澪音の世界"]},
+ {"word":"肉体","reading":"にく","style":"hira","weight":1,"keys":["にく","ニク"],"titles":["Sacrifice"]},
+ {"word":"肝臓料理","reading":"レバーカッヒェン","style":"kata","weight":1,"keys":["レバーカッヒェン","ればーかっひぇん"],"titles":["黒き女将の宿"]},
+ {"word":"肢体","reading":"からだ","style":"hira","weight":2,"keys":["からだ","カラダ"],"titles":["緋色の風車","青き伯爵の城"]},
+ {"word":"胎内","reading":"なか","style":"hira","weight":1,"keys":["なか","ナカ"],"titles":["エルの絵本【魔女とラフレンツェ】"]},
+ {"word":"胸","reading":"ココ","style":"kata","weight":1,"keys":["ココ","ここ"],"titles":["Love Trippin'"]},
+ {"word":"胸中","reading":"こころ","style":"hira","weight":1,"keys":["こころ","ココロ"],"titles":["暴夜layla幻談"]},
+ {"word":"能力","reading":"ちから","style":"hira","weight":2,"keys":["ちから","チカラ"],"titles":["LEVEL5 -judgelight-","dual existence"]},
+ {"word":"能力","reading":"チカラ","style":"kata","weight":4,"keys":["チカラ","ちから"],"titles":["final phase","only my railgun","sister's noise"]},
+ {"word":"脚本","reading":"シナリオ","style":"kata","weight":1,"keys":["シナリオ","しなりお"],"titles":["エルの天秤"]},
+ {"word":"腕白","reading":"かりなしろ","style":"hira","weight":1,"keys":["かりなしろ","カリナシロ"],"titles":["聖なる詩人の島"]},
+ {"word":"自分","reading":"オリジナル","style":"kata","weight":1,"keys":["オリジナル","おりじなる"],"titles":["JET PARK"]},
+ {"word":"自分","reading":"コノ","style":"kata","weight":1,"keys":["コノ","この"],"titles":["Violetta"]},
+ {"word":"自分","reading":"今","style":"kata","weight":1,"keys":["今"],"titles":["SECRET AMBITION"]},
+ {"word":"自分的規則","reading":"ルール","style":"kata","weight":1,"keys":["ルール","るーる"],"titles":["MASSIVE WONDERS"]},
+ {"word":"自己","reading":"じぶん","style":"hira","weight":1,"keys":["じぶん","ジブン"],"titles":["禁じられた遊び"]},
+ {"word":"自我","reading":"おまえ","style":"hira","weight":1,"keys":["おまえ","オマエ"],"titles":["ヴァニシング・スターライト(よだかの星)"]},
+ {"word":"自我","reading":"エゴ","style":"kata","weight":3,"keys":["エゴ","えご"],"titles":["この狭い鳥籠の中で","澪音の世界","見えざる腕"]},
+ {"word":"自由な法則","reading":"freedom rule","style":"kata","weight":1,"keys":["freedom rule"],"titles":["Young Alive!"]},
+ {"word":"舞台","reading":"オペラ","style":"kata","weight":1,"keys":["オペラ","おぺら"],"titles":["Pray"]},
+ {"word":"航路","reading":"タビジ","style":"kata","weight":1,"keys":["タビジ","たびじ"],"titles":["BLUE"]},
+ {"word":"花","reading":"フルール","style":"kata","weight":1,"keys":["フルール","ふるーる"],"titles":["檻の中の花"]},
+ {"word":"花代","reading":"どらくま","style":"hira","weight":1,"keys":["どらくま","ドラクマ"],"titles":["死と嘆きの風の都-Ιλιον-"]},
+ {"word":"花代","reading":"ドラクマ","style":"kata","weight":1,"keys":["ドラクマ","どらくま"],"titles":["死と嘆きと風の都"]},
+ {"word":"花弁","reading":"レペタル","style":"kata","weight":1,"keys":["レペタル","れぺたる"],"titles":["檻の中の花"]},
+ {"word":"芸術的","reading":"アーティスティック","style":"kata","weight":1,"keys":["アーティスティック","あーてぃすてぃっく"],"titles":["恋愛分子ガストロノミー"]},
+ {"word":"苟且","reading":"かりそめ","style":"hira","weight":1,"keys":["かりそめ","カリソメ"],"titles":["誰そ彼の月華"]},
+ {"word":"若い肢体","reading":"ジュネスコープ","style":"kata","weight":1,"keys":["ジュネスコープ","じゅねすこーぷ"],"titles":["檻の中の花"]},
+ {"word":"若者","reading":"わかき","style":"hira","weight":1,"keys":["わかき","ワカキ"],"titles":["冥王"]},
+ {"word":"苦","reading":"ニガ","style":"kata","weight":1,"keys":["ニガ","にが"],"titles":["石畳の緋き悪魔"]},
+ {"word":"英雄","reading":"ヒーロー","style":"kata","weight":2,"keys":["ヒーロー","ひーろー"],"titles":["CYBER DEVILS","絶叫哲学"]},
+ {"word":"英霊","reading":"みたま","style":"hira","weight":1,"keys":["みたま","ミタマ"],"titles":["鎮魂頌"]},
+ {"word":"苺","reading":"ストロベリィ","style":"kata","weight":1,"keys":["ストロベリィ","すとろべりぃ"],"titles":["Fraulein Rose"]},
+ {"word":"茉莉花","reading":"ジャスミン","style":"kata","weight":1,"keys":["ジャスミン","じゃすみん"],"titles":["薔薇美と百合寧の不思議なホテル"]},
+ {"word":"茉莉花茶","reading":"ジャスミンティー","style":"kata","weight":1,"keys":["ジャスミンティー","じゃすみんてぃー"],"titles":["Café d'ALIで逢いましょう"]},
+ {"word":"茜空","reading":"そら","style":"hira","weight":1,"keys":["そら","ソラ"],"titles":["死せる者達の物語"]},
+ {"word":"茶","reading":"ティー","style":"kata","weight":1,"keys":["ティー","てぃー"],"titles":["薔薇美と百合寧の不思議なホテル"]},
+ {"word":"華飾衣","reading":"クライト","style":"kata","weight":1,"keys":["クライト","くらいと"],"titles":["青き伯爵の城"]},
+ {"word":"葡萄樹","reading":"ビーニュ","style":"kata","weight":1,"keys":["ビーニュ","びーにゅ"],"titles":["歓びと哀しみの葡萄酒"]},
+ {"word":"葡萄畑","reading":"クリマ","style":"kata","weight":1,"keys":["クリマ","くりま"],"titles":["歓びと哀しみの葡萄酒"]},
+ {"word":"葡萄酒","reading":"ヴァン","style":"kata","weight":1,"keys":["ヴァン","ゔぁん"],"titles":["歓びと哀しみの葡萄酒"]},
+ {"word":"蒼の歌姫","reading":"ジュリエッタ","style":"kata","weight":1,"keys":["ジュリエッタ","じゅりえった"],"titles":["沈んだ歌姫"]},
+ {"word":"蒼穹","reading":"そら","style":"hira","weight":7,"keys":["そら","ソラ"],"titles":["戦争と平和","DEAD OR ALIVE","イグジスト","蒼穹の彼方"]},
+ {"word":"薄布","reading":"ベール","style":"kata","weight":1,"keys":["ベール","べーる"],"titles":["天使の彫像"]},
+ {"word":"薄氷","reading":"うすらい","style":"hira","weight":1,"keys":["うすらい","ウスライ"],"titles":["獄ノ幻"]},
+ {"word":"薄氷色","reading":"アイスブルー","style":"kata","weight":1,"keys":["アイスブルー","あいすぶるー"],"titles":["澪音の世界"]},
+ {"word":"薔薇","reading":"ローズ","style":"kata","weight":1,"keys":["ローズ","ろーず"],"titles":["StarDust"]},
+ {"word":"薔薇の庭園","reading":"オゥゼン・ゴルデン","style":"kata","weight":1,"keys":["オゥゼン・ゴルデン","おぅぜん・ごるでん"],"titles":["光と闇の童話"]},
+ {"word":"薔薇茶","reading":"ローズティ","style":"kata","weight":1,"keys":["ローズティ","ろーずてぃ"],"titles":["Fraulein Rose"]},
+ {"word":"虚偽","reading":"いつわり","style":"hira","weight":1,"keys":["いつわり","イツワリ"],"titles":["Hades:The end"]},
+ {"word":"虚像","reading":"うそ","style":"hira","weight":1,"keys":["うそ","ウソ"],"titles":["恋せよ乙女"]},
+ {"word":"虚空","reading":"そら","style":"hira","weight":1,"keys":["そら","ソラ"],"titles":["エルの絵本【魔女とラフレンツェ】"]},
+ {"word":"虞美人草","reading":"こくりこ","style":"hira","weight":1,"keys":["こくりこ","コクリコ"],"titles":["アタシ狂乱ノ時代ヲ歌ウ"]},
+ {"word":"虹","reading":"ツバサ","style":"kata","weight":1,"keys":["ツバサ","つばさ"],"titles":["Love Trippin'"]},
+ {"word":"蛾","reading":"バグ","style":"kata","weight":1,"keys":["バグ","ばぐ"],"titles":["CYBER DEVILS"]},
+ {"word":"螺旋","reading":"せかい","style":"hira","weight":1,"keys":["せかい","セカイ"],"titles":["sprinter"]},
+ {"word":"螺旋","reading":"ねじ","style":"hira","weight":1,"keys":["ねじ","ネジ"],"titles":["コッペリアの柩"]},
+ {"word":"螺旋","reading":"めろでぃー","style":"hira","weight":1,"keys":["めろでぃー","メロディー"],"titles":["LiNKAGE"]},
+ {"word":"血","reading":"イト","style":"kata","weight":1,"keys":["イト","いと"],"titles":["WILD EYES"]},
+ {"word":"血液嗜好症","reading":"ヘマトフィリア","style":"kata","weight":1,"keys":["ヘマトフィリア","へまとふぃりあ"],"titles":["お毒味LADY"]},
+ {"word":"血脈","reading":"イト","style":"kata","weight":1,"keys":["イト","いと"],"titles":["HOT BLOOD"]},
+ {"word":"血色の風車","reading":"ムーランルージュ","style":"kata","weight":1,"keys":["ムーランルージュ","むーらんるーじゅ"],"titles":["緋色の風車"]},
+ {"word":"血赤色","reading":"ルージュ","style":"kata","weight":1,"keys":["ルージュ","るーじゅ"],"titles":["檻の中の花"]},
+ {"word":"行為","reading":"こと","style":"hira","weight":1,"keys":["こと","コト"],"titles":["快楽のススメ"]},
+ {"word":"行為","reading":"もの","style":"hira","weight":1,"keys":["もの","モノ"],"titles":["快楽のススメ"]},
+ {"word":"街娼","reading":"でみえ","style":"hira","weight":1,"keys":["でみえ","デミエ"],"titles":["死と嘆きの風の都-Ιλιον-"]},
+ {"word":"街娼","reading":"デミエ","style":"kata","weight":1,"keys":["デミエ","でみえ"],"titles":["死と嘆きと風の都"]},
+ {"word":"衝動","reading":"いど","style":"hira","weight":2,"keys":["いど","イド"],"titles":["生と死を別つ境界の古井戸","青き伯爵の城"]},
+ {"word":"衝動","reading":"イド","style":"kata","weight":1,"keys":["イド","いど"],"titles":["この狭い鳥籠の中で"]},
+ {"word":"衣装","reading":"シャツ","style":"kata","weight":1,"keys":["シャツ","しゃつ"],"titles":["StarDust"]},
+ {"word":"衣装","reading":"ドレス","style":"kata","weight":1,"keys":["ドレス","どれす"],"titles":["StarDust"]},
+ {"word":"表情","reading":"かお","style":"hira","weight":1,"keys":["かお","カオ"],"titles":["天使の彫像"]},
+ {"word":"表情","reading":"カオ","style":"kata","weight":1,"keys":["カオ","かお"],"titles":["「好き!」"]},
+ {"word":"装飾","reading":"フィルム","style":"kata","weight":1,"keys":["フィルム","ふぃるむ"],"titles":["Independent Love Song"]},
+ {"word":"補正機能","reading":"フィルター","style":"kata","weight":1,"keys":["フィルター","ふぃるたー"],"titles":["UPSETTER"]},
+ {"word":"襤褸","reading":"もろ","style":"hira","weight":1,"keys":["もろ","モロ"],"titles":["エルの楽園[→ side:E→]"]},
+ {"word":"観客","reading":"きみ","style":"hira","weight":1,"keys":["きみ","キミ"],"titles":["終端の王と異世界の騎士"]},
+ {"word":"解剖学的","reading":"アナトミック","style":"kata","weight":1,"keys":["アナトミック","あなとみっく"],"titles":["未來のイヴ"]},
+ {"word":"言葉","reading":"ことのは","style":"hira","weight":1,"keys":["ことのは","コトノハ"],"titles":["神々が愛した楽園"]},
+ {"word":"言葉","reading":"キューブ","style":"kata","weight":1,"keys":["キューブ","きゅーぶ"],"titles":["Violetta"]},
+ {"word":"言葉遊び","reading":"キレイゴト","style":"kata","weight":1,"keys":["キレイゴト","きれいごと"],"titles":["Bring it on!"]},
+ {"word":"記憶","reading":"メモリー","style":"kata","weight":1,"keys":["メモリー","めもりー"],"titles":["残光のガイア"]},
+ {"word":"証","reading":"パス","style":"kata","weight":1,"keys":["パス","ぱす"],"titles":["UPSETTER"]},
+ {"word":"試練","reading":"愛","style":"kata","weight":1,"keys":["愛"],"titles":["ADRENALIZED"]},
+ {"word":"試練","reading":"気まぐれ","style":"kata","weight":1,"keys":["気まぐれ","気マグレ"],"titles":["STARTING NOW!"]},
+ {"word":"詩人の島","reading":"レスボス","style":"kata","weight":1,"keys":["レスボス","れすぼす"],"titles":["聖なる詩人の島"]},
+ {"word":"詩美","reading":"うたうるわ","style":"hira","weight":1,"keys":["うたうるわ","ウタウルワ"],"titles":["死せる乙女その手には水月"]},
+ {"word":"調和","reading":"アルモニー","style":"kata","weight":1,"keys":["アルモニー","あるもにー"],"titles":["歓びと哀しみの葡萄酒"]},
+ {"word":"調和","reading":"ハーモニー","style":"kata","weight":1,"keys":["ハーモニー","はーもにー"],"titles":["ミュステリオン"]},
+ {"word":"譚詩曲","reading":"バレディア","style":"kata","weight":1,"keys":["バレディア","ばれでぃあ"],"titles":["終端の王と異世界の騎士"]},
+ {"word":"讀罪","reading":"しょくざい","style":"hira","weight":1,"keys":["しょくざい","ショクザイ"],"titles":["彼女が魔女になった理由"]},
+ {"word":"貴女","reading":"あなた","style":"hira","weight":5,"keys":["あなた","アナタ"],"titles":["青嵐血風録","Ark","火刑の魔女","硝子の棺で眠る姫君"]},
+ {"word":"貴婦人","reading":"ダームノーブル","style":"kata","weight":1,"keys":["ダームノーブル","だーむのーぶる"],"titles":["檻の中の花"]},
+ {"word":"貴婦人","reading":"マダム","style":"kata","weight":1,"keys":["マダム","まだむ"],"titles":["西洋骨董屋根裏堂"]},
+ {"word":"貴方","reading":"ムシュー","style":"kata","weight":1,"keys":["ムシュー","むしゅー"],"titles":["檻の中の花"]},
+ {"word":"貴族","reading":"ノーブル","style":"kata","weight":1,"keys":["ノーブル","のーぶる"],"titles":["歓びと哀しみの葡萄酒"]},
+ {"word":"貴柱","reading":"あなた","style":"hira","weight":1,"keys":["あなた","アナタ"],"titles":["冥王"]},
+ {"word":"賃金","reading":"かね","style":"hira","weight":1,"keys":["かね","カネ"],"titles":["星の綺麗な夜"]},
+ {"word":"賢女","reading":"けんじゃ","style":"hira","weight":1,"keys":["けんじゃ","ケンジャ"],"titles":["西洋骨董屋根裏堂"]},
+ {"word":"賢者","reading":"サバン","style":"kata","weight":1,"keys":["サバン","さばん"],"titles":["黄昏の賢者"]},
+ {"word":"贖罪","reading":"エクスピアシオン","style":"kata","weight":1,"keys":["エクスピアシオン","えくすぴあしおん"],"titles":["天使の彫像"]},
+ {"word":"赤","reading":"ルージュ","style":"kata","weight":1,"keys":["ルージュ","るーじゅ"],"titles":["歓びと哀しみの葡萄酒"]},
+ {"word":"赤い城塞","reading":"アラハンブラ","style":"kata","weight":1,"keys":["アラハンブラ","あらはんぶら"],"titles":["侵略する者される者"]},
+ {"word":"赤色金剛石","reading":"ディアマンルージュ","style":"kata","weight":1,"keys":["ディアマンルージュ","でぃあまんるーじゅ"],"titles":["呪われし宝石"]},
+ {"word":"身体","reading":"からだ","style":"hira","weight":37,"keys":["からだ","カラダ"],"titles":["Troubadour","刀と鞘","水月鏡花","オオカミ少女"]},
+ {"word":"転生","reading":"トラップ","style":"kata","weight":1,"keys":["トラップ","とらっぷ"],"titles":["残光のガイア"]},
+ {"word":"輪舞","reading":"リズム","style":"kata","weight":1,"keys":["リズム","りずむ"],"titles":["UNCHAIN∞WORLD"]},
+ {"word":"輪舞","reading":"ロンド","style":"kata","weight":1,"keys":["ロンド","ろんど"],"titles":["暗黒IDOL"]},
+ {"word":"輪舞曲","reading":"ロンド","style":"kata","weight":2,"keys":["ロンド","ろんど"],"titles":["終端の王と異世界の騎士","魔法使いサラバント"]},
+ {"word":"辺境","reading":"フロンティア","style":"kata","weight":1,"keys":["フロンティア","ふろんてぃあ"],"titles":["星の綺麗な夜"]},
+ {"word":"迎暁","reading":"グーテン・モルゲン","style":"kata","weight":1,"keys":["グーテン・モルゲン","ぐーてん・もるげん"],"titles":["光と闇の童話"]},
+ {"word":"迎賓","reading":"グーテン・アーベント","style":"kata","weight":1,"keys":["グーテン・アーベント","ぐーてん・あーべんと"],"titles":["光と闇の童話"]},
+ {"word":"迷宮","reading":"楽園","style":"kata","weight":1,"keys":["楽園"],"titles":["純潔パラドックス"]},
+ {"word":"迷路","reading":"メイズ","style":"kata","weight":1,"keys":["メイズ","めいず"],"titles":["QUEEN(S)GAME"]},
+ {"word":"追想","reading":"ゆめ","style":"hira","weight":1,"keys":["ゆめ","ユメ"],"titles":["辿りつく詩"]},
+ {"word":"追憶","reading":"ゆめ","style":"hira","weight":1,"keys":["ゆめ","ユメ"],"titles":["星屑の革紐"]},
+ {"word":"追走曲","reading":"カノン","style":"kata","weight":2,"keys":["カノン","かのん"],"titles":["エルの絵本【魔女とラフレンツェ】","終端の王と異世界の騎士"]},
+ {"word":"退廃","reading":"でがだんす","style":"hira","weight":1,"keys":["でがだんす","デガダンス"],"titles":["エルの楽園 [→ sideA →]"]},
+ {"word":"退廃","reading":"デカダンス","style":"kata","weight":1,"keys":["デカダンス","でかだんす"],"titles":["エルの肖像"]},
+ {"word":"逆説定理","reading":"パラドックス","style":"kata","weight":1,"keys":["パラドックス","ぱらどっくす"],"titles":["檻の中の箱庭"]},
+ {"word":"通学路","reading":"ミチ","style":"kata","weight":1,"keys":["ミチ","みち"],"titles":["「好き!」"]},
+ {"word":"速度","reading":"スピード","style":"kata","weight":1,"keys":["スピード","すぴーど"],"titles":["ヴァニシング・スターライト(よだかの星)"]},
+ {"word":"造り手達","reading":"リニューオン","style":"kata","weight":1,"keys":["リニューオン","りにゅーおん"],"titles":["歓びと哀しみの葡萄酒"]},
+ {"word":"連鎖移民","reading":"チェーンイミグレーション","style":"kata","weight":1,"keys":["チェーンイミグレーション","ちぇーんいみぐれーしょん"],"titles":["おやすみレニー"]},
+ {"word":"遊戯","reading":"あそび","style":"hira","weight":1,"keys":["あそび","アソビ"],"titles":["MALICE"]},
+ {"word":"遊戯","reading":"イタズラ","style":"kata","weight":1,"keys":["イタズラ","いたずら"],"titles":["Dancing in the velvet moon"]},
+ {"word":"遊戯盤","reading":"ボード","style":"kata","weight":1,"keys":["ボード","ぼーど"],"titles":["エルの天秤"]},
+ {"word":"運命","reading":"かぜ","style":"hira","weight":1,"keys":["かぜ","カゼ"],"titles":["遥か地平線の彼方へ"]},
+ {"word":"運命","reading":"かのじょ","style":"hira","weight":1,"keys":["かのじょ","カノジョ"],"titles":["運命の双子"]},
+ {"word":"運命","reading":"かみ","style":"hira","weight":4,"keys":["かみ","カミ"],"titles":["おやすみレニー","死せる英雄達の戦い","運命の双子"]},
+ {"word":"運命","reading":"さだめ","style":"hira","weight":33,"keys":["さだめ","サダメ"],"titles":["愛と誠","未來のイヴ","阿修羅姫","暁桜"]},
+ {"word":"運命","reading":"とわ","style":"hira","weight":1,"keys":["とわ","トワ"],"titles":["呪われし宝石"]},
+ {"word":"運命","reading":"みら","style":"hira","weight":1,"keys":["みら","ミラ"],"titles":["死と嘆きの風の都-Ιλιον-"]},
+ {"word":"運命","reading":"イマ","style":"kata","weight":1,"keys":["イマ","いま"],"titles":["Pray"]},
+ {"word":"運命","reading":"カルマ","style":"kata","weight":1,"keys":["カルマ","かるま"],"titles":["red moon"]},
+ {"word":"運命","reading":"サダメ","style":"kata","weight":1,"keys":["サダメ","さだめ"],"titles":["Crystal Letter"]},
+ {"word":"運命","reading":"ホシ","style":"kata","weight":1,"keys":["ホシ","ほし"],"titles":["ヒメムラサキ"]},
+ {"word":"運命","reading":"ミラ","style":"kata","weight":6,"keys":["ミラ","みら"],"titles":["人生は入れ子人形","奴隷市場","死せる乙女その手には水月"]},
+ {"word":"運命","reading":"レール","style":"kata","weight":1,"keys":["レール","れーる"],"titles":["TESTAMENT"]},
+ {"word":"過去","reading":"きず","style":"hira","weight":1,"keys":["きず","キズ"],"titles":["Burning Soul"]},
+ {"word":"過去","reading":"イエスタデー","style":"kata","weight":1,"keys":["イエスタデー","いえすたでー"],"titles":["正面突破 We are!"]},
+ {"word":"過去","reading":"ヨル","style":"kata","weight":1,"keys":["ヨル","よる"],"titles":["BRIGHT STREAM"]},
+ {"word":"過去","reading":"幻","style":"kata","weight":1,"keys":["幻"],"titles":["Destiny's Prelude"]},
+ {"word":"道","reading":"Roads","style":"kata","weight":1,"keys":["Roads","roads"],"titles":["ブランブル"]},
+ {"word":"道","reading":"未知","style":"kata","weight":1,"keys":["未知"],"titles":["ADRENALIZED"]},
+ {"word":"道化師","reading":"ピエロ","style":"kata","weight":2,"keys":["ピエロ","ぴえろ"],"titles":["FAKE ANGEL","エルの絵本【笛吹き男とパレード】"]},
+ {"word":"道標","reading":"みちしるべ","style":"hira","weight":5,"keys":["みちしるべ","ミチシルベ"],"titles":["誰ソ彼パピヨン回廊","蒼天","エルの楽園[→ side:E→]","火刑の魔女"]},
+ {"word":"邪神","reading":"やつ","style":"hira","weight":1,"keys":["やつ","ヤツ"],"titles":["雷神の系譜"]},
+ {"word":"都会","reading":"まち","style":"hira","weight":1,"keys":["まち","マチ"],"titles":["Sacrifice"]},
+ {"word":"都合","reading":"つどう","style":"hira","weight":1,"keys":["つどう","ツドウ"],"titles":["おやすみレニー"]},
+ {"word":"酒杯","reading":"さかずき","style":"hira","weight":1,"keys":["さかずき","サカズキ"],"titles":["愛と誠"]},
+ {"word":"野心家","reading":"ゴーゲッター","style":"kata","weight":1,"keys":["ゴーゲッター","ごーげったー"],"titles":["星の綺麗な夜"]},
+ {"word":"野次馬","reading":"理不尽","style":"kata","weight":1,"keys":["理不尽"],"titles":["STARTING NOW!"]},
+ {"word":"金打","reading":"カネウチ","style":"kata","weight":1,"keys":["カネウチ","かねうち"],"titles":["純潔パラドックス"]},
+ {"word":"金管","reading":"ラッパ","style":"kata","weight":1,"keys":["ラッパ","らっぱ"],"titles":["11文字の伝言"]},
+ {"word":"金糸雀","reading":"カナリア","style":"kata","weight":1,"keys":["カナリア","かなりあ"],"titles":["天空のカナリア"]},
+ {"word":"金貨","reading":"コイン","style":"kata","weight":2,"keys":["コイン","こいん"],"titles":["エルの天秤","エルの楽園[→ side:E→]"]},
+ {"word":"鈍色","reading":"にびいろ","style":"hira","weight":2,"keys":["にびいろ","ニビイロ"],"titles":["磔刑の聖女","使徒奏デシ破滅ノ堅琴"]},
+ {"word":"鉤爪","reading":"つめ","style":"hira","weight":1,"keys":["つめ","ツメ"],"titles":["Poisoner"]},
+ {"word":"鉱山","reading":"みね","style":"hira","weight":1,"keys":["みね","ミネ"],"titles":["呪われし宝石"]},
+ {"word":"銀鈴","reading":"ベル","style":"kata","weight":1,"keys":["ベル","べる"],"titles":["エルの絵本【魔女とラフレンツェ】"]},
+ {"word":"銅山","reading":"アカガネ","style":"kata","weight":1,"keys":["アカガネ","あかがね"],"titles":["つがざくら"]},
+ {"word":"鍵穴","reading":"エル","style":"kata","weight":1,"keys":["エル","える"],"titles":["エルの肖像"]},
+ {"word":"鎮魂歌","reading":"レクイエム","style":"kata","weight":1,"keys":["レクイエム","れくいえむ"],"titles":["fortissimo -from insanity affection-"]},
+ {"word":"鎮魂歌","reading":"レクエイエム","style":"kata","weight":1,"keys":["レクエイエム","れくえいえむ"],"titles":["エルの絵本【魔女とラフレンツェ】"]},
+ {"word":"門","reading":"ゲート","style":"kata","weight":3,"keys":["ゲート","げーと"],"titles":["禁じられた遊び","神々が愛した楽園","終端の王と異世界の騎士"]},
+ {"word":"閃光","reading":"ヒカリ","style":"kata","weight":1,"keys":["ヒカリ","ひかり"],"titles":["SUPER GENERATION"]},
+ {"word":"闇","reading":"エレボス","style":"kata","weight":1,"keys":["エレボス","えれぼす"],"titles":["雷神域の英雄"]},
+ {"word":"闇","reading":"テネブレ","style":"kata","weight":1,"keys":["テネブレ","てねぶれ"],"titles":["呪われし宝石"]},
+ {"word":"闇","reading":"テネーブル","style":"kata","weight":1,"keys":["テネーブル","てねーぶる"],"titles":["檻の中の花"]},
+ {"word":"闇","reading":"ヨル","style":"kata","weight":1,"keys":["ヨル","よる"],"titles":["Violetta"]},
+ {"word":"闘志","reading":"プライド","style":"kata","weight":1,"keys":["プライド","ぷらいど"],"titles":["ADRENALIZED"]},
+ {"word":"限界","reading":"終わり","style":"kata","weight":1,"keys":["終わり","終ワリ"],"titles":["Justice to Believe"]},
+ {"word":"陥落","reading":"おと","style":"hira","weight":1,"keys":["おと","オト"],"titles":["侵略する者される者"]},
+ {"word":"陶酔","reading":"ゆめ","style":"hira","weight":2,"keys":["ゆめ","ユメ"],"titles":["終端の王と異世界の騎士","黄昏の賢者"]},
+ {"word":"陽光","reading":"ひかり","style":"hira","weight":2,"keys":["ひかり","ヒカリ"],"titles":["Grand Bouquet","彼女が魔女になった理由"]},
+ {"word":"集合体","reading":"塊","style":"kata","weight":1,"keys":["塊"],"titles":["Get up! Shout!"]},
+ {"word":"雛罌粟","reading":"コクリコ","style":"kata","weight":1,"keys":["コクリコ","こくりこ"],"titles":["阿修羅姫"]},
+ {"word":"難関","reading":"セキュリティ","style":"kata","weight":1,"keys":["セキュリティ","せきゅりてぃ"],"titles":["SUMMER PIRATES"]},
+ {"word":"雪白姫","reading":"シュネービトヒェン","style":"kata","weight":1,"keys":["シュネービトヒェン","しゅねーびとひぇん"],"titles":["硝子の棺で眠る姫君"]},
+ {"word":"雪花石膏","reading":"アラバスター","style":"kata","weight":1,"keys":["アラバスター","あらばすたー"],"titles":["百合の日々は追憶の中に潜み薫る"]},
+ {"word":"零","reading":"ゼロ","style":"kata","weight":1,"keys":["ゼロ","ぜろ"],"titles":["黄昏の賢者"]},
+ {"word":"霊魂","reading":"こころ","style":"hira","weight":1,"keys":["こころ","ココロ"],"titles":["Hades:The end"]},
+ {"word":"霊魂","reading":"たましい","style":"hira","weight":1,"keys":["たましい","タマシイ"],"titles":["六道輪廻サバイバル"]},
+ {"word":"青春","reading":"いま","style":"hira","weight":1,"keys":["いま","イマ"],"titles":["JUST COMMUNICATION"]},
+ {"word":"青空","reading":"ソラ","style":"kata","weight":1,"keys":["ソラ","そら"],"titles":["残光のガイア"]},
+ {"word":"静寂","reading":"しじま","style":"hira","weight":6,"keys":["しじま","シジマ"],"titles":["輝く空の静寂には","エルの天秤","Schwarzer Sarg","至純の残酷"]},
+ {"word":"静寂","reading":"シジマ","style":"kata","weight":1,"keys":["シジマ","しじま"],"titles":["純潔パラドックス"]},
+ {"word":"革紐","reading":"アーネ","style":"kata","weight":1,"keys":["アーネ","あーね"],"titles":["星屑の革紐"]},
+ {"word":"音楽","reading":"メロディ","style":"kata","weight":1,"keys":["メロディ","めろでぃ"],"titles":["「好き!」"]},
+ {"word":"音色","reading":"おと","style":"hira","weight":1,"keys":["おと","オト"],"titles":["in every nothing"]},
+ {"word":"音色","reading":"みらい","style":"hira","weight":1,"keys":["みらい","ミライ"],"titles":["LiNKAGE"]},
+ {"word":"題名","reading":"タイトル","style":"kata","weight":1,"keys":["タイトル","たいとる"],"titles":["エルの肖像"]},
+ {"word":"願い","reading":"フレーズ","style":"kata","weight":1,"keys":["フレーズ","ふれーず"],"titles":["フタリ座流星群"]},
+ {"word":"風","reading":"コエ","style":"kata","weight":1,"keys":["コエ","こえ"],"titles":["innocent starter"]},
+ {"word":"風の都","reading":"イーリオン","style":"kata","weight":2,"keys":["イーリオン","いーりおん"],"titles":["死と嘆きと風の都","雷神域の英雄"]},
+ {"word":"風味","reading":"サヴォール","style":"kata","weight":1,"keys":["サヴォール","さゔぉーる"],"titles":["緋色の風車"]},
+ {"word":"風景画","reading":"ベイザージュ","style":"kata","weight":1,"keys":["ベイザージュ","べいざーじゅ"],"titles":["美しきもの"]},
+ {"word":"風車","reading":"ムーランナヴァン","style":"kata","weight":1,"keys":["ムーランナヴァン","むーらんなゔぁん"],"titles":["朝と夜の物語"]},
+ {"word":"風車小屋","reading":"ムーランルラ","style":"kata","weight":1,"keys":["ムーランルラ","むーらんるら"],"titles":["天使の彫像"]},
+ {"word":"飯食","reading":"おまんまく","style":"hira","weight":1,"keys":["おまんまく","オマンマク"],"titles":["黒き女将の宿"]},
+ {"word":"馬車よ","reading":"トロイカ","style":"kata","weight":1,"keys":["トロイカ","とろいか"],"titles":["人生は入れ子人形"]},
+ {"word":"騎士","reading":"シュバリエ","style":"kata","weight":1,"keys":["シュバリエ","しゅばりえ"],"titles":["見えざる腕"]},
+ {"word":"騎士","reading":"ナイツ","style":"kata","weight":1,"keys":["ナイツ","ないつ"],"titles":["終端の王と異世界の騎士"]},
+ {"word":"騎士","reading":"ローラン","style":"kata","weight":1,"keys":["ローラン","ろーらん"],"titles":["見えざる腕"]},
+ {"word":"骨董品","reading":"メンバー","style":"kata","weight":1,"keys":["メンバー","めんばー"],"titles":["西洋骨董屋根裏堂"]},
+ {"word":"高級遊女","reading":"ヘタイラ","style":"kata","weight":1,"keys":["ヘタイラ","へたいら"],"titles":["死と嘆きと風の都"]},
+ {"word":"魂","reading":"イノチ","style":"kata","weight":2,"keys":["イノチ","いのち"],"titles":["Turn the World","Exterminate"]},
+ {"word":"魂","reading":"エナジー","style":"kata","weight":1,"keys":["エナジー","えなじー"],"titles":["FAKE ANGEL"]},
+ {"word":"魂","reading":"コエ","style":"kata","weight":3,"keys":["コエ","こえ"],"titles":["FIRE SCREAM","パノラマ-panorama-","Crystal Letter"]},
+ {"word":"魂","reading":"ハート","style":"kata","weight":1,"keys":["ハート","はーと"],"titles":["裸々イヴ新世紀"]},
+ {"word":"鱗粉","reading":"ひかり","style":"hira","weight":1,"keys":["ひかり","ヒカリ"],"titles":["誰ソ彼パピヨン回廊"]},
+ {"word":"鳩血紅色","reading":"ビジョンブラッド","style":"kata","weight":1,"keys":["ビジョンブラッド","びじょんぶらっど"],"titles":["百合の日々は追憶の中に潜み薫る"]},
+ {"word":"麦酒","reading":"ビーア","style":"kata","weight":1,"keys":["ビーア","びーあ"],"titles":["黒き女将の宿"]},
+ {"word":"黄道十二宮","reading":"ホトーンゾーイディオーン","style":"kata","weight":1,"keys":["ホトーンゾーイディオーン","ほとーんぞーいでぃおーん"],"titles":["星女神の巫女"]},
+ {"word":"黄金","reading":"コガネ","style":"kata","weight":1,"keys":["コガネ","こがね"],"titles":["Crystal Letter"]},
+ {"word":"黎明","reading":"よあけ","style":"hira","weight":1,"keys":["よあけ","ヨアケ"],"titles":["鹿鳴館ブギウギ"]},
+ {"word":"黒天","reading":"真夜中","style":"kata","weight":1,"keys":["真夜中"],"titles":["ETERNAL BLAZE"]},
+ {"word":"黒影","reading":"かげ","style":"hira","weight":1,"keys":["かげ","カゲ"],"titles":["亡國覚醒カタルシス"]},
+ {"word":"黒犬","reading":"プルー","style":"kata","weight":1,"keys":["プルー","ぷるー"],"titles":["星屑の革紐"]},
+ {"word":"鼓動","reading":"こえ","style":"hira","weight":1,"keys":["こえ","コエ"],"titles":["Resonant fragments"]},
+ {"word":"鼓動","reading":"オト","style":"kata","weight":1,"keys":["オト","おと"],"titles":["Open Your Heart"]},
+ {"word":"鼓動","reading":"リズム","style":"kata","weight":1,"keys":["リズム","りずむ"],"titles":["邂逅のフェタリテート"]},
+ {"word":"鼓動","reading":"リズモス","style":"kata","weight":1,"keys":["リズモス","りずもす"],"titles":["死せる者達の物語"]}
+]}

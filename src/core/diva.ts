@@ -5,7 +5,7 @@ import type { Options, Segment, Token } from "./types";
 import { alignReading, isKanjiChar } from "./kana";
 
 /**
- * 歌姫モード: 読み（さだめ／サダメ）や表記（運命）を、漢字＋カタカナルビにする。
+ * 読ませ歌詞モード（旧・歌姫モード）: 読み（さだめ／サダメ）や表記（運命）を、漢字＋カタカナルビにする。
  * 最長一致。同じ読み・同じ表記に複数の組があれば、シードに従って選ぶ。
  */
 export function convertDiva(
@@ -24,13 +24,14 @@ export function convertDiva(
     pos += n;
   }
   const out: Segment[] = [];
+  const style = opts.yomase ?? "all";
   let i = 0;
   while (i < chars.length) {
     let best: { n: number; pairs: DivaHit; salt: string } | null = null;
     const maxW = Math.min(dict.maxDivaWordLen, chars.length - i);
     for (let n = maxW; n >= 1; n--) {
       const w = chars.slice(i, i + n).join("");
-      const list = dict.lookupDivaWord(w);
+      const list = dict.lookupDivaWord(w, style);
       if (list?.length) {
         best = { n, pairs: list, salt: "dw:" + w };
         break;
@@ -39,7 +40,8 @@ export function convertDiva(
     const maxK = Math.min(dict.maxDivaKeyLen, chars.length - i);
     for (let n = maxK; n >= (best ? best.n + 1 : 1); n--) {
       const w = chars.slice(i, i + n).join("");
-      const list = dict.lookupDivaReading(w);
+      if (/^\s|\s$/.test(w)) continue; // 改行や空白をまたいだ読みは引かない（trim で改行を食うため）
+      const list = dict.lookupDivaReading(w, style);
       if (list?.length) {
         best = { n, pairs: list, salt: "dk:" + normalizeDivaKey(w) };
         break;
@@ -74,7 +76,7 @@ type DivaHit = NonNullable<ReturnType<Dictionary["lookupDivaWord"]>>;
 
 function divaNote(pair: DivaHit[number], all: DivaHit): string {
   const titles = (pair.titles ?? []).map((t) => "「" + t + "」").join("・");
-  const base = titles ? titles + " より" : "歌姫辞書";
+  const base = titles ? titles + " より" : "読ませ辞書";
   const alts = all.filter((p) => p !== pair).map((p) => (p.word === pair.word ? p.reading : p.word + "／" + p.reading));
   return alts.length ? base + "（ほかに " + alts.join("・") + "）" : base;
 }

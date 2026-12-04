@@ -28,7 +28,8 @@ const SAMPLE_FURIGANA = `星漢に煌く辰よ　祷の詠を響かせて
 
 const SAMPLE_DIVA = `運命を信じて、人生の旋律を奏でよう
 未来の記憶は、理想郷の小夜曲
-さだめとメモリーを、いまここに`;
+さだめとメモリーを、いまここに
+永遠の蒼穹へ、星の泡沫が降る`;
 
 const TIER_LABEL: Record<string, string> = {
   joyo: "常用漢字",
@@ -74,6 +75,7 @@ function readOptions(): Options {
     rubyScope: $<HTMLSelectElement>("rubyScope").value as Options["rubyScope"],
     seed: fixed ? seedText : null,
     consistent: $<HTMLInputElement>("consistent").checked,
+    yomase: $<HTMLSelectElement>("yomase").value as Options["yomase"],
   };
 }
 
@@ -97,6 +99,7 @@ function loadPrefs() {
     $<HTMLInputElement>("consistent").checked = !!p.consistent;
     $<HTMLInputElement>(p.task === "furigana" ? "taskFurigana" : "taskObfuscate").checked = true;
     $<HTMLSelectElement>("rubyScope").value = p.rubyScope ?? "all";
+    $<HTMLSelectElement>("yomase").value = p.yomase ?? "all";
     if (typeof p.input === "string") $<HTMLTextAreaElement>("input").value = p.input;
   } catch {
     /* 設定が壊れていたら既定値のまま */
@@ -106,7 +109,7 @@ function loadPrefs() {
 function rebuildDict() {
   if (baseData) dict = new Dictionary(baseData, userEntries);
   $("dictCount").textContent = dict
-    ? `組み込み ${baseData!.entries.length} 語 ／ 歌姫 ${dict.diva.length} 組 ／ 利用者 ${userEntries.length} 語 ／ 異体字 ${Object.keys(baseData!.variants).length} 字`
+    ? `組み込み ${baseData!.entries.length} 語 ／ 読ませ ${dict.diva.length} 組 ／ 利用者 ${userEntries.length} 語 ／ 異体字 ${Object.keys(baseData!.variants).length} 字`
     : "";
 }
 
@@ -157,6 +160,7 @@ function convert() {
   const opts = readOptions();
   document.body.classList.toggle("dark-mode", opts.mode === "dark" && opts.task === "obfuscate");
   document.body.classList.toggle("task-furigana", opts.task === "furigana");
+  document.body.classList.toggle("mode-diva", opts.mode === "diva");
   const text = $<HTMLTextAreaElement>("input").value;
   if (opts.seed !== null && shuffleSalt) opts.seed += "#" + shuffleSalt;
   const tokens = tokenizer.tokenize(text);
@@ -375,7 +379,7 @@ async function boot() {
   }
 
   for (const id of ["input", "seed"]) $(id).addEventListener("input", schedule);
-  for (const id of ["taskObfuscate", "taskFurigana", "modeSpiritual", "modeDark", "modeDiva", "format", "fallback", "rare", "seedFixed", "consistent", "rubyScope"]) {
+  for (const id of ["taskObfuscate", "taskFurigana", "modeSpiritual", "modeDark", "modeDiva", "format", "yomase", "fallback", "rare", "seedFixed", "consistent", "rubyScope"]) {
     $(id).addEventListener("change", convert);
   }
   $("shuffle").onclick = () => {

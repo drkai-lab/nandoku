@@ -69,8 +69,14 @@ class Obfuscator:
             pairs = extra.get("pairs") or pairs
         def only_kana(s: str) -> bool:
             return bool(s) and all(("\u3041" <= c <= "\u3096") or ("\u30a1" <= c <= "\u30f6") or c in "ー・" for c in s)
+        def style_of(p: dict) -> str:
+            if p.get("style") in ("kata", "hira"):
+                return p["style"]
+            rd = p.get("reading") or ""
+            return "hira" if rd and all(("\u3041" <= c <= "\u3096") or c == "ー" for c in rd) else "kata"
         def sort_key(p: dict):
-            return (0 if only_kana(p.get("reading") or "") else 1, -len(p.get("reading") or ""), p.get("reading") or "")
+            return (-int(p.get("weight") or 1), 0 if only_kana(p.get("reading") or "") else 1, -len(p.get("reading") or ""), p.get("reading") or "")
+        self.style_of = style_of
         for p0 in pairs:
             w, rd = p0.get("word") or "", p0.get("reading") or ""
             if not w or not rd:
@@ -79,7 +85,8 @@ class Obfuscator:
             self.max_diva_word = max(self.max_diva_word, len(w))
             for k in [rd, *(p0.get("keys") or [])]:
                 nk = norm_diva(k)
-                if not nk:
+                # 1 字の読みは引かない。ひらがなの当て読みは 3 字以上の読みだけ引く（短い読みは表記側から引く）
+                if len(nk) < 2 or (style_of(p0) == "hira" and len(nk) < 3):
                     continue
                 lst = self.diva_key.setdefault(nk, [])
                 if p0 not in lst:
@@ -102,9 +109,15 @@ class Obfuscator:
                 return e
         return None
 
-    def convert(self, text: str, mode: str = "spiritual", fmt: str = "html", seed: str | None = None) -> str:
+    def _by_style(self, lst, style: str):
+        if not lst or style in ("all", "off"):
+            return lst
+        out = [p for p in lst if self.style_of(p) == style]
+        return out or None
+
+    def convert(self, text: str, mode: str = "spiritual", fmt: str = "html", seed: str | None = None, yomase: str = "all") -> str:
         if mode == "diva":
-            return self.convert_diva(text, fmt, seed)
+            return self.convert_diva(text, fmt, seed, yomase)
         rng = random.Random(int(hashlib.sha256(seed.encode()).hexdigest(), 16)) if seed is not None else random.Random()
         segs: list[tuple[str, str | None]] = []
         for li, line in enumerate(text.split("\n")):
@@ -169,7 +182,7 @@ class Obfuscator:
 
 
 
-    def convert_diva(self, text: str, fmt: str = "html", seed: str | None = None) -> str:
+    def convert_diva(self, text: str, fmt: str = "html", seed: str | None = None, yomase: str = "all") -> str:
         rng = random.Random(int(hashlib.sha256(seed.encode()).hexdigest(), 16) if seed is not None else None)
         segs: list[tuple[str, str | None]] = []
         i = 0
@@ -178,7 +191,7 @@ class Obfuscator:
             word_hit = None
             for L in range(min(self.max_diva_word, n - i), 0, -1):
                 w = text[i:i + L]
-                lst = self.diva_word.get(w)
+                lst = self._by_style(self.diva_word.get(w), yomase)
                 if lst:
                     word_hit = (L, lst, "dw:" + w)
                     break
@@ -188,7 +201,9 @@ class Obfuscator:
                 if L < start_L:
                     break
                 w = text[i:i + L]
-                lst = self.diva_key.get(norm_diva(w))
+                if w[:1].isspace() or w[-1:].isspace():
+                    continue  # 改行や空白をまたいだ読みは引かない（strip で改行を食うため）
+                lst = self._by_style(self.diva_key.get(norm_diva(w)), yomase)
                 if lst:
                     key_hit = (L, lst, "dk:" + norm_diva(w))
                     break
@@ -206,7 +221,7 @@ class Obfuscator:
             i += 1
         return "".join(self.fmt(a, b, fmt) for a, b in segs)
 
-    def furigana(self, text: str, fmt: str = "html", scope: str = "all") -> str:
+    def furigana(self, text: str, fmt: str = "html", scope: str = "all", yomase: str = "all") -> str:
         """難読辞書の最長一致を優先し、なければ Janome、さらに 1 字なら字訓・字音。"""
         rev: dict[str, list[str]] = {}
         max_n = 1
@@ -259,9 +274,10 @@ class Obfuscator:
         ntext = len(text)
         while i < ntext:
             hit = None
-            for n in range(min(self.max_diva_word, ntext - i), 0, -1):
+            for n in range(min(0 if yomase == "off" else self.max_diva_word, ntext - i), 0, -1):
                 w = text[i:i + n]
-                lst = self.diva_word.get(w)
+                lst = self._by_style(self.diva_word.get(w), yomase) if n >= 2 else None
+                lst = [p for p in (lst or []) if int(p.get("weight") or 2) >= 2]
                 if lst:
                     hit = (w, [p["reading"] for p in lst])
                     break

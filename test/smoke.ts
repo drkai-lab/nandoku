@@ -65,20 +65,38 @@ if (!/耀\(かがや\)く/.test(back) && !/耀\([^)]+\)く/.test(back)) {
 console.log("--- furigana ---\n" + seikan + "\n" + kenkon + "\n" + lucky + "\nall " + all + "\nrare " + rare + "\nroundtrip " + ob + " => " + back);
 
 
-const divaOpts: Options = { ...DEFAULT_OPTIONS, mode: "diva", format: "plain", seed: "test", consistent: true };
+const divaOpts: Options = { ...DEFAULT_OPTIONS, mode: "diva", format: "plain", seed: "test", consistent: true, yomase: "kata" };
 const d1 = obfuscate("さだめ", tk, dict, divaOpts).output;
-if (!/^(運命|帆)\(サダメ\)$/.test(d1)) { console.error("読みから歌姫の組にならない: " + d1); fail++; }
+if (!/^.+\(サダメ\)$/.test(d1)) { console.error("読みから読ませの組にならない: " + d1); fail++; }
 const d2 = obfuscate("サダメ", tk, dict, divaOpts).output;
-if (!/^(運命|帆)\(サダメ\)$/.test(d2)) { console.error("カタカナの読みから組にならない: " + d2); fail++; }
+if (!/^.+\(サダメ\)$/.test(d2)) { console.error("カタカナの読みから組にならない: " + d2); fail++; }
 const d3 = obfuscate("運命", tk, dict, divaOpts).output;
-if (!/^運命\((サダメ|レール|イマ|ホシ)\)$/.test(d3)) { console.error("表記にカタカナルビが付かない: " + d3); fail++; }
+if (!/^運命\([\u30a1-\u30fc]+\)$/.test(d3)) { console.error("表記にカタカナルビが付かない: " + d3); fail++; }
 const d4 = obfuscate("運命と人生と旋律", tk, dict, divaOpts).output;
-if (!/運命\((サダメ|レール|イマ|ホシ)\)/.test(d4) || !/人生\((シナリオ|ドラマ|ダンジョン)\)/.test(d4) || !d4.includes("旋律(メロディー)")) {
-  console.error("複数語の歌姫変換が期待と違う: " + d4); fail++;
+if (!/運命\([\u30a1-\u30fc]+\)/.test(d4) || !/人生\([\u30a1-\u30fc]+\)/.test(d4) || !/旋律\(メロ[\u30a1-\u30fc]+\)/.test(d4)) {
+  console.error("複数語の読ませ変換が期待と違う: " + d4); fail++;
 }
-const d5 = furi("運命を超えて");
-if (!d5.includes("運命(サダメ)")) { console.error("ふりがなの逆引きに歌姫辞書が使われない: " + d5); fail++; }
-console.log("--- diva ---\n" + d1 + " / " + d3 + " / " + d4 + " / " + d5);
+const nl = obfuscate("あ\nさだめ", tk, dict, divaOpts).output;
+if (!nl.includes("\n")) { console.error("読ませ変換で改行が消えた: " + JSON.stringify(nl)); fail++; }
+const hiraOpts: Options = { ...divaOpts, yomase: "hira" };
+const h1 = obfuscate("運命と生命と永遠", tk, dict, hiraOpts).output;
+if (!/運命\([\u3041-\u3096ー]+\)/.test(h1) || !/生命\([\u3041-\u3096ー]+\)/.test(h1) || !/永遠\([\u3041-\u3096ー]+\)/.test(h1)) { console.error("ひらがなの当て読みが付かない: " + h1); fail++; }
+if (/\([\u30a1-\u30fc]+\)/.test(h1)) { console.error("ひらがな指定なのにカタカナ読みが混ざった: " + h1); fail++; }
+const h2 = obfuscate("いのちのさだめ", tk, dict, hiraOpts).output;
+if (!/^.+\(いのち\)の.+\(さだめ\)$/.test(h2)) { console.error("ひらがなの読みから当て字にならない: " + h2); fail++; }
+const h3 = obfuscate("ときがすぎる", tk, dict, hiraOpts).output;
+if (h3.includes("(")) { console.error("短いひらがなの読みまで置き換えている: " + h3); fail++; }
+const a1 = obfuscate("運命と旋律", tk, dict, { ...divaOpts, yomase: "all" }).output;
+if (!/運命\(.+\)と旋律\(.+\)/.test(a1)) { console.error("どちらも指定で組にならない: " + a1); fail++; }
+const k1 = furi("蒼穹の運命を超えて", { yomase: "all" });
+if (!k1.includes("蒼穹(そら)") || !/運命\((さだめ|サダメ)\)/.test(k1)) { console.error("ふりがなの逆引きに読ませ辞書が使われない: " + k1); fail++; }
+const k2 = furi("運命を超えて", { yomase: "kata" });
+if (!/運命\([\u30a1-\u30fc]+\)/.test(k2)) { console.error("カタカナ指定で運命の読みがカタカナにならない: " + k2); fail++; }
+const k3 = furi("運命を超えて", { yomase: "off" });
+if (!k3.includes("運命(うんめい)")) { console.error("使わない指定で普通の読みにならない: " + k3); fail++; }
+const k4 = furi("泡沫の天鵞絨と蒼穹");
+if (!k4.includes("泡沫(うたかた)") || !/天鵞絨\((ビロード|びろーど)\)/.test(k4) || !k4.includes("蒼穹(そら)")) { console.error("新しい出典の組がふりがなに使われない: " + k4); fail++; }
+console.log("--- yomase ---\n" + [d1, d3, d4, h1, h2, h3, a1, k1, k2, k3, k4].join("\n"));
 
 console.log(fail ? `失敗 ${fail}` : "すべて通過");
 process.exit(fail ? 1 : 0);

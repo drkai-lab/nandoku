@@ -1,4 +1,4 @@
-import type { CharInfo, CharReading, DictEntry, DictionaryData, DivaPair } from "./types";
+import type { CharInfo, CharReading, DictEntry, DictionaryData, DivaPair, YomaseStyle } from "./types";
 import { normalizeDivaKey } from "./kana";
 
 export class Dictionary {
@@ -53,6 +53,9 @@ export class Dictionary {
         if (n) keys.add(n);
       }
       for (const k of keys) {
+        // 1 字の読みは普通の文を壊すので引かない。ひらがなの当て読みは 3 字以上の読みだけ引く（短い読みは表記側から引く）
+        const kn = [...k].length;
+        if (kn < 2 || (styleOf(p) === "hira" && kn < 3)) continue;
         const kl = this.divaByKey.get(k) ?? [];
         if (!kl.includes(p)) kl.push(p);
         this.divaByKey.set(k, kl);
@@ -63,14 +66,12 @@ export class Dictionary {
     for (const [k, list] of this.divaByKey) this.divaByKey.set(k, sortDiva(list));
   }
 
-  lookupDivaWord(word: string): DivaPair[] | undefined {
-    const list = this.divaByWord.get(word);
-    return list && list.length ? list : undefined;
+  lookupDivaWord(word: string, style: YomaseStyle = "all"): DivaPair[] | undefined {
+    return pickStyle(this.divaByWord.get(word), style);
   }
 
-  lookupDivaReading(s: string): DivaPair[] | undefined {
-    const list = this.divaByKey.get(normalizeDivaKey(s));
-    return list && list.length ? list : undefined;
+  lookupDivaReading(s: string, style: YomaseStyle = "all"): DivaPair[] | undefined {
+    return pickStyle(this.divaByKey.get(normalizeDivaKey(s)), style);
   }
 
   private indexReverse(e: DictEntry, front: boolean) {
@@ -179,9 +180,23 @@ function onlyKana(s: string): boolean {
   return [...s].length > 0 && [...s].every((c) => /[\u3041-\u3096\u30a1-\u30f6ー・]/.test(c));
 }
 
-/** かなの読みを先に、長い読みを先に（運命なら サダメ が先頭になる） */
+export function styleOf(p: DivaPair): "kata" | "hira" {
+  if (p.style) return p.style;
+  return /^[\u3041-\u3096ー]+$/.test(p.reading) ? "hira" : "kata";
+}
+
+function pickStyle(list: DivaPair[] | undefined, style: YomaseStyle): DivaPair[] | undefined {
+  if (!list || !list.length) return undefined;
+  if (style === "all" || style === "off") return list;
+  const out = list.filter((p) => styleOf(p) === style);
+  return out.length ? out : undefined;
+}
+
+/** 出典で見つかった曲数の多い読みを先に、次にかなの読み・長い読みを先に（運命なら さだめ が先頭になる） */
 function sortDiva(list: DivaPair[]): DivaPair[] {
   return list.slice().sort((a, b) => {
+    const wd = (b.weight ?? 1) - (a.weight ?? 1);
+    if (wd) return wd;
     const ka = onlyKana(a.reading) ? 0 : 1;
     const kb = onlyKana(b.reading) ? 0 : 1;
     if (ka !== kb) return ka - kb;

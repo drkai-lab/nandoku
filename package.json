@@ -1,6 +1,6 @@
 {
   "name": "nandoku",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "難読化歌詞ルビジェネレーター",
   "scripts": {
     "test": "tsx test/smoke.ts",

@@ -2,9 +2,12 @@ import { Dictionary } from "./dictionary";
 import { alignReading, hasKanji, isKanjiChar, isKana } from "./kana";
 import type { Options, Segment, Token } from "./types";
 
+/** ふりがな付けで読ませ辞書の読みを使う条件: 公開の出典で見つかった曲数がこれ以上 */
+export const FURIGANA_MIN_WEIGHT = 2;
+
 /**
  * 難読語・当て字・読ませ漢字にひらがなのルビを振る。
- * 優先順位: 歌姫辞書の最長一致 → 難読辞書の最長一致 → 形態素解析の読み → 1 字ごとの字訓・字音。
+ * 優先順位: 読ませ辞書の最長一致 → 難読辞書の最長一致 → 形態素解析の読み → 1 字ごとの字訓・字音。
  */
 export function furiganaTokens(text: string, tokens: Token[], dict: Dictionary, opts: Options): Segment[] {
   const chars = [...text];
@@ -16,16 +19,18 @@ export function furiganaTokens(text: string, tokens: Token[], dict: Dictionary, 
     pos += n;
   }
   const out: Segment[] = [];
+  const style = opts.yomase ?? "all";
   let i = 0;
   while (i < chars.length) {
     let hit: { word: string; keys: string[]; noteBase: string } | null = null;
-    const maxD = Math.min(dict.maxDivaWordLen, chars.length - i);
+    const maxD = style === "off" ? 0 : Math.min(dict.maxDivaWordLen, chars.length - i);
     for (let n = maxD; n >= 1; n--) {
       const word = chars.slice(i, i + n).join("");
-      const list = dict.lookupDivaWord(word);
+      // 1 字の語（星・月…）や、1 曲だけで見つかった読みは、ふつうの文を壊すのでふりがな付けでは使わない
+      const list = n < 2 ? undefined : dict.lookupDivaWord(word, style)?.filter((p) => (p.weight ?? 2) >= FURIGANA_MIN_WEIGHT);
       if (list?.length) {
         const titles = (list[0].titles ?? []).map((x) => "「" + x + "」").join("・");
-        hit = { word, keys: list.map((p) => p.reading), noteBase: titles ? titles + " より" : "歌姫辞書" };
+        hit = { word, keys: list.map((p) => p.reading), noteBase: titles ? titles + " より" : "読ませ辞書" };
         break;
       }
     }

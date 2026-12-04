@@ -17,7 +17,7 @@ export interface DictEntry {
   user?: boolean;
 }
 
-/** 歌姫モードの「表記・カタカナ読ませ」の組。歌詞本文は持たない */
+/** 読ませ歌詞モードの「表記・読ませ読み」の組。歌詞本文は持たない */
 export interface DivaPair {
   word: string;
   /** 表示用の読み（かなはカタカナ） */
@@ -26,7 +26,14 @@ export interface DivaPair {
   keys: string[];
   /** 出典の曲名 */
   titles?: string[];
+  /** kata=カタカナ・外国語の読ませ / hira=ひらがなの当て読み。なければ読みの字種から決める */
+  style?: "kata" | "hira";
+  /** 公開の出典で見つかった曲数（多いほど定番の読み） */
+  weight?: number;
 }
+
+/** 読ませ辞書の使い方。all=どちらも / kata=カタカナ読みだけ / hira=ひらがなの当て読みだけ / off=使わない（ふりがな付けのみ） */
+export type YomaseStyle = "all" | "kata" | "hira" | "off";
 
 export interface CharInfo {
   tier: "joyo" | "jis1" | "jis2" | "jis3" | "jis4" | "unicode" | "ext";
@@ -51,7 +58,7 @@ export interface DictionaryData {
   joyo?: string;
   /** 字訓・字音（ひらがな）。ふりがな付けで使う */
   readings?: Record<string, CharReading>;
-  /** 歌姫（カタカナ読ませ）辞書 */
+  /** 読ませ辞書（カタカナ読み・ひらがなの当て読み） */
   diva?: DivaPair[];
 }
 
@@ -77,6 +84,8 @@ export interface Options {
   seed: string | null;
   /** true なら同じ語は文中で同じ字にそろえる */
   consistent: boolean;
+  /** 読ませ辞書（旧・歌姫辞書）の使い方。省略は all */
+  yomase?: YomaseStyle;
 }
 
 export interface Segment {
