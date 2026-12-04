@@ -11,9 +11,15 @@ def main() -> None:
     ap.add_argument("--format", choices=["html", "markdown", "plain"], default="html")
     ap.add_argument("--seed", help="指定すると毎回同じ結果になる")
     ap.add_argument("--dict", help="dictionary.json の場所")
+    ap.add_argument("--task", choices=["obfuscate", "furigana"], default="obfuscate", help="obfuscate=難読化 / furigana=ふりがな付け")
+    ap.add_argument("--ruby-scope", choices=["all", "nonjoyo"], default="all", help="ふりがなを振る範囲")
     a = ap.parse_args()
     text = a.text if a.text is not None else sys.stdin.read()
-    sys.stdout.write(Obfuscator(a.dict).convert(text, a.mode, a.format, a.seed))
+    ob = Obfuscator(a.dict)
+    if a.task == "furigana":
+        sys.stdout.write(ob.furigana(text, a.format, a.ruby_scope))
+    else:
+        sys.stdout.write(ob.convert(text, a.mode, a.format, a.seed))
     if not text.endswith("\n"):
         sys.stdout.write("\n")
 

@@ -2,6 +2,7 @@ import {
   createTokenizer,
   Dictionary,
   convertTokens,
+  furiganaTokens,
   render,
   parseUserDictionary,
   normalizeKey,
@@ -19,6 +20,10 @@ const SAMPLE = `夜空に輝く星よ　祈りの歌を響かせて
 闇の底で眠る神は　遠い世界の夢を見る
 光と影がめぐる時　命は永遠の空へ還る
 涙の雨が降る夜に　誓いの言葉を捧げよう`;
+
+const SAMPLE_FURIGANA = `星漢に煌く辰よ　祷の詠を響かせて
+溟の底で寐る神祇は　遥い寰の夢を見る
+曦と翳が廻る刹那　命は永劫の穹へ還る`;
 
 const TIER_LABEL: Record<string, string> = {
   joyo: "常用漢字",
@@ -56,10 +61,12 @@ function readOptions(): Options {
   const seedText = $<HTMLInputElement>("seed").value.trim() || "nandoku";
   return {
     ...DEFAULT_OPTIONS,
+    task: ($<HTMLInputElement>("taskFurigana").checked ? "furigana" : "obfuscate"),
     mode: ($<HTMLInputElement>("modeDark").checked ? "dark" : "spiritual"),
     format: $<HTMLSelectElement>("format").value as Options["format"],
     fallback: $<HTMLSelectElement>("fallback").value as Options["fallback"],
     rarity: $<HTMLInputElement>("rare").checked ? "rare" : "any",
+    rubyScope: $<HTMLSelectElement>("rubyScope").value as Options["rubyScope"],
     seed: fixed ? seedText : null,
     consistent: $<HTMLInputElement>("consistent").checked,
   };
@@ -83,6 +90,8 @@ function loadPrefs() {
     $<HTMLInputElement>("seedFixed").checked = !!p.seedFixed;
     $<HTMLInputElement>("seed").value = p.seedText ?? "";
     $<HTMLInputElement>("consistent").checked = !!p.consistent;
+    $<HTMLInputElement>(p.task === "furigana" ? "taskFurigana" : "taskObfuscate").checked = true;
+    $<HTMLSelectElement>("rubyScope").value = p.rubyScope ?? "all";
     if (typeof p.input === "string") $<HTMLTextAreaElement>("input").value = p.input;
   } catch {
     /* 設定が壊れていたら既定値のまま */
@@ -105,6 +114,7 @@ function describe(seg: Segment): string {
     lines.push(tiers.join("、"));
   }
   if (seg.kind === "variant") lines.push("辞書にない語のため異体字に置き換えています");
+  if (seg.kind === "dict" && !seg.source) lines.push("難読辞書の読みを付けています");
   return lines.join("\n");
 }
 
@@ -140,15 +150,22 @@ function renderPreview(segs: Segment[]) {
 function convert() {
   if (!tokenizer || !dict) return;
   const opts = readOptions();
-  document.body.classList.toggle("dark-mode", opts.mode === "dark");
+  document.body.classList.toggle("dark-mode", opts.mode === "dark" && opts.task === "obfuscate");
+  document.body.classList.toggle("task-furigana", opts.task === "furigana");
   const text = $<HTMLTextAreaElement>("input").value;
   if (opts.seed !== null && shuffleSalt) opts.seed += "#" + shuffleSalt;
-  lastSegments = convertTokens(tokenizer.tokenize(text), dict, opts);
+  const tokens = tokenizer.tokenize(text);
+  lastSegments = opts.task === "furigana" ? furiganaTokens(text, tokens, dict, opts) : convertTokens(tokens, dict, opts);
   renderPreview(lastSegments);
   $<HTMLTextAreaElement>("output").value = render(lastSegments, opts.format);
-  const n = lastSegments.filter((s) => s.kind === "dict").length;
-  const v = lastSegments.filter((s) => s.kind === "variant").length;
-  $("stats").textContent = `辞書で置き換え ${n} 語${v ? `、異体字 ${v} 語` : ""}`;
+  const ruby = lastSegments.filter((s) => s.ruby).length;
+  if (opts.task === "furigana") {
+    $("stats").textContent = `ルビを振った ${ruby} 語`;
+  } else {
+    const n = lastSegments.filter((s) => s.kind === "dict").length;
+    const v = lastSegments.filter((s) => s.kind === "variant").length;
+    $("stats").textContent = `辞書で置き換え ${n} 語${v ? `、異体字 ${v} 語` : ""}`;
+  }
   savePrefs();
 }
 
@@ -345,13 +362,16 @@ async function boot() {
   }
 
   for (const id of ["input", "seed"]) $(id).addEventListener("input", schedule);
-  for (const id of ["modeSpiritual", "modeDark", "format", "fallback", "rare", "seedFixed", "consistent"]) $(id).addEventListener("change", convert);
+  for (const id of ["taskObfuscate", "taskFurigana", "modeSpiritual", "modeDark", "format", "fallback", "rare", "seedFixed", "consistent", "rubyScope"]) {
+    $(id).addEventListener("change", convert);
+  }
   $("shuffle").onclick = () => {
     shuffleSalt++;
     convert();
   };
   $("sample").onclick = () => {
-    $<HTMLTextAreaElement>("input").value = SAMPLE;
+    const furigana = $<HTMLInputElement>("taskFurigana").checked;
+    $<HTMLTextAreaElement>("input").value = furigana ? SAMPLE_FURIGANA : SAMPLE;
     convert();
   };
   $("copy").onclick = copyOutput;

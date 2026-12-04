@@ -4,13 +4,14 @@
 「夜空に輝く星よ」と入れると、たとえば「{天漢|よぞら}に{煌|かがや}く{辰|ほし}よ」のように返します。
 
 - 公開版（PWA）: https://nandoku.kai-neko.com
-- Windows ポータブル版: [Releases](https://github.com/drkai-lab/nandoku/releases) の `nandoku-<版>-windows-x64-portable.zip`
+- Windows ポータブル版: [Releases](https://github.com/drkai-lab/nandoku/releases) の `nandoku の Windows ポータブル版 zip`
 
 処理はすべてブラウザの中で完結します。入力した歌詞がサーバーに送られることはありません。
 
 ## できること
 
 - **自動で読みを取る**: kuromoji.js（IPADIC）で形態素解析をして、漢字かな交じりの歌詞からひらがなの読みを取り出し、辞書と照らします。助詞や助動詞はそのまま残し、動詞・形容詞は送り仮名を残して語幹だけを置き換えます（「輝いて」→「{煌|かがや}いて」）。
+- **ふりがな付け**: 難読漢字・当て字・読ませ漢字にひらがなのルビを振ります。難読化の結果を戻すときにも使えます。難読辞書の長い語を優先し（「星漢」→「よぞら」）、そこに無い字は形態素解析、さらに 1 字なら Unihan の字訓・字音を使います。ルビは「すべての漢字」か「常用漢字以外（辞書に載っている語は含める）」から選べます。
 - **二つの世界観**
   - 神話・天体: 穹・寰・靈・曦 のような、澄んだ神秘的な字
   - 冥界・呪術: 魑・蠱・詛・燐 のような、暗くおどろおどろしい字
@@ -98,6 +99,7 @@ cargo build --release --target x86_64-pc-windows-gnu   # Linux から作る場�
 ```bash
 cd python
 uv run nandoku --mode dark --format plain --seed 1 "夜空に輝く星よ"
+uv run nandoku --task furigana --format plain "星漢に煌く辰よ"
 ```
 
 ## 字が表示されないとき

@@ -47,6 +47,8 @@ class Obfuscator:
         for e in (user_entries or []) + data["entries"]:
             self.by_key.setdefault(e["key"], []).append(e)
         self.max_len = max(len(k) for k in self.by_key)
+        self.readings = data.get("readings", {})
+        self.joyo = set(data.get("joyo") or "")
         self.tk = Tokenizer()
 
     def lookup(self, reading: str, surface: str):
@@ -123,3 +125,91 @@ class Obfuscator:
         if fmt == "plain":
             return f"{text}({ruby})"
         return f"<ruby>{html.escape(text)}<rp>(</rp><rt>{html.escape(ruby)}</rt><rp>)</rp></ruby>"
+
+
+    def furigana(self, text: str, fmt: str = "html", scope: str = "all") -> str:
+        """難読辞書の最長一致を優先し、なければ Janome、さらに 1 字なら字訓・字音。"""
+        rev: dict[str, list[str]] = {}
+        max_n = 1
+        for key, lst in self.by_key.items():
+            for e in lst:
+                for w in e.get("spiritual", []) + e.get("dark", []):
+                    if not w:
+                        continue
+                    rev.setdefault(w, [])
+                    if key not in rev[w]:
+                        rev[w].append(key)
+                    max_n = max(max_n, len(w))
+
+        def leading_kana(s: str) -> str:
+            out = []
+            for c in s:
+                if not KANA.match(c):
+                    break
+                out.append(c)
+            return "".join(out)
+
+        def pick(keys: list[str], rest: str) -> str:
+            okuri = leading_kana(rest)
+            if okuri:
+                for n in range(len(okuri), 0, -1):
+                    sfx = okuri[:n]
+                    for k in keys:
+                        if len(k) > n and k.endswith(sfx):
+                            return k[:-n]
+            return keys[0]
+
+        def nonjoyo(word: str) -> bool:
+            return any(has_kanji(c) and c not in self.joyo for c in word)
+
+        segs: list[tuple[str, str | None]] = []
+        # 行ごとに形態素を取り、文字位置と対応させる（TypeScript 版と同じ）
+        tokens: list[tuple[int, str, str | None]] = []
+        pos = 0
+        for li, line in enumerate(text.split("\n")):
+            if li:
+                tokens.append((pos, "\n", None))
+                pos += 1
+            for t in self.tk.tokenize(line):
+                rd = hira(t.reading) if t.reading and t.reading != "*" else None
+                tokens.append((pos, t.surface, rd))
+                pos += len(t.surface)
+        start_at = {i: (surf, rd) for i, surf, rd in tokens}
+
+        i = 0
+        ntext = len(text)
+        while i < ntext:
+            hit = None
+            for n in range(min(max_n, ntext - i), 0, -1):
+                w = text[i:i + n]
+                if w in rev:
+                    hit = (w, rev[w])
+                    break
+            if hit:
+                w, keys = hit
+                ruby = pick(keys, text[i + len(w):])
+                segs.append((w, ruby))  # 辞書の語は常用漢字でも振る
+                i += len(w)
+                continue
+            if i in start_at:
+                surf, rd = start_at[i]
+                if not has_kanji(surf):
+                    segs.append((surf, None))
+                elif rd and (scope == "all" or nonjoyo(surf)):
+                    segs.append((surf, rd))
+                elif not rd:
+                    # 1 字ずつ字訓・字音
+                    for c in surf:
+                        rec = self.readings.get(c) or {}
+                        ruby = (rec.get("kun") or rec.get("on") or [None])[0]
+                        if ruby and (scope == "all" or nonjoyo(c)):
+                            segs.append((c, ruby))
+                        else:
+                            segs.append((c, None))
+                else:
+                    segs.append((surf, None))
+                i += len(surf)
+                continue
+            segs.append((text[i], None))
+            i += 1
+        return "".join(self.fmt(t, r, fmt) for t, r in segs)

@@ -2,6 +2,8 @@ export type Mode = "spiritual" | "dark";
 export type Format = "html" | "markdown" | "plain";
 export type Fallback = "none" | "ruby" | "variant";
 export type Rarity = "any" | "rare";
+export type Task = "obfuscate" | "furigana";
+export type RubyScope = "all" | "nonjoyo";
 
 export interface DictEntry {
   /** ひらがなの読み（動詞・形容詞は終止形） */
@@ -22,6 +24,11 @@ export interface CharInfo {
   ja?: string;
 }
 
+export interface CharReading {
+  kun?: string[];
+  on?: string[];
+}
+
 export interface DictionaryData {
   format: string;
   generated?: string;
@@ -29,6 +36,10 @@ export interface DictionaryData {
   entries: DictEntry[];
   variants: Record<string, string[]>;
   chars: Record<string, CharInfo>;
+  /** 常用漢字を並べた文字列 */
+  joyo?: string;
+  /** 字訓・字音（ひらがな）。ふりがな付けで使う */
+  readings?: Record<string, CharReading>;
 }
 
 /** 形態素解析の結果（読みはひらがな） */
@@ -42,10 +53,13 @@ export interface Token {
 }
 
 export interface Options {
+  task: Task;
   mode: Mode;
   format: Format;
   fallback: Fallback;
   rarity: Rarity;
+  /** ふりがなを振る範囲。all=すべての漢字、nonjoyo=常用漢字以外（難読辞書の語は常に振る） */
+  rubyScope: RubyScope;
   /** null なら毎回ランダム。文字列を入れると同じ入力から同じ結果になる */
   seed: string | null;
   /** true なら同じ語は文中で同じ字にそろえる */
@@ -62,10 +76,12 @@ export interface Segment {
 }
 
 export const DEFAULT_OPTIONS: Options = {
+  task: "obfuscate",
   mode: "spiritual",
   format: "html",
   fallback: "none",
   rarity: "any",
+  rubyScope: "all",
   seed: null,
   consistent: false,
 };

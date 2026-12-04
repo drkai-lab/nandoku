@@ -1,15 +1,22 @@
-import type { CharInfo, DictEntry, DictionaryData } from "./types";
+import type { CharInfo, CharReading, DictEntry, DictionaryData } from "./types";
 
 export class Dictionary {
   private byKey = new Map<string, DictEntry[]>();
+  /** 漢字（列）→ 読み。長い語を優先して引く */
+  private reverse = new Map<string, string[]>();
   readonly variants: Record<string, string[]>;
   readonly chars: Record<string, CharInfo>;
+  readonly readings: Record<string, CharReading>;
+  readonly joyo: Set<string>;
   readonly entries: DictEntry[];
   maxKeyLen = 0;
+  maxRevLen = 0;
 
   constructor(data: DictionaryData, user: DictEntry[] = []) {
     this.variants = data.variants ?? {};
     this.chars = data.chars ?? {};
+    this.readings = data.readings ?? {};
+    this.joyo = new Set(data.joyo ? [...data.joyo] : []);
     const userKeys = new Set(user.map((e) => keyId(e)));
     // 利用者辞書は同じ読み（と同じ表記条件）の組み込み項目を上書きする
     this.entries = [...data.entries.filter((e) => !userKeys.has(keyId(e))), ...user.map((e) => ({ ...e, user: true }))];
@@ -19,6 +26,24 @@ export class Dictionary {
       list.push(e);
       this.byKey.set(e.key, list);
       this.maxKeyLen = Math.max(this.maxKeyLen, e.key.length);
+    }
+    // 逆引きは組み込みのあとに利用者を足し、同じ表記では利用者の読みを前に置く
+    for (const e of data.entries) this.indexReverse(e, false);
+    for (const e of user) this.indexReverse(e, true);
+  }
+
+  private indexReverse(e: DictEntry, front: boolean) {
+    if (!e.key) return;
+    for (const w of [...(e.spiritual ?? []), ...(e.dark ?? [])]) {
+      if (!w) continue;
+      const list = this.reverse.get(w) ?? [];
+      if (front) {
+        if (list[0] !== e.key) this.reverse.set(w, [e.key, ...list.filter((x) => x !== e.key)]);
+      } else if (!list.includes(e.key)) {
+        list.push(e.key);
+        this.reverse.set(w, list);
+      }
+      this.maxRevLen = Math.max(this.maxRevLen, [...w].length);
     }
   }
 
@@ -37,6 +62,30 @@ export class Dictionary {
 
   isRare(word: string): boolean {
     return this.tierOf(word).every((t) => t === "jis3" || t === "jis4" || t === "ext" || t === "unicode");
+  }
+
+  isJoyo(c: string): boolean {
+    return this.joyo.has(c) || this.chars[c]?.tier === "joyo";
+  }
+
+  /** 常用漢字以外を含むか（情報が無い字は常用外とみなす） */
+  hasNonJoyo(word: string): boolean {
+    return [...word].some((c) => this.isJoyo(c) === false);
+  }
+
+  /** 難読辞書の表記に対する読み。複数あればすべて（利用者の読みが先） */
+  lookupReverse(word: string): string[] | undefined {
+    const list = this.reverse.get(word);
+    return list && list.length ? list : undefined;
+  }
+
+  /** 1 字の字訓・字音。訓を先に、なければ音 */
+  charReading(c: string): { ruby: string; note: string } | undefined {
+    const r = this.readings[c];
+    if (!r) return undefined;
+    if (r.kun?.[0]) return { ruby: r.kun[0], note: "Unihan の字訓" };
+    if (r.on?.[0]) return { ruby: r.on[0], note: "Unihan の字音" };
+    return undefined;
   }
 }
 

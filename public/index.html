@@ -17,7 +17,7 @@
 <body>
 <header>
   <h1><span class="mark">難</span>読<small>歌詞ルビジェネレーター</small></h1>
-  <p class="lead">歌詞の言葉を、世界観に合わせた難読漢字・異体字・古字へ置き換えてルビを振ります。処理はすべてこの端末の中で行われ、入力した歌詞はどこにも送られません。</p>
+  <p class="lead">歌詞の言葉を、世界観に合わせた難読漢字・異体字・古字へ置き換えてルビを振るほか、難読語や当て字・読ませ漢字にひらがなを振ることもできます。処理はすべてこの端末の中で行われ、入力した歌詞はどこにも送られません。</p>
 </header>
 
 <main>
@@ -30,6 +30,11 @@
 
     <div class="controls">
       <fieldset class="modes">
+        <legend>作業</legend>
+        <label class="mode sp"><input type="radio" name="task" id="taskObfuscate" checked><span>難読化<em>言葉を難読漢字へ</em></span></label>
+        <label class="mode fg"><input type="radio" name="task" id="taskFurigana"><span>ふりがな付け<em>難読語・当て字に読みを振る</em></span></label>
+      </fieldset>
+      <fieldset class="modes only-obfuscate">
         <legend>世界観</legend>
         <label class="mode sp"><input type="radio" name="mode" id="modeSpiritual" checked><span>神話・天体<em>穹・寰・靈・曦</em></span></label>
         <label class="mode dk"><input type="radio" name="mode" id="modeDark"><span>冥界・呪術<em>魑・蠱・詛・燐</em></span></label>
@@ -41,20 +46,26 @@
           <option value="plain">テキスト（漢字(ふりがな)）</option>
         </select>
       </label>
-      <label>辞書にない漢字
+      <label class="only-furigana">ルビを振る範囲
+        <select id="rubyScope">
+          <option value="all">すべての漢字</option>
+          <option value="nonjoyo">常用漢字以外（難読辞書の語は含める）</option>
+        </select>
+      </label>
+      <label class="only-obfuscate">辞書にない漢字
         <select id="fallback">
           <option value="none">そのまま残す</option>
           <option value="ruby">元の漢字にルビだけ振る</option>
           <option value="variant">旧字・異体字に置き換える</option>
         </select>
       </label>
-      <label class="check"><input type="checkbox" id="rare"> JIS第3・第4水準や拡張漢字を優先</label>
-      <label class="check"><input type="checkbox" id="consistent"> 同じ言葉は同じ字にそろえる</label>
-      <div class="seed">
+      <label class="check only-obfuscate"><input type="checkbox" id="rare"> JIS第3・第4水準や拡張漢字を優先</label>
+      <label class="check only-obfuscate"><input type="checkbox" id="consistent"> 同じ言葉は同じ字にそろえる</label>
+      <div class="seed only-obfuscate">
         <label class="check"><input type="checkbox" id="seedFixed"> 結果を固定する</label>
         <input id="seed" type="text" placeholder="合言葉（例：第一楽章）" aria-label="固定用の合言葉">
       </div>
-      <button id="shuffle" type="button">引き直す</button>
+      <button id="shuffle" type="button" class="only-obfuscate">引き直す</button>
     </div>
     <p id="status" class="status"></p>
   </section>

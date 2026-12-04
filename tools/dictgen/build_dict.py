@@ -190,6 +190,26 @@ def main():
         if "kJapanese" in x: info["ja"] = x["kJapanese"]
         chars[c] = info
 
+    # ふりがな用：常用漢字一覧と、字訓・字音（ひらがな）
+    joyo = "".join(sorted(c for c, x in u.items() if "kJoyoKanji" in x and not is_compat(c)))
+    readings = {}
+    conv_fail = 0
+    for c, x in u.items():
+        if is_compat(c):
+            continue
+        if not (c in used or "kIRG_JSource" in x or "kJis0" in x or "kJIS0213" in x or "kJoyoKanji" in x):
+            continue
+        kun, on = readings_of(x)
+        if not kun and not on:
+            # ローマ字が取れなかった件数だけ数える
+            if x.get("kJapaneseOn") or x.get("kJapaneseKun"):
+                conv_fail += 1
+            continue
+        rec = {}
+        if kun: rec["kun"] = kun
+        if on: rec["on"] = on
+        readings[c] = rec
+
     out = {
         "format": "nandoku-dictionary/1",
         "generated": datetime.date.today().isoformat(),
@@ -197,16 +217,109 @@ def main():
         "entries": entries,
         "variants": variants,
         "chars": chars,
+        "joyo": joyo,
+        "readings": readings,
     }
     p = pathlib.Path(a.out)
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf8")
     tiers = collections.Counter(chars[c]["tier"] for c in chars)
     cand = {c for e in entries for w in e["spiritual"] + e["dark"] for c in w}
-    print(json.dumps({"readings": len(entries), "candidate_chars": len(cand), "variant_bases": len(variants),
-                      "chars_total": len(chars), "tiers": tiers, "size_kb": p.stat().st_size // 1024}, ensure_ascii=False))
+    print(json.dumps({"entries": len(entries), "candidate_chars": len(cand), "variant_bases": len(variants),
+                      "chars_total": len(chars), "joyo": len(joyo), "char_readings": len(readings),
+                      "romaji_fail": conv_fail, "tiers": tiers, "size_kb": p.stat().st_size // 1024}, ensure_ascii=False))
     (ROOT / "data" / "build-warnings.txt").write_text("\n".join(warnings) + "\n", encoding="utf8")
     print(f"警告 {len(warnings)} 件 -> data/build-warnings.txt", file=sys.stderr)
 
+# --- ローマ字（Unihan の kJapaneseOn / kJapaneseKun）→ ひらがな ---
+_MORA = [
+    ("KYA", "きゃ"), ("KYU", "きゅ"), ("KYO", "きょ"),
+    ("GYA", "ぎゃ"), ("GYU", "ぎゅ"), ("GYO", "ぎょ"),
+    ("SHA", "しゃ"), ("SHU", "しゅ"), ("SHO", "しょ"),
+    ("SYA", "しゃ"), ("SYU", "しゅ"), ("SYO", "しょ"),
+    ("JYA", "じゃ"), ("JYU", "じゅ"), ("JYO", "じょ"),
+    ("JA", "じゃ"), ("JU", "じゅ"), ("JO", "じょ"),
+    ("ZYA", "じゃ"), ("ZYU", "じゅ"), ("ZYO", "じょ"),
+    ("CHA", "ちゃ"), ("CHU", "ちゅ"), ("CHO", "ちょ"),
+    ("TYA", "ちゃ"), ("TYU", "ちゅ"), ("TYO", "ちょ"),
+    ("NYA", "にゃ"), ("NYU", "にゅ"), ("NYO", "にょ"),
+    ("HYA", "ひゃ"), ("HYU", "ひゅ"), ("HYO", "ひょ"),
+    ("BYA", "びゃ"), ("BYU", "びゅ"), ("BYO", "びょ"),
+    ("PYA", "ぴゃ"), ("PYU", "ぴゅ"), ("PYO", "ぴょ"),
+    ("MYA", "みゃ"), ("MYU", "みゅ"), ("MYO", "みょ"),
+    ("RYA", "りゃ"), ("RYU", "りゅ"), ("RYO", "りょ"),
+    ("KWA", "くゎ"), ("GWA", "ぐゎ"),
+    ("SHI", "し"), ("CHI", "ち"), ("TSU", "つ"),
+    ("KA", "か"), ("KI", "き"), ("KU", "く"), ("KE", "け"), ("KO", "こ"),
+    ("GA", "が"), ("GI", "ぎ"), ("GU", "ぐ"), ("GE", "げ"), ("GO", "ご"),
+    ("SA", "さ"), ("SI", "し"), ("SU", "す"), ("SE", "せ"), ("SO", "そ"),
+    ("ZA", "ざ"), ("ZI", "じ"), ("JI", "じ"), ("ZU", "ず"), ("ZE", "ぜ"), ("ZO", "ぞ"),
+    ("TA", "た"), ("TI", "ち"), ("TU", "つ"), ("TE", "て"), ("TO", "と"),
+    ("DA", "だ"), ("DI", "ぢ"), ("DU", "づ"), ("DE", "で"), ("DO", "ど"),
+    ("NA", "な"), ("NI", "に"), ("NU", "ぬ"), ("NE", "ね"), ("NO", "の"),
+    ("HA", "は"), ("HI", "ひ"), ("FU", "ふ"), ("HU", "ふ"), ("HE", "へ"), ("HO", "ほ"),
+    ("BA", "ば"), ("BI", "び"), ("BU", "ぶ"), ("BE", "べ"), ("BO", "ぼ"),
+    ("PA", "ぱ"), ("PI", "ぴ"), ("PU", "ぷ"), ("PE", "ぺ"), ("PO", "ぽ"),
+    ("MA", "ま"), ("MI", "み"), ("MU", "む"), ("ME", "め"), ("MO", "も"),
+    ("YA", "や"), ("YU", "ゆ"), ("YO", "よ"),
+    ("RA", "ら"), ("RI", "り"), ("RU", "る"), ("RE", "れ"), ("RO", "ろ"),
+    ("WA", "わ"), ("WI", "ゐ"), ("WE", "ゑ"), ("WO", "を"),
+    ("A", "あ"), ("I", "い"), ("U", "う"), ("E", "え"), ("O", "お"),
+]
+_MORA.sort(key=lambda x: -len(x[0]))
+_SOKUON = set("KSTHPMNCGJDBZR")  # っ になりうる子音（N は「ん」を優先）
+
+def romaji_to_hira(src: str) -> str | None:
+    s = src.strip().upper().replace("-", "").replace("'", "")
+    if not s or not s.isascii() or not s.isalpha():
+        return None
+    out = []
+    i = 0
+    while i < len(s):
+        if s[i] == "N" and (i + 1 == len(s) or s[i + 1] != "Y" and s[i + 1] != "I" and (s[i + 1] not in "AIUEO")):
+            # N のあとが母音・Y でなければ ん（NYA は下で処理）
+            if i + 1 < len(s) and s[i + 1] == "N":
+                out.append("ん"); i += 1
+                continue
+            out.append("ん"); i += 1
+            continue
+        if i + 1 < len(s) and s[i] == s[i + 1] and s[i] in _SOKUON and s[i] != "N":
+            out.append("っ"); i += 1
+            continue
+        hit = None
+        for rom, hira in _MORA:
+            if s.startswith(rom, i):
+                hit = (len(rom), hira); break
+        if not hit:
+            return None
+        out.append(hit[1]); i += hit[0]
+    return "".join(out)
+
+def kata_to_hira(s: str) -> str:
+    return "".join(chr(ord(c) - 0x60) if "\u30a1" <= c <= "\u30f6" else c for c in s)
+
+def uniq(xs):
+    seen, out = set(), []
+    for x in xs:
+        if x and x not in seen:
+            seen.add(x); out.append(x)
+    return out
+
+def readings_of(x: dict) -> tuple[list[str], list[str]]:
+    kun, on = [], []
+    for tok in x.get("kJapanese", "").split():
+        if all("\u3041" <= c <= "\u309f" or c in "ーゝゞ" for c in tok):
+            kun.append(tok)
+        elif all("\u30a1" <= c <= "\u30f6" or c in "ー" for c in tok):
+            on.append(kata_to_hira(tok))
+    for tok in x.get("kJapaneseKun", "").split():
+        h = romaji_to_hira(tok)
+        if h: kun.append(h)
+    for tok in x.get("kJapaneseOn", "").split():
+        h = romaji_to_hira(tok)
+        if h: on.append(h)
+    return uniq(kun), uniq(on)
+
 if __name__ == "__main__":
     main()
+

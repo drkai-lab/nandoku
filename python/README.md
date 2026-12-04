@@ -7,3 +7,10 @@ cd python
 uv run nandoku --mode dark --format plain --seed 1 "夜空に輝く星よ"
 echo "祈りの歌" | uv run nandoku --format markdown
 ```
+
+ふりがな付け:
+
+```bash
+uv run nandoku --task furigana --format plain "星漢に煌く辰よ"
+uv run nandoku --task furigana --ruby-scope nonjoyo --format markdown "東京の曦"
+```
