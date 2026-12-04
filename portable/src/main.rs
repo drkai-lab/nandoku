@@ -8,7 +8,7 @@ use tiny_http::{Header, Response, Server, StatusCode};
 
 static WWW: Dir = include_dir!("$CARGO_MANIFEST_DIR/../www");
 // localStorage（利用者辞書）はポート番号ごとに分かれるので、なるべく同じ番号を使う
-const PORTS: [u16; 5] = [47831, 47832, 47833, 47834, 47835];
+const PORTS: [u16; 5] = [39217, 39218, 39219, 39220, 39221];
 const PING: &str = "/__nandoku_ping";
 
 fn mime(path: &str) -> &'static str {

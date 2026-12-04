@@ -91,7 +91,7 @@ cargo build --release                                  # Windows 上ならこれ
 cargo build --release --target x86_64-pc-windows-gnu   # Linux から作る場合（mingw-w64 が必要）
 ```
 
-できた `nandoku.exe` を起動すると、`http://127.0.0.1:47831/` で配信を始めて、Edge のアプリ画面（なければ既定のブラウザ）で開きます。黒いウィンドウを閉じると終了します。インストールは要りません。
+できた `nandoku.exe` を起動すると、`http://127.0.0.1:39217/` で配信を始めて、Edge のアプリ画面（なければ既定のブラウザ）で開きます。黒いウィンドウを閉じると終了します。インストールは要りません。
 
 ### Python 版
 
