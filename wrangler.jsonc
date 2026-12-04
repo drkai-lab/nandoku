@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "nandoku",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./www"
+  },
+  "routes": [
+    { "pattern": "nandoku.kai-neko.com", "custom_domain": true }
+  ],
+  "observability": { "enabled": false }
+}

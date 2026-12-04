@@ -1,0 +1,9 @@
+node_modules/
+www/
+portable/target/
+release/
+python/.venv/
+__pycache__/
+*.pyc
+.wrangler/
+tools/dictgen/unihan/

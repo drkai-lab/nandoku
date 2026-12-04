@@ -1,0 +1,27 @@
+{
+  "name": "nandoku",
+  "version": "1.0.0",
+  "description": "難読化歌詞ルビジェネレーター",
+  "scripts": {
+    "test": "tsx test/smoke.ts",
+    "dict": "uv run tools/dictgen/build_dict.py",
+    "build": "node scripts/build-web.mjs",
+    "typecheck": "tsc -p .",
+    "deploy": "node scripts/build-web.mjs && wrangler deploy",
+    "portable": "node scripts/build-web.mjs && cd portable && cargo build --release"
+  },
+  "author": "AppWizz",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "kuromoji": "^0.1.2"
+  },
+  "devDependencies": {
+    "@types/kuromoji": "^0.1.3",
+    "@types/node": "^26.6.11",
+    "esbuild": "^0.28.2",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "wrangler": "^4.171.0"
+  }
+}

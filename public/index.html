@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>難読 — 歌詞ルビジェネレーター</title>
+<meta name="description" content="歌詞を、世界観に合った難読漢字・異体字・古字に置き換えてルビを振るツール。ブラウザ内だけで動きます。">
+<meta name="theme-color" content="#0d0b14">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600;900&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1><span class="mark">難</span>読<small>歌詞ルビジェネレーター</small></h1>
+  <p class="lead">歌詞の言葉を、世界観に合わせた難読漢字・異体字・古字へ置き換えてルビを振ります。処理はすべてこの端末の中で行われ、入力した歌詞はどこにも送られません。</p>
+</header>
+
+<main>
+  <section class="panel">
+    <div class="row between">
+      <h2>歌詞</h2>
+      <button id="sample" class="ghost small" type="button">例文を入れる</button>
+    </div>
+    <textarea id="input" rows="7" spellcheck="false" placeholder="ここに歌詞を入力"></textarea>
+
+    <div class="controls">
+      <fieldset class="modes">
+        <legend>世界観</legend>
+        <label class="mode sp"><input type="radio" name="mode" id="modeSpiritual" checked><span>神話・天体<em>穹・寰・靈・曦</em></span></label>
+        <label class="mode dk"><input type="radio" name="mode" id="modeDark"><span>冥界・呪術<em>魑・蠱・詛・燐</em></span></label>
+      </fieldset>
+      <label>出力形式
+        <select id="format">
+          <option value="html">HTML（&lt;ruby&gt;）</option>
+          <option value="markdown">Markdown（{漢字|ふりがな}）</option>
+          <option value="plain">テキスト（漢字(ふりがな)）</option>
+        </select>
+      </label>
+      <label>辞書にない漢字
+        <select id="fallback">
+          <option value="none">そのまま残す</option>
+          <option value="ruby">元の漢字にルビだけ振る</option>
+          <option value="variant">旧字・異体字に置き換える</option>
+        </select>
+      </label>
+      <label class="check"><input type="checkbox" id="rare"> JIS第3・第4水準や拡張漢字を優先</label>
+      <label class="check"><input type="checkbox" id="consistent"> 同じ言葉は同じ字にそろえる</label>
+      <div class="seed">
+        <label class="check"><input type="checkbox" id="seedFixed"> 結果を固定する</label>
+        <input id="seed" type="text" placeholder="合言葉（例：第一楽章）" aria-label="固定用の合言葉">
+      </div>
+      <button id="shuffle" type="button">引き直す</button>
+    </div>
+    <p id="status" class="status"></p>
+  </section>
+
+  <section class="panel">
+    <div class="row between">
+      <h2>仕上がり</h2>
+      <span id="stats" class="muted"></span>
+    </div>
+    <div id="preview" class="preview" aria-live="polite"></div>
+    <p class="hint">字にカーソルを合わせると、元の表記と字の出どころ（JIS水準など）が出ます。字が四角く欠けるときは、HanaMin や BabelStone Han などの拡張漢字フォントを入れると表示できます。</p>
+    <div class="row between">
+      <h3>出力</h3>
+      <button id="copy" type="button">コピー</button>
+    </div>
+    <textarea id="output" rows="6" readonly spellcheck="false"></textarea>
+  </section>
+
+  <section class="panel">
+    <div class="row between">
+      <h2>辞書</h2>
+      <span id="dictCount" class="muted"></span>
+    </div>
+    <details>
+      <summary>組み込み辞書を調べる</summary>
+      <input id="lookup" type="search" placeholder="読み（ひらがな）か意味で検索：ひかり、星、終末…">
+      <div id="lookupResult" class="lookup"></div>
+    </details>
+
+    <h3>自分の辞書</h3>
+    <p class="hint">同じ読みを登録すると、組み込み辞書より優先されます。この端末のブラウザに保存されます。</p>
+    <form id="entryForm" class="entry">
+      <label>読み<input id="eKey" required placeholder="ひかり"></label>
+      <label>元の表記（任意）<input id="eMatch" placeholder="光（同音語の区別用）"></label>
+      <label>神話・天体の候補<input id="eSp" placeholder="曦 暉 曜（空白区切り）"></label>
+      <label>冥界・呪術の候補<input id="eDk" placeholder="燐 熒"></label>
+      <label>メモ<input id="eNote" placeholder="意味や使いどころ"></label>
+      <button type="submit">登録</button>
+    </form>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>読み</th><th>神話・天体</th><th>冥界・呪術</th><th>メモ</th><th></th></tr></thead>
+        <tbody id="userRows"></tbody>
+      </table>
+    </div>
+    <div class="row">
+      <button id="importBtn" type="button" class="ghost">JSON を読み込む</button>
+      <button id="export" type="button" class="ghost">JSON に書き出す</button>
+      <button id="clearUser" type="button" class="ghost danger">すべて消す</button>
+      <input id="importFile" type="file" accept="application/json,.json" hidden>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>© AppWizz ・ MIT License ・ <a href="https://github.com/drkai-lab/nandoku">ソースコード</a></p>
+  <p class="muted">字の情報は Unicode Unihan Database、形態素解析は kuromoji.js（IPADIC）を使っています。</p>
+</footer>
+<div id="toast" class="toast" role="status"></div>
+<script src="app.js" defer></script>
+</body>
+</html>

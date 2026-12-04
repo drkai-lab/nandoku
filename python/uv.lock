@@ -1,0 +1,43 @@
+version = 1
+revision = 5
+requires-python = ">=3.10"
+resolution-markers = [
+    "python_full_version >= '3.11'",
+    "python_full_version < '3.11'",
+]
+
+[[package]]
+name = "janome"
+version = "0.5.0"
+source = { registry = "https://pypi.org/simple" }
+resolution-markers = [
+    "python_full_version < '3.11'",
+]
+sdist = { url = "https://files.pythonhosted.org/packages/08/4e/dc2b1a89a4ffafbf9bf49c8e11f69e28ba8b3ef81d11afe6e9f96caee6cc/Janome-0.5.0.tar.gz", hash = "sha256:ce4a3ed7a4635c2f80139639327d5b1e0381858ad74a3c4a61e8cc83f820400e", size = 18829020, upload-time = "2023-07-01T10:53:09.161Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/73/7d/70f4069f4bbf0fca023e82a1fbbade6f5216365d4fe259fee1950723eca5/Janome-0.5.0-py2.py3-none-any.whl", hash = "sha256:d098670394a77881ce2f6b7d696c0ea5ff74c0c8cf74a8a882159ec82c0e6dc7", size = 19654103, upload-time = "2023-07-01T10:52:58.572Z" },
+]
+
+[[package]]
+name = "janome"
+version = "0.5.2"
+source = { registry = "https://pypi.org/simple" }
+resolution-markers = [
+    "python_full_version >= '3.11'",
+]
+sdist = { url = "https://files.pythonhosted.org/packages/86/59/ef5c4e60aa5452368a19f55c8f3b86ebe675ac60a695194c1ffe322fdbae/janome-0.5.2.tar.gz", hash = "sha256:53ba04aa68f0a35410db418936460ab66764ac5621c655080c5f5a58b99f83ed", size = 19384089, upload-time = "2026-11-10T10:04:37.445Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/b7/12/0866314fafc3e2a9f24ec2093b7a1524ce5df751f5447c9fd83b6650b900/janome-0.5.2-py3-none-any.whl", hash = "sha256:216c78e3f24ae5f25a20a5e3b4386432f4b85b3a4c367fb485dd849b866ce1eb", size = 19650947, upload-time = "2026-11-10T10:04:30.285Z" },
+]
+
+[[package]]
+name = "nandoku"
+version = "1.0.0"
+source = { editable = "." }
+dependencies = [
+    { name = "janome", version = "0.5.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
+    { name = "janome", version = "0.5.2", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11'" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "janome", specifier = ">=0.5" }]

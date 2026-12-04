@@ -1,0 +1,17 @@
+# Windows（thx）で exe を作り、配布 zip を release\ に置く。例: powershell -File scripts\package-portable.ps1
+$ErrorActionPreference = "Stop"
+Set-Location (Split-Path $PSScriptRoot -Parent)
+$ver = node -p "require('./package.json').version"
+npm ci
+node scripts/build-web.mjs
+Push-Location portable; cargo build --release; Pop-Location
+$out = "release\nandoku-$ver-windows-x64-portable"
+if (Test-Path $out) { Remove-Item $out -Recurse -Force }
+New-Item -ItemType Directory $out | Out-Null
+Copy-Item portable\target\release\nandoku.exe, LICENSE, THIRD_PARTY_NOTICES.md $out
+Copy-Item portable\dist-files\* $out
+$zip = "$out.zip"; if (Test-Path $zip) { Remove-Item $zip }
+Compress-Archive -Path $out -DestinationPath $zip
+git archive --format=zip --prefix="nandoku-$ver/" -o "release\nandoku-$ver-src.zip" HEAD
+Get-FileHash release\*.zip -Algorithm SHA256 | ForEach-Object { "$($_.Hash.ToLower())  $(Split-Path $_.Path -Leaf)" } | Set-Content release\SHA256SUMS.txt
+Get-ChildItem release
