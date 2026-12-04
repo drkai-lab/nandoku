@@ -14,7 +14,8 @@ New-Item -ItemType Directory $out | Out-Null
 Copy-Item (Join-Path $td "release\nandoku.exe"), LICENSE, THIRD_PARTY_NOTICES.md $out
 Copy-Item portable\dist-files\* $out
 $zip = "$out.zip"; if (Test-Path $zip) { Remove-Item $zip }
-Compress-Archive -Path $out -DestinationPath $zip
+# Compress-Archive（PowerShell 5.1）は区切りが \ になるので、Windows 標準の tar で zip にする
+Push-Location release; tar.exe -a -c -f (Split-Path $zip -Leaf) (Split-Path $out -Leaf); Pop-Location
 git archive --format=zip --prefix="nandoku-$ver/" -o "release\nandoku-$ver-src.zip" HEAD
 Get-FileHash release\*.zip -Algorithm SHA256 | ForEach-Object { "$($_.Hash.ToLower())  $(Split-Path $_.Path -Leaf)" } | Set-Content release\SHA256SUMS.txt
 Get-ChildItem release
