@@ -2,7 +2,7 @@
 $ErrorActionPreference = "Stop"
 Set-Location (Split-Path $PSScriptRoot -Parent)
 $ver = node -p "require('./package.json').version"
-npm ci
+if (-not (Test-Path node_modules)) { npm ci }
 node scripts/build-web.mjs
 Push-Location portable; cargo build --release; Pop-Location
 $out = "release\nandoku-$ver-windows-x64-portable"
