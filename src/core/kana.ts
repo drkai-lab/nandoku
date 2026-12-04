@@ -2,6 +2,15 @@ export function kataToHira(s: string): string {
   return s.replace(/[\u30a1-\u30f6]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60));
 }
 
+export function hiraToKata(s: string): string {
+  return s.replace(/[\u3041-\u3096]/g, (c) => String.fromCharCode(c.charCodeAt(0) + 0x60));
+}
+
+/** 検索用。カタカナをひらがなにそろえ、ラテン文字は小文字にする */
+export function normalizeDivaKey(s: string): string {
+  return kataToHira(s).trim().toLowerCase();
+}
+
 const KANA = /[\u3041-\u309f\u30a0-\u30ffー]/u;
 export function isKana(c: string): boolean {
   return KANA.test(c);

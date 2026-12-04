@@ -1,4 +1,5 @@
-import type { CharInfo, CharReading, DictEntry, DictionaryData } from "./types";
+import type { CharInfo, CharReading, DictEntry, DictionaryData, DivaPair } from "./types";
+import { normalizeDivaKey } from "./kana";
 
 export class Dictionary {
   private byKey = new Map<string, DictEntry[]>();
@@ -9,8 +10,13 @@ export class Dictionary {
   readonly readings: Record<string, CharReading>;
   readonly joyo: Set<string>;
   readonly entries: DictEntry[];
+  readonly diva: DivaPair[];
   maxKeyLen = 0;
   maxRevLen = 0;
+  maxDivaWordLen = 0;
+  maxDivaKeyLen = 0;
+  private divaByWord = new Map<string, DivaPair[]>();
+  private divaByKey = new Map<string, DivaPair[]>();
 
   constructor(data: DictionaryData, user: DictEntry[] = []) {
     this.variants = data.variants ?? {};
@@ -30,6 +36,41 @@ export class Dictionary {
     // 逆引きは組み込みのあとに利用者を足し、同じ表記では利用者の読みを前に置く
     for (const e of data.entries) this.indexReverse(e, false);
     for (const e of user) this.indexReverse(e, true);
+    this.diva = data.diva ?? [];
+    this.indexDiva(this.diva);
+  }
+
+  private indexDiva(pairs: DivaPair[]) {
+    for (const p of pairs) {
+      if (!p.word || !p.reading) continue;
+      const wl = this.divaByWord.get(p.word) ?? [];
+      wl.push(p);
+      this.divaByWord.set(p.word, wl);
+      this.maxDivaWordLen = Math.max(this.maxDivaWordLen, [...p.word].length);
+      const keys = new Set<string>();
+      for (const k of [p.reading, ...(p.keys ?? [])]) {
+        const n = normalizeDivaKey(k);
+        if (n) keys.add(n);
+      }
+      for (const k of keys) {
+        const kl = this.divaByKey.get(k) ?? [];
+        if (!kl.includes(p)) kl.push(p);
+        this.divaByKey.set(k, kl);
+        this.maxDivaKeyLen = Math.max(this.maxDivaKeyLen, [...k].length);
+      }
+    }
+    for (const [w, list] of this.divaByWord) this.divaByWord.set(w, sortDiva(list));
+    for (const [k, list] of this.divaByKey) this.divaByKey.set(k, sortDiva(list));
+  }
+
+  lookupDivaWord(word: string): DivaPair[] | undefined {
+    const list = this.divaByWord.get(word);
+    return list && list.length ? list : undefined;
+  }
+
+  lookupDivaReading(s: string): DivaPair[] | undefined {
+    const list = this.divaByKey.get(normalizeDivaKey(s));
+    return list && list.length ? list : undefined;
   }
 
   private indexReverse(e: DictEntry, front: boolean) {
@@ -132,4 +173,20 @@ export function normalizeKey(s: string): string {
   return s
     .trim()
     .replace(/[\u30a1-\u30f6]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60));
+}
+
+function onlyKana(s: string): boolean {
+  return [...s].length > 0 && [...s].every((c) => /[\u3041-\u3096\u30a1-\u30f6ー・]/.test(c));
+}
+
+/** かなの読みを先に、長い読みを先に（運命なら サダメ が先頭になる） */
+function sortDiva(list: DivaPair[]): DivaPair[] {
+  return list.slice().sort((a, b) => {
+    const ka = onlyKana(a.reading) ? 0 : 1;
+    const kb = onlyKana(b.reading) ? 0 : 1;
+    if (ka !== kb) return ka - kb;
+    const ld = [...b.reading].length - [...a.reading].length;
+    if (ld) return ld;
+    return a.reading.localeCompare(b.reading, "ja");
+  });
 }

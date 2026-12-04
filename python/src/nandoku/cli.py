@@ -7,7 +7,7 @@ from .engine import Obfuscator
 def main() -> None:
     ap = argparse.ArgumentParser(prog="nandoku", description="歌詞を難読漢字に置き換えてルビを振ります")
     ap.add_argument("text", nargs="?", help="歌詞（省略すると標準入力から読む）")
-    ap.add_argument("--mode", choices=["spiritual", "dark"], default="spiritual", help="spiritual=神話・天体 / dark=冥界・呪術")
+    ap.add_argument("--mode", choices=["spiritual", "dark", "diva"], default="spiritual", help="spiritual=神話・天体 / dark=冥界・呪術 / diva=歌姫（カタカナ読ませ）")
     ap.add_argument("--format", choices=["html", "markdown", "plain"], default="html")
     ap.add_argument("--seed", help="指定すると毎回同じ結果になる")
     ap.add_argument("--dict", help="dictionary.json の場所")

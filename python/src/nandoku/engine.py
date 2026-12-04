@@ -19,6 +19,14 @@ def hira(s: str) -> str:
     return "".join(chr(ord(c) - 0x60) if "\u30a1" <= c <= "\u30f6" else c for c in s)
 
 
+def kata(s: str) -> str:
+    return "".join(chr(ord(c) + 0x60) if "\u3041" <= c <= "\u3096" else c for c in s)
+
+
+def norm_diva(s: str) -> str:
+    return hira(s).strip().casefold()
+
+
 def has_kanji(s: str) -> bool:
     return any(re.match(r"[\u3400-\u9fff\U00020000-\U0003ffff々]", c) for c in s)
 
@@ -50,6 +58,37 @@ class Obfuscator:
         self.readings = data.get("readings", {})
         self.joyo = set(data.get("joyo") or "")
         self.tk = Tokenizer()
+        self.diva_word: dict[str, list[dict]] = {}
+        self.diva_key: dict[str, list[dict]] = {}
+        self.max_diva_word = 1
+        self.max_diva_key = 1
+        diva_path = Path(dict_path or default_dictionary()).with_name("diva.json")
+        pairs = list(data.get("diva") or [])
+        if diva_path.exists():
+            extra = json.loads(diva_path.read_text(encoding="utf8"))
+            pairs = extra.get("pairs") or pairs
+        def only_kana(s: str) -> bool:
+            return bool(s) and all(("\u3041" <= c <= "\u3096") or ("\u30a1" <= c <= "\u30f6") or c in "ー・" for c in s)
+        def sort_key(p: dict):
+            return (0 if only_kana(p.get("reading") or "") else 1, -len(p.get("reading") or ""), p.get("reading") or "")
+        for p0 in pairs:
+            w, rd = p0.get("word") or "", p0.get("reading") or ""
+            if not w or not rd:
+                continue
+            self.diva_word.setdefault(w, []).append(p0)
+            self.max_diva_word = max(self.max_diva_word, len(w))
+            for k in [rd, *(p0.get("keys") or [])]:
+                nk = norm_diva(k)
+                if not nk:
+                    continue
+                lst = self.diva_key.setdefault(nk, [])
+                if p0 not in lst:
+                    lst.append(p0)
+                self.max_diva_key = max(self.max_diva_key, len(nk))
+        for w, lst in self.diva_word.items():
+            lst.sort(key=sort_key)
+        for k, lst in self.diva_key.items():
+            lst.sort(key=sort_key)
 
     def lookup(self, reading: str, surface: str):
         lst = self.by_key.get(reading)
@@ -64,6 +103,8 @@ class Obfuscator:
         return None
 
     def convert(self, text: str, mode: str = "spiritual", fmt: str = "html", seed: str | None = None) -> str:
+        if mode == "diva":
+            return self.convert_diva(text, fmt, seed)
         rng = random.Random(int(hashlib.sha256(seed.encode()).hexdigest(), 16)) if seed is not None else random.Random()
         segs: list[tuple[str, str | None]] = []
         for li, line in enumerate(text.split("\n")):
@@ -127,6 +168,44 @@ class Obfuscator:
         return f"<ruby>{html.escape(text)}<rp>(</rp><rt>{html.escape(ruby)}</rt><rp>)</rp></ruby>"
 
 
+
+    def convert_diva(self, text: str, fmt: str = "html", seed: str | None = None) -> str:
+        rng = random.Random(int(hashlib.sha256(seed.encode()).hexdigest(), 16) if seed is not None else None)
+        segs: list[tuple[str, str | None]] = []
+        i = 0
+        n = len(text)
+        while i < n:
+            word_hit = None
+            for L in range(min(self.max_diva_word, n - i), 0, -1):
+                w = text[i:i + L]
+                lst = self.diva_word.get(w)
+                if lst:
+                    word_hit = (L, lst, "dw:" + w)
+                    break
+            key_hit = None
+            start_L = (word_hit[0] + 1) if word_hit else 1
+            for L in range(min(self.max_diva_key, n - i), start_L - 1, -1):
+                if L < start_L:
+                    break
+                w = text[i:i + L]
+                lst = self.diva_key.get(norm_diva(w))
+                if lst:
+                    key_hit = (L, lst, "dk:" + norm_diva(w))
+                    break
+            hit = key_hit if (key_hit and (not word_hit or key_hit[0] > word_hit[0])) else word_hit
+            if hit:
+                L, lst, salt = hit
+                if seed is not None:
+                    pair = lst[int(hashlib.sha256((seed + "\0" + salt).encode()).hexdigest(), 16) % len(lst)]
+                else:
+                    pair = rng.choice(lst)
+                segs.append((pair["word"], pair["reading"]))
+                i += L
+                continue
+            segs.append((text[i], None))
+            i += 1
+        return "".join(self.fmt(a, b, fmt) for a, b in segs)
+
     def furigana(self, text: str, fmt: str = "html", scope: str = "all") -> str:
         """難読辞書の最長一致を優先し、なければ Janome、さらに 1 字なら字訓・字音。"""
         rev: dict[str, list[str]] = {}
@@ -180,11 +259,18 @@ class Obfuscator:
         ntext = len(text)
         while i < ntext:
             hit = None
-            for n in range(min(max_n, ntext - i), 0, -1):
+            for n in range(min(self.max_diva_word, ntext - i), 0, -1):
                 w = text[i:i + n]
-                if w in rev:
-                    hit = (w, rev[w])
+                lst = self.diva_word.get(w)
+                if lst:
+                    hit = (w, [p["reading"] for p in lst])
                     break
+            if not hit:
+                for n in range(min(max_n, ntext - i), 0, -1):
+                    w = text[i:i + n]
+                    if w in rev:
+                        hit = (w, rev[w])
+                        break
             if hit:
                 w, keys = hit
                 ruby = pick(keys, text[i + len(w):])

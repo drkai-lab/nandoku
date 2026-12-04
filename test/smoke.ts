@@ -3,6 +3,8 @@ import { fileURLToPath } from "node:url";
 import { createTokenizer, Dictionary, obfuscate, DEFAULT_OPTIONS, type Options } from "../src/core";
 
 const data = JSON.parse(readFileSync(new URL("../public/data/dictionary.json", import.meta.url), "utf8"));
+const diva = JSON.parse(readFileSync(new URL("../public/data/diva.json", import.meta.url), "utf8"));
+data.diva = diva.pairs;
 const dict = new Dictionary(data);
 const tk = await createTokenizer(fileURLToPath(new URL("../node_modules/kuromoji/dict/", import.meta.url)) + "/");
 const text = "夜空に輝く星よ、祈りの歌を響かせて\n闇の中で神は眠る。美しい世界の終わりに、光は消えていった\nひかりとやみのうた";
@@ -61,6 +63,22 @@ if (!/耀\(かがや\)く/.test(back) && !/耀\([^)]+\)く/.test(back)) {
   console.error("送り仮名付きの難読字の読みが期待と違う: " + back); fail++;
 }
 console.log("--- furigana ---\n" + seikan + "\n" + kenkon + "\n" + lucky + "\nall " + all + "\nrare " + rare + "\nroundtrip " + ob + " => " + back);
+
+
+const divaOpts: Options = { ...DEFAULT_OPTIONS, mode: "diva", format: "plain", seed: "test", consistent: true };
+const d1 = obfuscate("さだめ", tk, dict, divaOpts).output;
+if (!/^(運命|帆)\(サダメ\)$/.test(d1)) { console.error("読みから歌姫の組にならない: " + d1); fail++; }
+const d2 = obfuscate("サダメ", tk, dict, divaOpts).output;
+if (!/^(運命|帆)\(サダメ\)$/.test(d2)) { console.error("カタカナの読みから組にならない: " + d2); fail++; }
+const d3 = obfuscate("運命", tk, dict, divaOpts).output;
+if (!/^運命\((サダメ|レール|イマ|ホシ)\)$/.test(d3)) { console.error("表記にカタカナルビが付かない: " + d3); fail++; }
+const d4 = obfuscate("運命と人生と旋律", tk, dict, divaOpts).output;
+if (!/運命\((サダメ|レール|イマ|ホシ)\)/.test(d4) || !/人生\((シナリオ|ドラマ|ダンジョン)\)/.test(d4) || !d4.includes("旋律(メロディー)")) {
+  console.error("複数語の歌姫変換が期待と違う: " + d4); fail++;
+}
+const d5 = furi("運命を超えて");
+if (!d5.includes("運命(サダメ)")) { console.error("ふりがなの逆引きに歌姫辞書が使われない: " + d5); fail++; }
+console.log("--- diva ---\n" + d1 + " / " + d3 + " / " + d4 + " / " + d5);
 
 console.log(fail ? `失敗 ${fail}` : "すべて通過");
 process.exit(fail ? 1 : 0);

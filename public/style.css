@@ -7,6 +7,7 @@
   --gold: #d8b46a;
   --sp: #8fb8ff;
   --dk: #c0506a;
+  --dv: #e0a0c8;
   --serif: "Noto Serif JP", "Noto Serif CJK JP", "Source Han Serif JP", "Yu Mincho", "YuMincho", "Hiragino Mincho ProN",
     "IPAmjMincho", "HanaMinA", "HanaMinB", "BabelStone Han", "SimSun-ExtB", "MingLiU-ExtB", "Noto Serif TC", serif;
 }
@@ -66,6 +67,7 @@ button.danger { border-color: #6b2b3a; }
 .mode em { display: block; font-style: normal; font-size: .85rem; color: var(--muted); letter-spacing: .3em; }
 .mode.sp input:checked + span { border-color: var(--sp); box-shadow: 0 0 24px #8fb8ff33 inset; color: #d7e6ff; }
 .mode.dk input:checked + span { border-color: var(--dk); box-shadow: 0 0 24px #c0506a33 inset; color: #ffd6df; }
+.mode.dv input:checked + span { border-color: var(--dv); box-shadow: 0 0 24px #e0a0c833 inset; color: #ffd6ee; }
 .mode.fg input:checked + span { border-color: var(--gold); box-shadow: 0 0 24px #d8b46a33 inset; color: #ffe9b8; }
 body.task-furigana .only-obfuscate { display: none !important; }
 body:not(.task-furigana) .only-furigana { display: none !important; }

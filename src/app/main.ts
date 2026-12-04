@@ -2,6 +2,7 @@ import {
   createTokenizer,
   Dictionary,
   convertTokens,
+  convertDiva,
   furiganaTokens,
   render,
   parseUserDictionary,
@@ -24,6 +25,10 @@ const SAMPLE = `夜空に輝く星よ　祈りの歌を響かせて
 const SAMPLE_FURIGANA = `星漢に煌く辰よ　祷の詠を響かせて
 溟の底で寐る神祇は　遥い寰の夢を見る
 曦と翳が廻る刹那　命は永劫の穹へ還る`;
+
+const SAMPLE_DIVA = `運命を信じて、人生の旋律を奏でよう
+未来の記憶は、理想郷の小夜曲
+さだめとメモリーを、いまここに`;
 
 const TIER_LABEL: Record<string, string> = {
   joyo: "常用漢字",
@@ -62,7 +67,7 @@ function readOptions(): Options {
   return {
     ...DEFAULT_OPTIONS,
     task: ($<HTMLInputElement>("taskFurigana").checked ? "furigana" : "obfuscate"),
-    mode: ($<HTMLInputElement>("modeDark").checked ? "dark" : "spiritual"),
+    mode: ($<HTMLInputElement>("modeDiva").checked ? "diva" : $<HTMLInputElement>("modeDark").checked ? "dark" : "spiritual"),
     format: $<HTMLSelectElement>("format").value as Options["format"],
     fallback: $<HTMLSelectElement>("fallback").value as Options["fallback"],
     rarity: $<HTMLInputElement>("rare").checked ? "rare" : "any",
@@ -83,7 +88,7 @@ function loadPrefs() {
   try {
     const p = JSON.parse(localStorage.getItem(LS_PREFS) || "null");
     if (!p) return;
-    $<HTMLInputElement>(p.mode === "dark" ? "modeDark" : "modeSpiritual").checked = true;
+    $<HTMLInputElement>(p.mode === "diva" ? "modeDiva" : p.mode === "dark" ? "modeDark" : "modeSpiritual").checked = true;
     $<HTMLSelectElement>("format").value = p.format ?? "html";
     $<HTMLSelectElement>("fallback").value = p.fallback ?? "none";
     $<HTMLInputElement>("rare").checked = p.rarity === "rare";
@@ -101,7 +106,7 @@ function loadPrefs() {
 function rebuildDict() {
   if (baseData) dict = new Dictionary(baseData, userEntries);
   $("dictCount").textContent = dict
-    ? `組み込み ${baseData!.entries.length} 語 ／ 利用者 ${userEntries.length} 語 ／ 異体字 ${Object.keys(baseData!.variants).length} 字`
+    ? `組み込み ${baseData!.entries.length} 語 ／ 歌姫 ${dict.diva.length} 組 ／ 利用者 ${userEntries.length} 語 ／ 異体字 ${Object.keys(baseData!.variants).length} 字`
     : "";
 }
 
@@ -155,7 +160,10 @@ function convert() {
   const text = $<HTMLTextAreaElement>("input").value;
   if (opts.seed !== null && shuffleSalt) opts.seed += "#" + shuffleSalt;
   const tokens = tokenizer.tokenize(text);
-  lastSegments = opts.task === "furigana" ? furiganaTokens(text, tokens, dict, opts) : convertTokens(tokens, dict, opts);
+  lastSegments =
+    opts.task === "furigana" ? furiganaTokens(text, tokens, dict, opts)
+    : opts.mode === "diva" ? convertDiva(text, tokens, dict, opts)
+    : convertTokens(tokens, dict, opts);
   renderPreview(lastSegments);
   $<HTMLTextAreaElement>("output").value = render(lastSegments, opts.format);
   const ruby = lastSegments.filter((s) => s.ruby).length;
@@ -349,7 +357,12 @@ async function boot() {
   const status = $("status");
   try {
     status.textContent = "辞書を読み込んでいます…（初回は 20MB ほど取得します）";
-    const [data, tk] = await Promise.all([fetch("data/dictionary.json").then((r) => r.json()), createTokenizer("dict/")]);
+    const [data, tk, diva] = await Promise.all([
+      fetch("data/dictionary.json").then((r) => r.json()),
+      createTokenizer("dict/"),
+      fetch("data/diva.json").then((r) => (r.ok ? r.json() : { pairs: [] })),
+    ]);
+    data.diva = diva.pairs ?? [];
     baseData = data;
     tokenizer = tk;
     rebuildDict();
@@ -362,7 +375,7 @@ async function boot() {
   }
 
   for (const id of ["input", "seed"]) $(id).addEventListener("input", schedule);
-  for (const id of ["taskObfuscate", "taskFurigana", "modeSpiritual", "modeDark", "format", "fallback", "rare", "seedFixed", "consistent", "rubyScope"]) {
+  for (const id of ["taskObfuscate", "taskFurigana", "modeSpiritual", "modeDark", "modeDiva", "format", "fallback", "rare", "seedFixed", "consistent", "rubyScope"]) {
     $(id).addEventListener("change", convert);
   }
   $("shuffle").onclick = () => {
@@ -371,7 +384,8 @@ async function boot() {
   };
   $("sample").onclick = () => {
     const furigana = $<HTMLInputElement>("taskFurigana").checked;
-    $<HTMLTextAreaElement>("input").value = furigana ? SAMPLE_FURIGANA : SAMPLE;
+    const diva = $<HTMLInputElement>("modeDiva").checked;
+    $<HTMLTextAreaElement>("input").value = furigana ? SAMPLE_FURIGANA : diva ? SAMPLE_DIVA : SAMPLE;
     convert();
   };
   $("copy").onclick = copyOutput;

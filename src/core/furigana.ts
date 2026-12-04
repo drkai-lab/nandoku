@@ -4,7 +4,7 @@ import type { Options, Segment, Token } from "./types";
 
 /**
  * 難読語・当て字・読ませ漢字にひらがなのルビを振る。
- * 優先順位: 難読辞書の最長一致 → 形態素解析の読み → 1 字ごとの字訓・字音。
+ * 優先順位: 歌姫辞書の最長一致 → 難読辞書の最長一致 → 形態素解析の読み → 1 字ごとの字訓・字音。
  */
 export function furiganaTokens(text: string, tokens: Token[], dict: Dictionary, opts: Options): Segment[] {
   const chars = [...text];
@@ -18,14 +18,26 @@ export function furiganaTokens(text: string, tokens: Token[], dict: Dictionary, 
   const out: Segment[] = [];
   let i = 0;
   while (i < chars.length) {
-    let hit: { word: string; keys: string[] } | null = null;
-    const max = Math.min(dict.maxRevLen, chars.length - i);
-    for (let n = max; n >= 1; n--) {
+    let hit: { word: string; keys: string[]; noteBase: string } | null = null;
+    const maxD = Math.min(dict.maxDivaWordLen, chars.length - i);
+    for (let n = maxD; n >= 1; n--) {
       const word = chars.slice(i, i + n).join("");
-      const list = dict.lookupReverse(word);
+      const list = dict.lookupDivaWord(word);
       if (list?.length) {
-        hit = { word, keys: list };
+        const titles = (list[0].titles ?? []).map((x) => "「" + x + "」").join("・");
+        hit = { word, keys: list.map((p) => p.reading), noteBase: titles ? titles + " より" : "歌姫辞書" };
         break;
+      }
+    }
+    if (!hit) {
+      const max = Math.min(dict.maxRevLen, chars.length - i);
+      for (let n = max; n >= 1; n--) {
+        const word = chars.slice(i, i + n).join("");
+        const list = dict.lookupReverse(word);
+        if (list?.length) {
+          hit = { word, keys: list, noteBase: "難読辞書の読み" };
+          break;
+        }
       }
     }
     if (hit) {
@@ -33,8 +45,8 @@ export function furiganaTokens(text: string, tokens: Token[], dict: Dictionary, 
       const picked = pickReading(hit.keys, rest);
       if (shouldRuby(hit.word, opts, dict, true)) {
         const note = hit.keys.length > 1 && hit.keys.some((k) => k !== picked.ruby && k !== picked.ruby + leadingKana(rest))
-          ? "難読辞書の読み（ほかに " + hit.keys.filter((k) => k !== picked.ruby).join("・") + "）"
-          : "難読辞書の読み";
+          ? hit.noteBase + "（ほかに " + hit.keys.filter((k) => k !== picked.ruby).join("・") + "）"
+          : hit.noteBase;
         out.push({ text: hit.word, ruby: picked.ruby, kind: "dict", note });
       } else {
         out.push({ text: hit.word, kind: "plain" });

@@ -1,0 +1,2412 @@
+{
+  "format": "nandoku-diva/1",
+  "source": "公開の歌詞当て字単語帳から、語と読みと曲名だけを収録（歌詞本文は含まない）。主出典: https://mind.kittttttan.info/7/glossary/7words および https://mind.kittttttan.info/7/glossary/words",
+  "pairs": [
+    {
+      "word": "ご主人様",
+      "reading": "アルジ",
+      "keys": [
+        "アルジ",
+        "あるじ"
+      ],
+      "titles": [
+        "Bring it on!"
+      ]
+    },
+    {
+      "word": "不協和音",
+      "reading": "迷い",
+      "keys": [
+        "迷い",
+        "迷イ"
+      ],
+      "titles": [
+        "Vitalization"
+      ]
+    },
+    {
+      "word": "世界",
+      "reading": "ソラ",
+      "keys": [
+        "ソラ",
+        "そら"
+      ],
+      "titles": [
+        "Love Trippin'"
+      ]
+    },
+    {
+      "word": "交響曲",
+      "reading": "symphony",
+      "keys": [
+        "symphony"
+      ],
+      "titles": [
+        "アパッショナート"
+      ]
+    },
+    {
+      "word": "人形",
+      "reading": "モノ",
+      "keys": [
+        "モノ",
+        "もの"
+      ],
+      "titles": [
+        "パノラマ-panorama-"
+      ]
+    },
+    {
+      "word": "人生",
+      "reading": "シナリオ",
+      "keys": [
+        "シナリオ",
+        "しなりお"
+      ],
+      "titles": [
+        "ドリームライダー"
+      ]
+    },
+    {
+      "word": "人生",
+      "reading": "ダンジョン",
+      "keys": [
+        "ダンジョン",
+        "だんじょん"
+      ],
+      "titles": [
+        "JUMP!"
+      ]
+    },
+    {
+      "word": "人生",
+      "reading": "ドラマ",
+      "keys": [
+        "ドラマ",
+        "どらま"
+      ],
+      "titles": [
+        "Young Alive!"
+      ]
+    },
+    {
+      "word": "人生達",
+      "reading": "Roads",
+      "keys": [
+        "Roads",
+        "roads"
+      ],
+      "titles": [
+        "ブランブル"
+      ]
+    },
+    {
+      "word": "他人",
+      "reading": "ソレ",
+      "keys": [
+        "ソレ",
+        "それ"
+      ],
+      "titles": [
+        "Turn the World"
+      ]
+    },
+    {
+      "word": "体温",
+      "reading": "ネツ",
+      "keys": [
+        "ネツ",
+        "ねつ"
+      ],
+      "titles": [
+        "深愛"
+      ]
+    },
+    {
+      "word": "個性",
+      "reading": "ラシサ",
+      "keys": [
+        "ラシサ",
+        "らしさ"
+      ],
+      "titles": [
+        "JUMP!"
+      ]
+    },
+    {
+      "word": "充電",
+      "reading": "チャージ",
+      "keys": [
+        "チャージ",
+        "ちゃーじ"
+      ],
+      "titles": [
+        "UPSETTER"
+      ]
+    },
+    {
+      "word": "共鳴",
+      "reading": "ヒビキ",
+      "keys": [
+        "ヒビキ",
+        "ひびき"
+      ],
+      "titles": [
+        "囚われのBabel"
+      ]
+    },
+    {
+      "word": "円舞曲",
+      "reading": "ワルツ",
+      "keys": [
+        "ワルツ",
+        "わるつ"
+      ],
+      "titles": [
+        "アルビレオ"
+      ]
+    },
+    {
+      "word": "冒険",
+      "reading": "ラビリンス",
+      "keys": [
+        "ラビリンス",
+        "らびりんす"
+      ],
+      "titles": [
+        "ブランブル"
+      ]
+    },
+    {
+      "word": "到達点",
+      "reading": "居場所",
+      "keys": [
+        "居場所"
+      ],
+      "titles": [
+        "Turn the World"
+      ]
+    },
+    {
+      "word": "創造",
+      "reading": "想像",
+      "keys": [
+        "想像"
+      ],
+      "titles": [
+        "SUPER GENERATION"
+      ]
+    },
+    {
+      "word": "努力",
+      "reading": "当たり前",
+      "keys": [
+        "当たり前",
+        "当タリ前"
+      ],
+      "titles": [
+        "全力DREAMER"
+      ]
+    },
+    {
+      "word": "即興曲",
+      "reading": "セッション",
+      "keys": [
+        "セッション",
+        "せっしょん"
+      ],
+      "titles": [
+        "UNCHAIN∞WORLD"
+      ]
+    },
+    {
+      "word": "口遊ぶ",
+      "reading": "クチスサブ",
+      "keys": [
+        "クチスサブ",
+        "くちすさぶ"
+      ],
+      "titles": [
+        "純潔パラドックス"
+      ]
+    },
+    {
+      "word": "合唱隊",
+      "reading": "雑音",
+      "keys": [
+        "雑音"
+      ],
+      "titles": [
+        "JUMP!"
+      ]
+    },
+    {
+      "word": "否定",
+      "reading": "ヤミ",
+      "keys": [
+        "ヤミ",
+        "やみ"
+      ],
+      "titles": [
+        "FIRE SCREAM"
+      ]
+    },
+    {
+      "word": "哀歌",
+      "reading": "ウタ",
+      "keys": [
+        "ウタ",
+        "うた"
+      ],
+      "titles": [
+        "ミュステリオン"
+      ]
+    },
+    {
+      "word": "問題",
+      "reading": "ストレス",
+      "keys": [
+        "ストレス",
+        "すとれす"
+      ],
+      "titles": [
+        "JET PARK"
+      ]
+    },
+    {
+      "word": "回想",
+      "reading": "オサライ",
+      "keys": [
+        "オサライ",
+        "おさらい"
+      ],
+      "titles": [
+        "SUMMER PIRATES"
+      ]
+    },
+    {
+      "word": "回線",
+      "reading": "思考",
+      "keys": [
+        "思考"
+      ],
+      "titles": [
+        "全力DREAMER"
+      ]
+    },
+    {
+      "word": "困難",
+      "reading": "ヨル",
+      "keys": [
+        "ヨル",
+        "よる"
+      ],
+      "titles": [
+        "「好き!」"
+      ]
+    },
+    {
+      "word": "地球",
+      "reading": "ソラ",
+      "keys": [
+        "ソラ",
+        "そら"
+      ],
+      "titles": [
+        "HOME"
+      ]
+    },
+    {
+      "word": "地球",
+      "reading": "命の星",
+      "keys": [
+        "命の星",
+        "命ノ星"
+      ],
+      "titles": [
+        "7月7日"
+      ]
+    },
+    {
+      "word": "夜",
+      "reading": "カゲ",
+      "keys": [
+        "カゲ",
+        "かげ"
+      ],
+      "titles": [
+        "ETERNAL BLAZE"
+      ]
+    },
+    {
+      "word": "夜明け",
+      "reading": "アシタ",
+      "keys": [
+        "アシタ",
+        "あした"
+      ],
+      "titles": [
+        "SCARLET KNIGHT"
+      ]
+    },
+    {
+      "word": "夢",
+      "reading": "オト",
+      "keys": [
+        "オト",
+        "おと"
+      ],
+      "titles": [
+        "Exterminate"
+      ]
+    },
+    {
+      "word": "夢の座標",
+      "reading": "星座",
+      "keys": [
+        "星座"
+      ],
+      "titles": [
+        "PHANTOM MINDS"
+      ]
+    },
+    {
+      "word": "大志",
+      "reading": "カルミア",
+      "keys": [
+        "カルミア",
+        "かるみあ"
+      ],
+      "titles": [
+        "ROMANCERS' NEO"
+      ]
+    },
+    {
+      "word": "天使",
+      "reading": "ホシ",
+      "keys": [
+        "ホシ",
+        "ほし"
+      ],
+      "titles": [
+        "奇跡のメロディア"
+      ]
+    },
+    {
+      "word": "天泣",
+      "reading": "テンキュウ",
+      "keys": [
+        "テンキュウ",
+        "てんきゅう"
+      ],
+      "titles": [
+        "純潔パラドックス"
+      ]
+    },
+    {
+      "word": "天空",
+      "reading": "ソラ",
+      "keys": [
+        "ソラ",
+        "そら"
+      ],
+      "titles": [
+        "ETERNAL BLAZE"
+      ]
+    },
+    {
+      "word": "奇跡",
+      "reading": "アス",
+      "keys": [
+        "アス",
+        "あす"
+      ],
+      "titles": [
+        "Exterminate"
+      ]
+    },
+    {
+      "word": "女神",
+      "reading": "テンシ",
+      "keys": [
+        "テンシ",
+        "てんし"
+      ],
+      "titles": [
+        "ETERNAL BLAZE"
+      ]
+    },
+    {
+      "word": "嫉妬",
+      "reading": "トゲ",
+      "keys": [
+        "トゲ",
+        "とげ"
+      ],
+      "titles": [
+        "Turn the World"
+      ]
+    },
+    {
+      "word": "孤独",
+      "reading": "サミシサ",
+      "keys": [
+        "サミシサ",
+        "さみしさ"
+      ],
+      "titles": [
+        "囚われのBabel"
+      ]
+    },
+    {
+      "word": "宇宙",
+      "reading": "ソラ",
+      "keys": [
+        "ソラ",
+        "そら"
+      ],
+      "titles": [
+        "君よ叫べ",
+        "Young Alive!",
+        "Open Your Heart"
+      ]
+    },
+    {
+      "word": "完璧",
+      "reading": "理想",
+      "keys": [
+        "理想"
+      ],
+      "titles": [
+        "SUPER GENERATION"
+      ]
+    },
+    {
+      "word": "宝石",
+      "reading": "ホシ",
+      "keys": [
+        "ホシ",
+        "ほし"
+      ],
+      "titles": [
+        "MASSIVE WONDERS"
+      ]
+    },
+    {
+      "word": "宝箱",
+      "reading": "チャンス",
+      "keys": [
+        "チャンス",
+        "ちゃんす"
+      ],
+      "titles": [
+        "JUMP!"
+      ]
+    },
+    {
+      "word": "小夜曲",
+      "reading": "セレナーデ",
+      "keys": [
+        "セレナーデ",
+        "せれなーで"
+      ],
+      "titles": [
+        "アルビレオ"
+      ]
+    },
+    {
+      "word": "小悪魔",
+      "reading": "イタズラ",
+      "keys": [
+        "イタズラ",
+        "いたずら"
+      ],
+      "titles": [
+        "「好き!」"
+      ]
+    },
+    {
+      "word": "山梔子",
+      "reading": "クチナシ",
+      "keys": [
+        "クチナシ",
+        "くちなし"
+      ],
+      "titles": [
+        "夏恋模様"
+      ]
+    },
+    {
+      "word": "帆",
+      "reading": "サダメ",
+      "keys": [
+        "サダメ",
+        "さだめ"
+      ],
+      "titles": [
+        "ブランブル"
+      ]
+    },
+    {
+      "word": "希望",
+      "reading": "アサ",
+      "keys": [
+        "アサ",
+        "あさ"
+      ],
+      "titles": [
+        "Justice to Believe"
+      ]
+    },
+    {
+      "word": "希望",
+      "reading": "アス",
+      "keys": [
+        "アス",
+        "あす"
+      ],
+      "titles": [
+        "BRIGHT STREAM"
+      ]
+    },
+    {
+      "word": "希望",
+      "reading": "ウタ",
+      "keys": [
+        "ウタ",
+        "うた"
+      ],
+      "titles": [
+        "Vitalization"
+      ]
+    },
+    {
+      "word": "希望",
+      "reading": "ユメ",
+      "keys": [
+        "ユメ",
+        "ゆめ"
+      ],
+      "titles": [
+        "ETERNAL BLAZE"
+      ]
+    },
+    {
+      "word": "年表",
+      "reading": "運命",
+      "keys": [
+        "運命"
+      ],
+      "titles": [
+        "STARTING NOW!"
+      ]
+    },
+    {
+      "word": "幻",
+      "reading": "ユメ",
+      "keys": [
+        "ユメ",
+        "ゆめ"
+      ],
+      "titles": [
+        "METRO BAROQUE"
+      ]
+    },
+    {
+      "word": "幻",
+      "reading": "温もり",
+      "keys": [
+        "温もり",
+        "温モリ"
+      ],
+      "titles": [
+        "アルビレオ"
+      ]
+    },
+    {
+      "word": "幻影",
+      "reading": "マボロシ",
+      "keys": [
+        "マボロシ",
+        "まぼろし"
+      ],
+      "titles": [
+        "夢幻"
+      ]
+    },
+    {
+      "word": "幻想",
+      "reading": "アシタ",
+      "keys": [
+        "アシタ",
+        "あした"
+      ],
+      "titles": [
+        "Justice to Believe"
+      ]
+    },
+    {
+      "word": "幻想",
+      "reading": "アス",
+      "keys": [
+        "アス",
+        "あす"
+      ],
+      "titles": [
+        "奇跡のメロディア"
+      ]
+    },
+    {
+      "word": "幻想曲",
+      "reading": "ファンタジア",
+      "keys": [
+        "ファンタジア",
+        "ふぁんたじあ"
+      ],
+      "titles": [
+        "Orchestral Fantasia"
+      ]
+    },
+    {
+      "word": "影",
+      "reading": "ヤミ",
+      "keys": [
+        "ヤミ",
+        "やみ"
+      ],
+      "titles": [
+        "Justice to Believe"
+      ]
+    },
+    {
+      "word": "影",
+      "reading": "自分",
+      "keys": [
+        "自分"
+      ],
+      "titles": [
+        "MASSIVE WONDERS"
+      ]
+    },
+    {
+      "word": "彷徨える",
+      "reading": "マヨエル",
+      "keys": [
+        "マヨエル",
+        "まよえる"
+      ],
+      "titles": [
+        "ミュステリオン"
+      ]
+    },
+    {
+      "word": "心",
+      "reading": "トビラ",
+      "keys": [
+        "トビラ",
+        "とびら"
+      ],
+      "titles": [
+        "ミュステリオン"
+      ]
+    },
+    {
+      "word": "心臓",
+      "reading": "鐘",
+      "keys": [
+        "鐘"
+      ],
+      "titles": [
+        "WILD EYES"
+      ]
+    },
+    {
+      "word": "心電図",
+      "reading": "オシログラフ",
+      "keys": [
+        "オシログラフ",
+        "おしろぐらふ"
+      ],
+      "titles": [
+        "Violetta"
+      ]
+    },
+    {
+      "word": "思惑",
+      "reading": "ワナ",
+      "keys": [
+        "ワナ",
+        "わな"
+      ],
+      "titles": [
+        "WILD EYES"
+      ]
+    },
+    {
+      "word": "悠久",
+      "reading": "トワ",
+      "keys": [
+        "トワ",
+        "とわ"
+      ],
+      "titles": [
+        "ミュステリオン"
+      ]
+    },
+    {
+      "word": "悪夢",
+      "reading": "マボロシ",
+      "keys": [
+        "マボロシ",
+        "まぼろし"
+      ],
+      "titles": [
+        "ETERNAL BLAZE"
+      ]
+    },
+    {
+      "word": "悲愴曲",
+      "reading": "レクイエム",
+      "keys": [
+        "レクイエム",
+        "れくいえむ"
+      ],
+      "titles": [
+        "Crystal Letter"
+      ]
+    },
+    {
+      "word": "情報",
+      "reading": "ノイズ",
+      "keys": [
+        "ノイズ",
+        "のいず"
+      ],
+      "titles": [
+        "Vitalization"
+      ]
+    },
+    {
+      "word": "情熱",
+      "reading": "アイ",
+      "keys": [
+        "アイ",
+        "あい"
+      ],
+      "titles": [
+        "ヒメムラサキ"
+      ]
+    },
+    {
+      "word": "情熱",
+      "reading": "炎",
+      "keys": [
+        "炎"
+      ],
+      "titles": [
+        "TESTAMENT"
+      ]
+    },
+    {
+      "word": "情熱",
+      "reading": "鼓動",
+      "keys": [
+        "鼓動"
+      ],
+      "titles": [
+        "POP MASTER"
+      ]
+    },
+    {
+      "word": "想像",
+      "reading": "マボロシ",
+      "keys": [
+        "マボロシ",
+        "まぼろし"
+      ],
+      "titles": [
+        "MASSIVE WONDERS"
+      ]
+    },
+    {
+      "word": "意志",
+      "reading": "モノ",
+      "keys": [
+        "モノ",
+        "もの"
+      ],
+      "titles": [
+        "Heart-shaped chant"
+      ]
+    },
+    {
+      "word": "愛",
+      "reading": "イノチ",
+      "keys": [
+        "イノチ",
+        "いのち"
+      ],
+      "titles": [
+        "Vitalization",
+        "Trickster",
+        "ヒメムラサキ"
+      ]
+    },
+    {
+      "word": "愛",
+      "reading": "ネツ",
+      "keys": [
+        "ネツ",
+        "ねつ"
+      ],
+      "titles": [
+        "Silent Bible"
+      ]
+    },
+    {
+      "word": "愛",
+      "reading": "マコト",
+      "keys": [
+        "マコト",
+        "まこと"
+      ],
+      "titles": [
+        "HOT BLOOD"
+      ]
+    },
+    {
+      "word": "感情",
+      "reading": "時計",
+      "keys": [
+        "時計"
+      ],
+      "titles": [
+        "Trickster"
+      ]
+    },
+    {
+      "word": "成功",
+      "reading": "ゴール",
+      "keys": [
+        "ゴール",
+        "ごーる"
+      ],
+      "titles": [
+        "UPSETTER"
+      ]
+    },
+    {
+      "word": "戦闘服",
+      "reading": "ドレス",
+      "keys": [
+        "ドレス",
+        "どれす"
+      ],
+      "titles": [
+        "JUMP!"
+      ]
+    },
+    {
+      "word": "拘束",
+      "reading": "フリーズ",
+      "keys": [
+        "フリーズ",
+        "ふりーず"
+      ],
+      "titles": [
+        "METANOIA"
+      ]
+    },
+    {
+      "word": "挑戦",
+      "reading": "スリル",
+      "keys": [
+        "スリル",
+        "すりる"
+      ],
+      "titles": [
+        "サーチライト"
+      ]
+    },
+    {
+      "word": "擬似",
+      "reading": "ニセモノ",
+      "keys": [
+        "ニセモノ",
+        "にせもの"
+      ],
+      "titles": [
+        "FAKE ANGEL"
+      ]
+    },
+    {
+      "word": "支配する",
+      "reading": "抱く",
+      "keys": [
+        "抱く",
+        "抱ク"
+      ],
+      "titles": [
+        "悦楽カメリア"
+      ]
+    },
+    {
+      "word": "攻略",
+      "reading": "クリア",
+      "keys": [
+        "クリア",
+        "くりあ"
+      ],
+      "titles": [
+        "MASSIVE WONDERS"
+      ]
+    },
+    {
+      "word": "旋律",
+      "reading": "メロディー",
+      "keys": [
+        "メロディー",
+        "めろでぃー"
+      ],
+      "titles": [
+        "NEXT ARCADIA",
+        "UNCHAIN∞WORLD"
+      ]
+    },
+    {
+      "word": "日常",
+      "reading": "rail",
+      "keys": [
+        "rail"
+      ],
+      "titles": [
+        "アパッショナート"
+      ]
+    },
+    {
+      "word": "日常",
+      "reading": "アタリマエ",
+      "keys": [
+        "アタリマエ",
+        "あたりまえ"
+      ],
+      "titles": [
+        "夢幻"
+      ]
+    },
+    {
+      "word": "明暗",
+      "reading": "デュエット",
+      "keys": [
+        "デュエット",
+        "でゅえっと"
+      ],
+      "titles": [
+        "TESTAMENT"
+      ]
+    },
+    {
+      "word": "昔話",
+      "reading": "過去",
+      "keys": [
+        "過去"
+      ],
+      "titles": [
+        "Violetta"
+      ]
+    },
+    {
+      "word": "映像",
+      "reading": "キオク",
+      "keys": [
+        "キオク",
+        "きおく"
+      ],
+      "titles": [
+        "Love Trippin'"
+      ]
+    },
+    {
+      "word": "時空",
+      "reading": "トキ",
+      "keys": [
+        "トキ",
+        "とき"
+      ],
+      "titles": [
+        "ETERNAL BLAZE"
+      ]
+    },
+    {
+      "word": "時間",
+      "reading": "トキ",
+      "keys": [
+        "トキ",
+        "とき"
+      ],
+      "titles": [
+        "FATE"
+      ]
+    },
+    {
+      "word": "暗号",
+      "reading": "シルシ",
+      "keys": [
+        "シルシ",
+        "しるし"
+      ],
+      "titles": [
+        "Love Trippin'"
+      ]
+    },
+    {
+      "word": "暗夜",
+      "reading": "ヨル",
+      "keys": [
+        "ヨル",
+        "よる"
+      ],
+      "titles": [
+        "WILD EYES"
+      ]
+    },
+    {
+      "word": "暗海",
+      "reading": "ソラ",
+      "keys": [
+        "ソラ",
+        "そら"
+      ],
+      "titles": [
+        "純潔パラドックス"
+      ]
+    },
+    {
+      "word": "暗闇",
+      "reading": "沈黙",
+      "keys": [
+        "沈黙"
+      ],
+      "titles": [
+        "TESTAMENT"
+      ]
+    },
+    {
+      "word": "曇天",
+      "reading": "嘆きの空",
+      "keys": [
+        "嘆きの空",
+        "嘆キノ空"
+      ],
+      "titles": [
+        "SCARLET KNIGHT"
+      ]
+    },
+    {
+      "word": "月剣",
+      "reading": "ツルギ",
+      "keys": [
+        "ツルギ",
+        "つるぎ"
+      ],
+      "titles": [
+        "SECRET AMBITION"
+      ]
+    },
+    {
+      "word": "期待",
+      "reading": "ストレス",
+      "keys": [
+        "ストレス",
+        "すとれす"
+      ],
+      "titles": [
+        "Knock U down"
+      ]
+    },
+    {
+      "word": "未来",
+      "reading": "アス",
+      "keys": [
+        "アス",
+        "あす"
+      ],
+      "titles": [
+        "HOME",
+        "METANOIA",
+        "STAR ROAD",
+        "残光のガイア"
+      ]
+    },
+    {
+      "word": "未来",
+      "reading": "ユメ",
+      "keys": [
+        "ユメ",
+        "ゆめ"
+      ],
+      "titles": [
+        "Exterminate"
+      ]
+    },
+    {
+      "word": "未来",
+      "reading": "ヨル",
+      "keys": [
+        "ヨル",
+        "よる"
+      ],
+      "titles": [
+        "MASSIVE WONDERS"
+      ]
+    },
+    {
+      "word": "本性",
+      "reading": "十字架",
+      "keys": [
+        "十字架"
+      ],
+      "titles": [
+        "Dancing in the velvet moon"
+      ]
+    },
+    {
+      "word": "本能",
+      "reading": "メロディ",
+      "keys": [
+        "メロディ",
+        "めろでぃ"
+      ],
+      "titles": [
+        "Dancing in the velvet moon"
+      ]
+    },
+    {
+      "word": "本能",
+      "reading": "現実",
+      "keys": [
+        "現実"
+      ],
+      "titles": [
+        "Justice to Believe"
+      ]
+    },
+    {
+      "word": "本音",
+      "reading": "言葉",
+      "keys": [
+        "言葉"
+      ],
+      "titles": [
+        "Trickster"
+      ]
+    },
+    {
+      "word": "核",
+      "reading": "ネジ",
+      "keys": [
+        "ネジ",
+        "ねじ"
+      ],
+      "titles": [
+        "FAKE ANGEL"
+      ]
+    },
+    {
+      "word": "桜",
+      "reading": "花びら",
+      "keys": [
+        "花びら",
+        "花ビラ"
+      ],
+      "titles": [
+        "FATE"
+      ]
+    },
+    {
+      "word": "楽譜",
+      "reading": "メロディの地図",
+      "keys": [
+        "メロディの地図",
+        "めろでぃの地図",
+        "メロディノ地図"
+      ],
+      "titles": [
+        "Violetta"
+      ]
+    },
+    {
+      "word": "概念",
+      "reading": "ベール",
+      "keys": [
+        "ベール",
+        "べーる"
+      ],
+      "titles": [
+        "TESTAMENT"
+      ]
+    },
+    {
+      "word": "檻",
+      "reading": "カゴ",
+      "keys": [
+        "カゴ",
+        "かご"
+      ],
+      "titles": [
+        "SUPER GENERATION"
+      ]
+    },
+    {
+      "word": "歌",
+      "reading": "アイ",
+      "keys": [
+        "アイ",
+        "あい"
+      ],
+      "titles": [
+        "Vitalization"
+      ]
+    },
+    {
+      "word": "歴史",
+      "reading": "ウタ",
+      "keys": [
+        "ウタ",
+        "うた"
+      ],
+      "titles": [
+        "天空のカナリア"
+      ]
+    },
+    {
+      "word": "歴史",
+      "reading": "トキ",
+      "keys": [
+        "トキ",
+        "とき"
+      ],
+      "titles": [
+        "アパッショナート",
+        "ヒメムラサキ"
+      ]
+    },
+    {
+      "word": "残響",
+      "reading": "オト",
+      "keys": [
+        "オト",
+        "おと"
+      ],
+      "titles": [
+        "ミュステリオン"
+      ]
+    },
+    {
+      "word": "永却",
+      "reading": "トワ",
+      "keys": [
+        "トワ",
+        "とわ"
+      ],
+      "titles": [
+        "純潔パラドックス"
+      ]
+    },
+    {
+      "word": "決心",
+      "reading": "始まり",
+      "keys": [
+        "始まり",
+        "始マリ"
+      ],
+      "titles": [
+        "NEVER SURRENDER"
+      ]
+    },
+    {
+      "word": "決意",
+      "reading": "オモイ",
+      "keys": [
+        "オモイ",
+        "おもい"
+      ],
+      "titles": [
+        "Turn the World"
+      ]
+    },
+    {
+      "word": "流れ星",
+      "reading": "星の涙",
+      "keys": [
+        "星の涙",
+        "星ノ涙"
+      ],
+      "titles": [
+        "7月7日"
+      ]
+    },
+    {
+      "word": "涙",
+      "reading": "星",
+      "keys": [
+        "星"
+      ],
+      "titles": [
+        "BRIGHT STREAM"
+      ]
+    },
+    {
+      "word": "混沌",
+      "reading": "ノイズ",
+      "keys": [
+        "ノイズ",
+        "のいず"
+      ],
+      "titles": [
+        "FIRE SCREAM"
+      ]
+    },
+    {
+      "word": "温度",
+      "reading": "トキメキ",
+      "keys": [
+        "トキメキ",
+        "ときめき"
+      ],
+      "titles": [
+        "「好き!」"
+      ]
+    },
+    {
+      "word": "灼熱",
+      "reading": "ルビー",
+      "keys": [
+        "ルビー",
+        "るびー"
+      ],
+      "titles": [
+        "アルビレオ"
+      ]
+    },
+    {
+      "word": "物語",
+      "reading": "ウタ",
+      "keys": [
+        "ウタ",
+        "うた"
+      ],
+      "titles": [
+        "天空のカナリア"
+      ]
+    },
+    {
+      "word": "物語",
+      "reading": "ストーリー",
+      "keys": [
+        "ストーリー",
+        "すとーりー"
+      ],
+      "titles": [
+        "7月7日"
+      ]
+    },
+    {
+      "word": "物語",
+      "reading": "トキ",
+      "keys": [
+        "トキ",
+        "とき"
+      ],
+      "titles": [
+        "WILD EYES"
+      ]
+    },
+    {
+      "word": "現在",
+      "reading": "イマ",
+      "keys": [
+        "イマ",
+        "いま"
+      ],
+      "titles": [
+        "innocent starter"
+      ]
+    },
+    {
+      "word": "現実",
+      "reading": "イマ",
+      "keys": [
+        "イマ",
+        "いま"
+      ],
+      "titles": [
+        "マーガレット",
+        "Silent Bible",
+        "深愛",
+        "Independent Love Song"
+      ]
+    },
+    {
+      "word": "現実",
+      "reading": "リアル",
+      "keys": [
+        "リアル",
+        "りある"
+      ],
+      "titles": [
+        "Turn the World"
+      ]
+    },
+    {
+      "word": "現状",
+      "reading": "イマ",
+      "keys": [
+        "イマ",
+        "いま"
+      ],
+      "titles": [
+        "Turn the World",
+        "SUPER GENERATION"
+      ]
+    },
+    {
+      "word": "現状",
+      "reading": "コノママ",
+      "keys": [
+        "コノママ",
+        "このまま"
+      ],
+      "titles": [
+        "STAR ROAD"
+      ]
+    },
+    {
+      "word": "理想郷",
+      "reading": "オアシス",
+      "keys": [
+        "オアシス",
+        "おあしす"
+      ],
+      "titles": [
+        "Crystal Letter"
+      ]
+    },
+    {
+      "word": "琴",
+      "reading": "調べ",
+      "keys": [
+        "調べ",
+        "調ベ"
+      ],
+      "titles": [
+        "純潔パラドックス"
+      ]
+    },
+    {
+      "word": "生命",
+      "reading": "イノチ",
+      "keys": [
+        "イノチ",
+        "いのち"
+      ],
+      "titles": [
+        "METANOIA",
+        "Synchrogazer"
+      ]
+    },
+    {
+      "word": "痛み",
+      "reading": "シグナル",
+      "keys": [
+        "シグナル",
+        "しぐなる"
+      ],
+      "titles": [
+        "Exterminate"
+      ]
+    },
+    {
+      "word": "目標",
+      "reading": "星",
+      "keys": [
+        "星"
+      ],
+      "titles": [
+        "ADRENALIZED",
+        "Young Alive!"
+      ]
+    },
+    {
+      "word": "真実",
+      "reading": "リアル",
+      "keys": [
+        "リアル",
+        "りある"
+      ],
+      "titles": [
+        "Vitalization"
+      ]
+    },
+    {
+      "word": "真心",
+      "reading": "ヌクモリ",
+      "keys": [
+        "ヌクモリ",
+        "ぬくもり"
+      ],
+      "titles": [
+        "FAKE ANGEL"
+      ]
+    },
+    {
+      "word": "真珠",
+      "reading": "涙",
+      "keys": [
+        "涙"
+      ],
+      "titles": [
+        "哀愁トワイライト"
+      ]
+    },
+    {
+      "word": "瞬間",
+      "reading": "ジカン",
+      "keys": [
+        "ジカン",
+        "じかん"
+      ],
+      "titles": [
+        "Justice to Believe"
+      ]
+    },
+    {
+      "word": "瞬間",
+      "reading": "トキ",
+      "keys": [
+        "トキ",
+        "とき"
+      ],
+      "titles": [
+        "Rock you baby!",
+        "「好き!」"
+      ]
+    },
+    {
+      "word": "神話",
+      "reading": "星",
+      "keys": [
+        "星"
+      ],
+      "titles": [
+        "Trickster"
+      ]
+    },
+    {
+      "word": "福音",
+      "reading": "ゴスペル",
+      "keys": [
+        "ゴスペル",
+        "ごすぺる"
+      ],
+      "titles": [
+        "ROMANCERS' NEO"
+      ]
+    },
+    {
+      "word": "種",
+      "reading": "ツブ",
+      "keys": [
+        "ツブ",
+        "つぶ"
+      ],
+      "titles": [
+        "MASSIVE WONDERS"
+      ]
+    },
+    {
+      "word": "空",
+      "reading": "blue",
+      "keys": [
+        "blue"
+      ],
+      "titles": [
+        "POP MASTER"
+      ]
+    },
+    {
+      "word": "空想",
+      "reading": "エガク",
+      "keys": [
+        "エガク",
+        "えがく"
+      ],
+      "titles": [
+        "Independent Love Song"
+      ]
+    },
+    {
+      "word": "空気",
+      "reading": "カゼ",
+      "keys": [
+        "カゼ",
+        "かぜ"
+      ],
+      "titles": [
+        "Open Your Heart"
+      ]
+    },
+    {
+      "word": "空虚",
+      "reading": "安らぎ",
+      "keys": [
+        "安らぎ",
+        "安ラギ"
+      ],
+      "titles": [
+        "Justice to Believe"
+      ]
+    },
+    {
+      "word": "空谷",
+      "reading": "クウコク",
+      "keys": [
+        "クウコク",
+        "くうこく"
+      ],
+      "titles": [
+        "純潔パラドックス"
+      ]
+    },
+    {
+      "word": "答え",
+      "reading": "真実",
+      "keys": [
+        "真実"
+      ],
+      "titles": [
+        "MASSIVE WONDERS"
+      ]
+    },
+    {
+      "word": "紋章",
+      "reading": "シルシ",
+      "keys": [
+        "シルシ",
+        "しるし"
+      ],
+      "titles": [
+        "Sacred Force"
+      ]
+    },
+    {
+      "word": "純粋",
+      "reading": "ピュア",
+      "keys": [
+        "ピュア",
+        "ぴゅあ"
+      ],
+      "titles": [
+        "JUMP!"
+      ]
+    },
+    {
+      "word": "終焉",
+      "reading": "フィナーレ",
+      "keys": [
+        "フィナーレ",
+        "ふぃなーれ"
+      ],
+      "titles": [
+        "ミュステリオン"
+      ]
+    },
+    {
+      "word": "終焉",
+      "reading": "フィーネ",
+      "keys": [
+        "フィーネ",
+        "ふぃーね"
+      ],
+      "titles": [
+        "UNCHAIN∞WORLD"
+      ]
+    },
+    {
+      "word": "絆",
+      "reading": "ヒカリ",
+      "keys": [
+        "ヒカリ",
+        "ひかり"
+      ],
+      "titles": [
+        "Turn the World"
+      ]
+    },
+    {
+      "word": "結末",
+      "reading": "ミライ",
+      "keys": [
+        "ミライ",
+        "みらい"
+      ],
+      "titles": [
+        "Turn the World"
+      ]
+    },
+    {
+      "word": "結果",
+      "reading": "答え",
+      "keys": [
+        "答え",
+        "答エ"
+      ],
+      "titles": [
+        "ADRENALIZED"
+      ]
+    },
+    {
+      "word": "結葉",
+      "reading": "ムスビバ",
+      "keys": [
+        "ムスビバ",
+        "むすびば"
+      ],
+      "titles": [
+        "純潔パラドックス"
+      ]
+    },
+    {
+      "word": "絶唱",
+      "reading": "ウタ",
+      "keys": [
+        "ウタ",
+        "うた"
+      ],
+      "titles": [
+        "Synchrogazer"
+      ]
+    },
+    {
+      "word": "絶唱",
+      "reading": "愛の旋律",
+      "keys": [
+        "愛の旋律",
+        "愛ノ旋律"
+      ],
+      "titles": [
+        "FIRE SCREAM"
+      ]
+    },
+    {
+      "word": "綯",
+      "reading": "ツム",
+      "keys": [
+        "ツム",
+        "つむ"
+      ],
+      "titles": [
+        "Turn the World"
+      ]
+    },
+    {
+      "word": "胸",
+      "reading": "ココ",
+      "keys": [
+        "ココ",
+        "ここ"
+      ],
+      "titles": [
+        "Love Trippin'"
+      ]
+    },
+    {
+      "word": "自分",
+      "reading": "オリジナル",
+      "keys": [
+        "オリジナル",
+        "おりじなる"
+      ],
+      "titles": [
+        "JET PARK"
+      ]
+    },
+    {
+      "word": "自分",
+      "reading": "コノ",
+      "keys": [
+        "コノ",
+        "この"
+      ],
+      "titles": [
+        "Violetta"
+      ]
+    },
+    {
+      "word": "自分",
+      "reading": "今",
+      "keys": [
+        "今"
+      ],
+      "titles": [
+        "SECRET AMBITION"
+      ]
+    },
+    {
+      "word": "自分的規則",
+      "reading": "ルール",
+      "keys": [
+        "ルール",
+        "るーる"
+      ],
+      "titles": [
+        "MASSIVE WONDERS"
+      ]
+    },
+    {
+      "word": "自由な法則",
+      "reading": "freedom rule",
+      "keys": [
+        "freedom rule"
+      ],
+      "titles": [
+        "Young Alive!"
+      ]
+    },
+    {
+      "word": "舞台",
+      "reading": "オペラ",
+      "keys": [
+        "オペラ",
+        "おぺら"
+      ],
+      "titles": [
+        "Pray"
+      ]
+    },
+    {
+      "word": "航路",
+      "reading": "タビジ",
+      "keys": [
+        "タビジ",
+        "たびじ"
+      ],
+      "titles": [
+        "BLUE"
+      ]
+    },
+    {
+      "word": "虹",
+      "reading": "ツバサ",
+      "keys": [
+        "ツバサ",
+        "つばさ"
+      ],
+      "titles": [
+        "Love Trippin'"
+      ]
+    },
+    {
+      "word": "血",
+      "reading": "イト",
+      "keys": [
+        "イト",
+        "いと"
+      ],
+      "titles": [
+        "WILD EYES"
+      ]
+    },
+    {
+      "word": "血脈",
+      "reading": "イト",
+      "keys": [
+        "イト",
+        "いと"
+      ],
+      "titles": [
+        "HOT BLOOD"
+      ]
+    },
+    {
+      "word": "表情",
+      "reading": "カオ",
+      "keys": [
+        "カオ",
+        "かお"
+      ],
+      "titles": [
+        "「好き!」"
+      ]
+    },
+    {
+      "word": "装飾",
+      "reading": "フィルム",
+      "keys": [
+        "フィルム",
+        "ふぃるむ"
+      ],
+      "titles": [
+        "Independent Love Song"
+      ]
+    },
+    {
+      "word": "補正機能",
+      "reading": "フィルター",
+      "keys": [
+        "フィルター",
+        "ふぃるたー"
+      ],
+      "titles": [
+        "UPSETTER"
+      ]
+    },
+    {
+      "word": "言葉",
+      "reading": "キューブ",
+      "keys": [
+        "キューブ",
+        "きゅーぶ"
+      ],
+      "titles": [
+        "Violetta"
+      ]
+    },
+    {
+      "word": "言葉遊び",
+      "reading": "キレイゴト",
+      "keys": [
+        "キレイゴト",
+        "きれいごと"
+      ],
+      "titles": [
+        "Bring it on!"
+      ]
+    },
+    {
+      "word": "記憶",
+      "reading": "メモリー",
+      "keys": [
+        "メモリー",
+        "めもりー"
+      ],
+      "titles": [
+        "残光のガイア"
+      ]
+    },
+    {
+      "word": "証",
+      "reading": "パス",
+      "keys": [
+        "パス",
+        "ぱす"
+      ],
+      "titles": [
+        "UPSETTER"
+      ]
+    },
+    {
+      "word": "試練",
+      "reading": "愛",
+      "keys": [
+        "愛"
+      ],
+      "titles": [
+        "ADRENALIZED"
+      ]
+    },
+    {
+      "word": "試練",
+      "reading": "気まぐれ",
+      "keys": [
+        "気まぐれ",
+        "気マグレ"
+      ],
+      "titles": [
+        "STARTING NOW!"
+      ]
+    },
+    {
+      "word": "調和",
+      "reading": "ハーモニー",
+      "keys": [
+        "ハーモニー",
+        "はーもにー"
+      ],
+      "titles": [
+        "ミュステリオン"
+      ]
+    },
+    {
+      "word": "転生",
+      "reading": "トラップ",
+      "keys": [
+        "トラップ",
+        "とらっぷ"
+      ],
+      "titles": [
+        "残光のガイア"
+      ]
+    },
+    {
+      "word": "輪舞",
+      "reading": "リズム",
+      "keys": [
+        "リズム",
+        "りずむ"
+      ],
+      "titles": [
+        "UNCHAIN∞WORLD"
+      ]
+    },
+    {
+      "word": "迷宮",
+      "reading": "楽園",
+      "keys": [
+        "楽園"
+      ],
+      "titles": [
+        "純潔パラドックス"
+      ]
+    },
+    {
+      "word": "通学路",
+      "reading": "ミチ",
+      "keys": [
+        "ミチ",
+        "みち"
+      ],
+      "titles": [
+        "「好き!」"
+      ]
+    },
+    {
+      "word": "遊戯",
+      "reading": "イタズラ",
+      "keys": [
+        "イタズラ",
+        "いたずら"
+      ],
+      "titles": [
+        "Dancing in the velvet moon"
+      ]
+    },
+    {
+      "word": "運命",
+      "reading": "イマ",
+      "keys": [
+        "イマ",
+        "いま"
+      ],
+      "titles": [
+        "Pray"
+      ]
+    },
+    {
+      "word": "運命",
+      "reading": "サダメ",
+      "keys": [
+        "サダメ",
+        "さだめ"
+      ],
+      "titles": [
+        "Crystal Letter"
+      ]
+    },
+    {
+      "word": "運命",
+      "reading": "ホシ",
+      "keys": [
+        "ホシ",
+        "ほし"
+      ],
+      "titles": [
+        "ヒメムラサキ"
+      ]
+    },
+    {
+      "word": "運命",
+      "reading": "レール",
+      "keys": [
+        "レール",
+        "れーる"
+      ],
+      "titles": [
+        "TESTAMENT"
+      ]
+    },
+    {
+      "word": "過去",
+      "reading": "ヨル",
+      "keys": [
+        "ヨル",
+        "よる"
+      ],
+      "titles": [
+        "BRIGHT STREAM"
+      ]
+    },
+    {
+      "word": "過去",
+      "reading": "幻",
+      "keys": [
+        "幻"
+      ],
+      "titles": [
+        "Destiny's Prelude"
+      ]
+    },
+    {
+      "word": "道",
+      "reading": "Roads",
+      "keys": [
+        "Roads",
+        "roads"
+      ],
+      "titles": [
+        "ブランブル"
+      ]
+    },
+    {
+      "word": "道",
+      "reading": "未知",
+      "keys": [
+        "未知"
+      ],
+      "titles": [
+        "ADRENALIZED"
+      ]
+    },
+    {
+      "word": "道化師",
+      "reading": "ピエロ",
+      "keys": [
+        "ピエロ",
+        "ぴえろ"
+      ],
+      "titles": [
+        "FAKE ANGEL"
+      ]
+    },
+    {
+      "word": "野次馬",
+      "reading": "理不尽",
+      "keys": [
+        "理不尽"
+      ],
+      "titles": [
+        "STARTING NOW!"
+      ]
+    },
+    {
+      "word": "金打",
+      "reading": "カネウチ",
+      "keys": [
+        "カネウチ",
+        "かねうち"
+      ],
+      "titles": [
+        "純潔パラドックス"
+      ]
+    },
+    {
+      "word": "金糸雀",
+      "reading": "カナリア",
+      "keys": [
+        "カナリア",
+        "かなりあ"
+      ],
+      "titles": [
+        "天空のカナリア"
+      ]
+    },
+    {
+      "word": "銅山",
+      "reading": "アカガネ",
+      "keys": [
+        "アカガネ",
+        "あかがね"
+      ],
+      "titles": [
+        "つがざくら"
+      ]
+    },
+    {
+      "word": "閃光",
+      "reading": "ヒカリ",
+      "keys": [
+        "ヒカリ",
+        "ひかり"
+      ],
+      "titles": [
+        "SUPER GENERATION"
+      ]
+    },
+    {
+      "word": "闇",
+      "reading": "ヨル",
+      "keys": [
+        "ヨル",
+        "よる"
+      ],
+      "titles": [
+        "Violetta"
+      ]
+    },
+    {
+      "word": "闘志",
+      "reading": "プライド",
+      "keys": [
+        "プライド",
+        "ぷらいど"
+      ],
+      "titles": [
+        "ADRENALIZED"
+      ]
+    },
+    {
+      "word": "限界",
+      "reading": "終わり",
+      "keys": [
+        "終わり",
+        "終ワリ"
+      ],
+      "titles": [
+        "Justice to Believe"
+      ]
+    },
+    {
+      "word": "集合体",
+      "reading": "塊",
+      "keys": [
+        "塊"
+      ],
+      "titles": [
+        "Get up! Shout!"
+      ]
+    },
+    {
+      "word": "難関",
+      "reading": "セキュリティ",
+      "keys": [
+        "セキュリティ",
+        "せきゅりてぃ"
+      ],
+      "titles": [
+        "SUMMER PIRATES"
+      ]
+    },
+    {
+      "word": "青空",
+      "reading": "ソラ",
+      "keys": [
+        "ソラ",
+        "そら"
+      ],
+      "titles": [
+        "残光のガイア"
+      ]
+    },
+    {
+      "word": "静寂",
+      "reading": "シジマ",
+      "keys": [
+        "シジマ",
+        "しじま"
+      ],
+      "titles": [
+        "純潔パラドックス"
+      ]
+    },
+    {
+      "word": "音楽",
+      "reading": "メロディ",
+      "keys": [
+        "メロディ",
+        "めろでぃ"
+      ],
+      "titles": [
+        "「好き!」"
+      ]
+    },
+    {
+      "word": "風",
+      "reading": "コエ",
+      "keys": [
+        "コエ",
+        "こえ"
+      ],
+      "titles": [
+        "innocent starter"
+      ]
+    },
+    {
+      "word": "魂",
+      "reading": "イノチ",
+      "keys": [
+        "イノチ",
+        "いのち"
+      ],
+      "titles": [
+        "Turn the World",
+        "Exterminate"
+      ]
+    },
+    {
+      "word": "魂",
+      "reading": "エナジー",
+      "keys": [
+        "エナジー",
+        "えなじー"
+      ],
+      "titles": [
+        "FAKE ANGEL"
+      ]
+    },
+    {
+      "word": "魂",
+      "reading": "コエ",
+      "keys": [
+        "コエ",
+        "こえ"
+      ],
+      "titles": [
+        "FIRE SCREAM",
+        "パノラマ-panorama-",
+        "Crystal Letter"
+      ]
+    },
+    {
+      "word": "黄金",
+      "reading": "コガネ",
+      "keys": [
+        "コガネ",
+        "こがね"
+      ],
+      "titles": [
+        "Crystal Letter"
+      ]
+    },
+    {
+      "word": "黒天",
+      "reading": "真夜中",
+      "keys": [
+        "真夜中"
+      ],
+      "titles": [
+        "ETERNAL BLAZE"
+      ]
+    },
+    {
+      "word": "鼓動",
+      "reading": "オト",
+      "keys": [
+        "オト",
+        "おと"
+      ],
+      "titles": [
+        "Open Your Heart"
+      ]
+    }
+  ]
+}
