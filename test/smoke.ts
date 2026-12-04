@@ -1,9 +1,10 @@
 import { readFileSync } from "node:fs";
+import { fileURLToPath } from "node:url";
 import { createTokenizer, Dictionary, obfuscate, DEFAULT_OPTIONS, type Options } from "../src/core";
 
 const data = JSON.parse(readFileSync(new URL("../public/data/dictionary.json", import.meta.url), "utf8"));
 const dict = new Dictionary(data);
-const tk = await createTokenizer(new URL("../node_modules/kuromoji/dict/", import.meta.url).pathname);
+const tk = await createTokenizer(fileURLToPath(new URL("../node_modules/kuromoji/dict/", import.meta.url)) + "/");
 const text = "夜空に輝く星よ、祈りの歌を響かせて\n闇の中で神は眠る。美しい世界の終わりに、光は消えていった\nひかりとやみのうた";
 let fail = 0;
 for (const mode of ["spiritual", "dark"] as const) {
